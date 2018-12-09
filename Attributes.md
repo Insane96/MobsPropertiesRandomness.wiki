@@ -21,7 +21,7 @@ This example will make _creepers_ have _between 15% and 30% more health_ on spaw
 ## Attribute ("attributes")
 That's a list of all the keys available for the attribute object, if (_optional_) is not present then the key is REQUIRED.
 * **id**: id of the attribute, [those are available as vanilla minecraft](https://minecraft.gamepedia.com/Attribute#Attributes_available_on_all_living_entities)
-* **modifier**: (Object) min and max values for the increase / decrease of the attrbute
+* **modifier**: (Object) min and max values for the increase / decrease of the attribute
     * **min**: minimum percentage of increase / decrease of the attribute value
     * **max**: maximum percentage of increase / decrease of the attribute value
 * **is_flat**: _min_ and _max_ values will be treated as flat values and not percentages (_optional_, defaults to false)
