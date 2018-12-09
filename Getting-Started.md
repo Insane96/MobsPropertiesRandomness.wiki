@@ -1,7 +1,7 @@
 Scroll down for a brief explanation of what are JSONs
 # JSONs for the mod
 
-After installing the mod you'll find a folder in the config folder called mobpropertiesrandomness. In here you'll find the config file (`mobspropertiesrandomness.config`) and a folder called "json". In this folder you're going to put JSONs.
+After installing the mod you'll find a folder in the config folder called mobpropertiesrandomness. In here you'll find the config file (`MobsPropertiesRandomness.config`) and a folder called "json". In this folder you're going to put JSONs.
 
 Create a new .json file with whatever name you want, and add the most important key (NOT OPTIONAL): the "mob" key, used to determine which mob will be affected by this JSON file.
 As value you must put a valid modid and mob_id value. E.g. `"minecraft:creeper"` or `"primitivemobs:festive_creeper"`.
