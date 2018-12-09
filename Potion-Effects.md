@@ -5,7 +5,7 @@ You can add potion effects by using the object array "potion_effects".
 This example will make _creepers_ have _15% chance_ to get _Resistance I_ on spawn.
 ```json
 {
-	"mob": "minecraft:creeper",
+	"mob_id": "minecraft:creeper",
 	"potion_effects": [
 		{
 			"mob_id": "minecraft:resistance",
