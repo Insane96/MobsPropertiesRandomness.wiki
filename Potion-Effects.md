@@ -10,7 +10,10 @@ This example will make _creepers_ have _15% chance_ to get _Resistance I_ on spa
 		{
 			"id": "minecraft:resistance",
 			"chance": 15.0,
-			"amplifier": 0
+			"amplifier": {
+                "min": 0,
+                "max": 0
+            }
 		}
 	]
 }
@@ -24,9 +27,9 @@ That's a list of all the keys available for the potion_effect object, if (option
     * chance: percentage chance to apply the potion effect (**required**)
     * is_local_difficulty: (true/false) if the chance should be multiplied by the [local difficulty](https://minecraft.gamepedia.com/Difficulty#Regional_difficulty), instead of Easy (x0.5), Normal (x1.0) or Hard (x2.0). (_optional_, defaults to false)
     * multiplier: multiplier for the local difficulty (only if _is\_local\_difficulty_ is _true_) (_optional_, defaults to 1.0)
-* amplifier: number or min, max values for the potion effect level. Remember that levels start from 0, so amplifier 0 is potion effect level 1, amplifier 1 = potion level 2, etc.
-    * min: min potion level
-    * max: max potion level, inclusive
+* amplifier: min and max values for the potion effect level. Remember that levels start from 0, so amplifier 0 is potion effect level 1, amplifier 1 = potion level 2, etc. (
+    * min: min potion level 
+    * max: max potion level, inclusive (can be equal to _min_)
 * ambient: (true/false) should particles be barely visible, like the ones you get from the beacon effects (_optional_, defaults to false)
 * show_particles: (true/false) should particles be visible? (_optional_, defaults to true)
 
