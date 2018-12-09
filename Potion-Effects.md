@@ -8,7 +8,7 @@ This example will make _creepers_ have _15% chance_ to get _Resistance I_ on spa
 	"mob": "minecraft:creeper",
 	"potion_effects": [
 		{
-			"id": "minecraft:resistance",
+			"mob_id": "minecraft:resistance",
 			"chance": 15.0,
 			"amplifier": {
                 "min": 0,
@@ -21,7 +21,7 @@ This example will make _creepers_ have _15% chance_ to get _Resistance I_ on spa
 
 ## Potion Effect ("potion_effects")
 That's a list of all the keys available for the potion_effect object, if (optional) is not present then the key is REQUIRED.
-* id: id of the potion effect
+* mob_id: id of the potion effect
 * chance: percentage chance to apply the potion effect
 * chance_with_difficulty: (Object) percentage chance to apply the potion effect, modified by difficulty (world difficulty multiplies the chance by 0.5 in easy, 1.0 in normal and 2.0 in hard, or by local difficulty) (if this and _chance_ are present, _chance_ will be ignored.
     * chance: percentage chance to apply the potion effect (**required**)
@@ -38,7 +38,7 @@ That's a list of all the keys available for the potion_effect object, if (option
 This example gives Regeneration from I to II to Creepers, while particles are barely visible. Plus 15% chance to give them Resistance I while particles will not be visible. Plus 7.5%/15%/30% (in Easy/Normal/Hard) chance to get Speed I. Plus 30% multiplied by local difficulty, multiplied by 2, chance to get Fire Resistance.
 ```json
 {
-	"mob": "minecraft:creeper",
+	"mob_id": "minecraft:creeper",
 	"potion_effects": [
 		{
 			"id": "minecraft:regeneration",
