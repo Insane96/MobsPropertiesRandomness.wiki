@@ -1,3 +1,5 @@
+### Main
+* [Home](https://github.com/Insane-96/MobRandomness/wiki)
 * [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/Getting-Started)
 
 ### Modifiers
