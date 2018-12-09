@@ -17,4 +17,4 @@ As value you must put a valid modid and mob_id value. E.g. `"minecraft:creeper"`
 	"mob": "modid:mob_id"
 }
 ```
-Now you can add other stuff, such as [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/potion_effects), [Attributes](https://github.com/Insane-96/MobRandomness/wiki/attributes), etc.
+Now you can add other stuff, such as [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/Potion-Effects), [Attributes](https://github.com/Insane-96/MobRandomness/wiki/Attributes), etc.
