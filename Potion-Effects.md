@@ -21,7 +21,7 @@ This example will make _creepers_ have _15% chance_ to get _Resistance I_ on spa
 
 ## Potion Effect ("potion_effects")
 That's a list of all the keys available for the potion_effect object, if (optional) is not present then the key is REQUIRED.
-* mob_id: id of the potion effect
+* id: id of the potion effect
 * chance: percentage chance to apply the potion effect
 * chance_with_difficulty: (Object) percentage chance to apply the potion effect, modified by difficulty (world difficulty multiplies the chance by 0.5 in easy, 1.0 in normal and 2.0 in hard, or by local difficulty) (if this and _chance_ are present, _chance_ will be ignored.
     * chance: percentage chance to apply the potion effect (**required**)
