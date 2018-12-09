@@ -32,7 +32,7 @@ That's a list of all the keys available for the potion_effect object, if (option
 
 ## Example
 
-This example gives Regeneration from I to II to Creepers, while particles are barely visible. Plus 15% chance to give them Resistance I while particles will not be visible. Plus 7.5%/15%/30% (in Easy/Normal/Hard) chance to get Speed I. Plus 30% multiplied by local difficulty, multiplied by 2, chance to get fire resistance.
+This example gives Regeneration from I to II to Creepers, while particles are barely visible. Plus 15% chance to give them Resistance I while particles will not be visible. Plus 7.5%/15%/30% (in Easy/Normal/Hard) chance to get Speed I. Plus 30% multiplied by local difficulty, multiplied by 2, chance to get Fire Resistance.
 ```json
 {
 	"mob": "minecraft:creeper",
@@ -56,7 +56,7 @@ This example gives Regeneration from I to II to Creepers, while particles are ba
 			"id": "minecraft:speed",
 			"chance_with_difficulty": {
 				"chance": 15.0
-			}
+			},
 			"amplifier": 0
 		},
 		{
@@ -65,7 +65,7 @@ This example gives Regeneration from I to II to Creepers, while particles are ba
 				"chance": 30.0,
 				"is_local_difficulty": true,
 				"multiplier": 2.0
-			}
+			},
 			"amplifier": 0
 		}
 	]
