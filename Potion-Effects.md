@@ -31,7 +31,7 @@ That's a list of all the keys available for the potion_effect object, if (option
     * min: min potion level 
     * max: max potion level, inclusive (can be equal to _min_)
 * ambient: (true/false) should particles be barely visible, like the ones you get from the beacon effects (_optional_, defaults to false)
-* show_particles: (true/false) should particles be visible? (_optional_, defaults to true)
+* hide_particles: (true/false) should particles be hidden? (_optional_, defaults to false)
 
 ## Example
 
@@ -53,7 +53,7 @@ This example gives Regeneration from I to II to Creepers, while particles are ba
 			"id": "minecraft:resistance",
 			"chance": 15.0,
 			"amplifier": 0,
-			"show_particles": false
+			"hide_particles": false
 		},
 		{
 			"id": "minecraft:speed",
