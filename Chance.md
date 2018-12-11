@@ -10,7 +10,7 @@ The chance object is used to set the percentage chance from something to happen,
 ## Example
 ```json
 {
-	"mob_id": "minecraft:creeper",
+	"mob_id": "minecraft:zombie",
 	"potion_effects": [
 		{
 			"id": "minecraft:fire_resistance",
