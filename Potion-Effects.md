@@ -24,7 +24,7 @@ This example will make _creepers_ have _15% chance_ to get _Resistance I_ on spa
 ## Potion Effect ("potion_effects")
 That's a list of all the keys available for the potion_effect object, if (optional) is not present then the key is REQUIRED.
 * **id**: id of the potion effect
-* [**chance** (Object)](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/Chance): percentage chance to set the item to the above slot.
+* [**chance** (Object)](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/Chance): percentage chance to apply the potion effect.
 * **amplifier**: min and max values for the potion effect level. Remember that levels start from 0, so amplifier 0 is potion effect level 1, amplifier 1 = potion level 2, etc. (
     * **min**: min potion level 
     * **max**: max potion level, inclusive (can be equal to _min_)
