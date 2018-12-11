@@ -24,7 +24,7 @@ That's a list of all the keys available for the attribute object, if (_optional_
 * **modifier**: (Object) min and max values for the increase / decrease of the attribute
     * **min**: minimum percentage of increase / decrease of the attribute value
     * **max**: maximum percentage of increase / decrease of the attribute value
-* **is_flat**: _min_ and _max_ values will be treated as flat values and not percentages (_optional_, defaults to false)
+* **is_flat**: _min_ and _max_ values will be treated as flat values to set as new attribute and not percentages (_optional_, defaults to false)
 * **affected_by_difficulty**: true if _min_ and _max_ values should be multiplied by difficulty (0.5 in easy, 1.0 in normal and 2.0 in hard) or local difficulty (_optional_, defaults to false if _difficulty_ is not present, true otherwise)
 * **difficulty**: (Object) tags to change how the difficulty behaves on the values. (_optional_)
     * **affects_max_only**: If true, only the _max_ value will be affected by the difficulty (_optional_, defaults to false)
@@ -33,7 +33,7 @@ That's a list of all the keys available for the attribute object, if (_optional_
 
 ## Example
 
-This example gives from 0% to 15% more movement speed to Creepers. Plus 20 more health (10 hearts). Plus between 5%/10%/20% 
+This example gives from 0% to 15% more movement speed to Creepers. Sets his health to 40 (20 hearts). Plus between 5%/10%/20% 
  and 10%/20%/40% (in Easy/Normal/Hard) more follow range.
 ```json
 {
@@ -49,8 +49,8 @@ This example gives from 0% to 15% more movement speed to Creepers. Plus 20 more 
 		{
 			"id": "generic.maxHealth",
 			"modifier": {
-                "min": 20,
-                "max": 20
+                "min": 40,
+                "max": 40
             },
             "is_flat": true
 		},
