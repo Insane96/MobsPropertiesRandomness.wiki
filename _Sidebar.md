@@ -5,3 +5,7 @@
 ### Modifiers
 * [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/Potion-Effects)
 * [Attributes](https://github.com/Insane-96/MobRandomness/wiki/Attributes)
+
+### Mob Specific Modifiers
+* [Creeper](https://github.com/Insane-96/MobRandomness/wiki/Creeper)
+* [Ghast](https://github.com/Insane-96/MobRandomness/wiki/Ghast)
