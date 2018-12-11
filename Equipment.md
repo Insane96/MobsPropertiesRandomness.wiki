@@ -8,14 +8,14 @@ This example will make _zombies_ have _between 15% chance_ to spawn with iron or
 	"mob_id": "minecraft:zombie",
 	"equipment": {
 		"head": {
-			"chance": 15%,
+			"chance": 15,
             "items": [
                 {
-                    "id": "minecraft:iron_helmet"
+                    "id": "minecraft:iron_helmet",
                     "weight": 5
                 },
                 {
-                    "id": "minecraft:diamond_helmet"
+                    "id": "minecraft:diamond_helmet",
                     "weight": 2
                 }
             ]
@@ -39,11 +39,10 @@ That's a list of all the keys available for the attribute object, if (_optional_
 
 ## Example
 
-This example gives from 0% to 15% more movement speed to Creepers. Plus 20 more health (10 hearts). Plus between 5%/10%/20% 
- and 10%/20%/40% (in Easy/Normal/Hard) more follow range.
+This example gives .
 ```json
 {
-	"mob_id": "minecraft:creeper",
+	"mob_id": "minecraft:zombie",
 	"attributes": [
 		{
 			"id": "generic.movementSpeed",
