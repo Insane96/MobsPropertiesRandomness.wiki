@@ -5,16 +5,16 @@ You can change mobs attributes by using the object array "attributes".
 This example will make _creepers_ have _between 15% and 30% more health_ on spawn.
 ```json
 {
-	"mob_id": "minecraft:creeper",
-	"attributes": [
-		{
-			"id": "generic.maxHealth",
-			"modifier": {
+    "mob_id": "minecraft:creeper",
+    "attributes": [
+        {
+            "id": "generic.maxHealth",
+            "modifier": {
                 "min": 15,
                 "max": 30
             }
-		}
-	]
+        }
+    ]
 }
 ```
 
