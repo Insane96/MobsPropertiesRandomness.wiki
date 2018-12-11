@@ -36,44 +36,44 @@ That's a list of all the keys available for the potion_effect object, if (option
 This example has 15% chance to give Regeneration from I to II to Creepers, while particles are barely visible. Plus 15% chance to give them Resistance I while particles will not be visible. Plus 7.5%/15%/30% (in Easy/Normal/Hard) chance to get Speed I. Plus 30% multiplied by local difficulty, multiplied by 2, chance to get Fire Resistance.
 ```json
 {
-	"mob_id": "minecraft:creeper",
-	"potion_effects": [
-		{
-			"id": "minecraft:regeneration",
-			"chance": {
+    "mob_id": "minecraft:creeper",
+    "potion_effects": [
+        {
+            "id": "minecraft:regeneration",
+            "chance": {
                 "amount": 15
             },
-			"amplifier": {
-				"min": 0,
-				"max": 1
-			},
-			"ambient": true
-		},
-		{
-			"id": "minecraft:resistance",
-			"chance": {
+            "amplifier": {
+                "min": 0,
+                "max": 1
+            },
+            "ambient": true
+        },
+        {
+            "id": "minecraft:resistance",
+            "chance": {
                 "amount": 15
             },
-			"amplifier": 0,
-			"hide_particles": false
-		},
-		{
-			"id": "minecraft:speed",
-			"chance": {
+            "amplifier": 0,
+            "hide_particles": false
+        },
+        {
+            "id": "minecraft:speed",
+            "chance": {
                 "amount": 15,
                 "affected_by_difficulty": true
             },
-			"amplifier": 0
-		},
-		{
-			"id": "minecraft:fire_resistance",
-			"chance": {
-				"chance": 30.0,
-				"is_local_difficulty": true,
-				"multiplier": 2.0
-			},
-			"amplifier": 0
-		}
-	]
+            "amplifier": 0
+        },
+        {
+            "id": "minecraft:fire_resistance",
+            "chance": {
+                "chance": 30.0,
+                "is_local_difficulty": true,
+                "multiplier": 2.0
+            },
+            "amplifier": 0
+        }
+    ]
 }
 ```
