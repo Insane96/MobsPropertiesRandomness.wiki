@@ -37,31 +37,31 @@ This example gives from 0% to 15% more movement speed to Creepers. Sets his heal
  and 10%/20%/40% (in Easy/Normal/Hard) more follow range.
 ```json
 {
-	"mob_id": "minecraft:creeper",
-	"attributes": [
-		{
-			"id": "generic.movementSpeed",
-			"modifier": {
+    "mob_id": "minecraft:creeper",
+    "attributes": [
+        {
+            "id": "generic.movementSpeed",
+            "modifier": {
                 "min": 0,
                 "max": 15
             }
-		},
-		{
-			"id": "generic.maxHealth",
-			"modifier": {
+        },
+        {
+            "id": "generic.maxHealth",
+            "modifier": {
                 "min": 40,
                 "max": 40
             },
             "is_flat": true
-		},
-		{
-			"id": "generic.followRange",
-			"modifier": {
+        },
+        {
+            "id": "generic.followRange",
+            "modifier": {
                 "min": 10,
                 "max": 20
             },
             "affected_by_difficulty": true
-		}
-	]
+        }
+    ]
 }
 ```
