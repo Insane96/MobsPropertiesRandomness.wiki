@@ -29,7 +29,7 @@ This example will make _zombies_ have _15% chance_ to spawn with iron or diamond
 ## Equipment ("equipment")
 That's a list of all the keys available for the attribute object, if (_optional_) is not present then the key is REQUIRED.
 * **head**/**chest**/**legs**/**feets**/**main_hand**/**off_hand**: the equipment slot
-    * **override_vanilla**: true if the equipment in the slot should be replaced (or removed) by one of the following items. E.g. Zombies can naturally spawn with armor, with this set to true, if a zombie spawns with armor or items in hand, those equipment can be replaced by the one in _items_ or removed if chance doesn't match. (_optional_, defaults to false)
+    * **override_vanilla**: true if the equipment in the slot should be replaced (or removed) by one of the following items. E.g. Zombies can naturally spawn with armor, with this set to true, if a zombie spawns with armor or items in hand, those equipment can be replaced by the one in _items_ or removed if chance doesn't match. Be aware that this may replace even other mods equipment changes. (_optional_, defaults to false)
     * [**chance** (Object)](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/Chance): percentage chance to set the item to the above slot.
     * **items**: An array with all the possible items to apply to the above slot
         * **id**: the item id
