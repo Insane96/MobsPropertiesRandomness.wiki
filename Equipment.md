@@ -40,7 +40,7 @@ That's a list of all the keys available for the attribute object, if (_optional_
             * **level**: enchantment min and max level
                 * **min**: minimum level of the enchantment
                 * **max**: maximum level of the enchantment (optional, if omitted will be equal to _min_)
-        * **nbt**: A string reppresenting custom NBT data given to the item (E.g. custom names, lore, etc.)
+        * **nbt**: A string reppresenting custom NBT data given to the item (E.g. custom names, lore, etc.) (_optional_)
 
 ## Example
 
@@ -52,7 +52,7 @@ In this examples Zombies have 10% chance to wear a leather helmet, .
         "head": {
             "chance": {
                 "amount": 10
-            }
+            },
             "items": [
                 {
                     "id": "minecraft:leather_helmet"
