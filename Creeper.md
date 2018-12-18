@@ -8,11 +8,7 @@ That's a list of all the keys available for the creeper object, all the values a
 * **explosion_radius**: min and max values for the creeper explosion power. Vanilla is 3
     * min: Minimum explosion power
     * max: Maximum explosion power (_optional_, if not specified will be equal to _min_)
-* **powered_chance**: percentage chance for the creeper to be charged when spawns
-* **powered_chance_with_difficulty**: (Object) percentage chance to apply the potion effect, modified by difficulty (world difficulty multiplies the chance by 0.5 in easy, 1.0 in normal and 2.0 in hard, or by local difficulty) (if this and chance are present, chance will be ignored).
-    * **chance**: percentage chance to apply the potion effect
-    * **is_local_difficulty**: (true/false) if the chance should be multiplied by the local difficulty, instead of Easy (x0.5), Normal (x1.0) or Hard (x2.0). (optional, defaults to false)
-    * **multiplier**: multiplier for the difficulty, or local difficulty (optional, defaults to 1.0)
+* [**powered_chance** (Object)](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/Chance): percentage chance to the creeper begin powered on spawn. Can be modified by difficulty (world difficulty multiplies the chance by 0.5 in easy, 1.0 in normal and 2.0 in hard, or by local difficulty)
 
 ## Example
 
@@ -29,7 +25,9 @@ This example make creeper explode between 1 _(20 ticks)_ and 2 _(40)_ seconds, i
             "min": 2,
             "max": 4
         },
-        "powered_chance": 5
+        "powered_chance": {
+            "amount": 5
+        }
 	}
 }
 ```
