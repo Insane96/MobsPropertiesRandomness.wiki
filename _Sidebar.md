@@ -10,3 +10,6 @@
 ### Mob Specific Modifiers
 * [Creeper](https://github.com/Insane-96/MobRandomness/wiki/Creeper)
 * [Ghast](https://github.com/Insane-96/MobRandomness/wiki/Ghast)
+
+### Utils
+* [Chance](https://github.com/Insane-96/MobRandomness/wiki/Chance)
