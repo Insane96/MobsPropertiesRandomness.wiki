@@ -39,37 +39,25 @@ That's a list of all the keys available for the attribute object, if (_optional_
             * **level**: enchantment min and max level
                 * **min**: minimum level of the enchantment
                 * **max**: maximum level of the enchantment (optional, if omitted will be equal to _min_)
+        * **nbt**: A string reppresenting custom NBT data given to the item (E.g. custom names, lore, etc.)
 
 ## Example
 
-This example gives .
+In this examples Zombies have 10% chance to wear a leather helmet, .
 ```json
 {
 	"mob_id": "minecraft:zombie",
-	"attributes": [
-		{
-			"id": "generic.movementSpeed",
-			"modifier": {
-                "min": 0,
-                "max": 15
+	"equipment": {
+        "head": {
+            "chance": {
+                "amount": 10
             }
-		},
-		{
-			"id": "generic.maxHealth",
-			"modifier": {
-                "min": 20,
-                "max": 20
-            },
-            "is_flat": true
-		},
-		{
-			"id": "generic.followRange",
-			"modifier": {
-                "min": 10,
-                "max": 20
-            },
-            "affected_by_difficulty": true
-		}
-	]
+            "items": [
+                {
+                    "id": "minecraft:leather_helmet"
+                }
+            ]
+        }
+    }
 }
 ```
