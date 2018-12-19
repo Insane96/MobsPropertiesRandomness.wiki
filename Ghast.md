@@ -11,7 +11,7 @@ That's a list of all the keys available for the ghast object, all the values are
 This example make ghast fireballs have between explosion power 1 and 2.
 ```json
 {
-	"mob_id": "ghast",
+	"id": "ghast",
 	"ghast": {
         "explosion_power": {
             "min": 1,
