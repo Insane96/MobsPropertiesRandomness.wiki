@@ -5,7 +5,7 @@ You can change mobs equipment by using the object "equipment".
 This example will make _zombies_ have _15% chance_ to spawn with iron or diamond helmet, with iron begin more common than diamond.
 ```json
 {
-    "mob_id": "minecraft:zombie",
+    "id": "minecraft:zombie",
     "equipment": {
         "head": {
             "chance": {
@@ -47,7 +47,7 @@ That's a list of all the keys available for the attribute object, if (_optional_
 In this examples Zombies have 10% chance to wear a leather helmet, .
 ```json
 {
-	"mob_id": "minecraft:zombie",
+	"id": "minecraft:zombie",
 	"equipment": {
         "head": {
             "chance": {
