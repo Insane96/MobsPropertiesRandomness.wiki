@@ -8,7 +8,7 @@ This example will make _creepers_ have _15% chance_ to get _Resistance I_ on spa
     "mob_id": "minecraft:creeper",
     "potion_effects": [
         {
-            "mob_id": "minecraft:resistance",
+            "id": "minecraft:resistance",
             "chance": {
                 "amount": 15
             },
