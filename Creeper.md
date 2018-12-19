@@ -15,7 +15,7 @@ That's a list of all the keys available for the creeper object, all the values a
 This example make creeper explode between 1 _(20 ticks)_ and 2 _(40)_ seconds, instead of normal 1.5 _(30)_. Have between 2 and 4 explosion power and have 5% chance to spawn powered.
 ```json
 {
-	"mob_id": "minecraft:creeper",
+	"id": "minecraft:creeper",
 	"creeper": {
 		"fuse": {
             "min": 20,
