@@ -13,6 +13,9 @@ As value you must put a valid modid and mob_id value. E.g. `"minecraft:creeper"`
 ```
 Now you can add other stuff, such as [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/Potion-Effects), [Attributes](https://github.com/Insane-96/MobRandomness/wiki/Attributes), etc.
 
+# Reload JSONs
+You can reload JSONs directly from in-game by running the command `/mpr:reloadjson`
+
 # What's a JSON file
 
 JSON is a language-independent data format. Used both from humans for it's readability and machines for easy parsing.
