@@ -28,7 +28,7 @@ That's a list of all the keys available for the attribute object, if (_optional_
 * **affected_by_difficulty**: true if _min_ and _max_ values should be multiplied by difficulty (0.5 in easy, 1.0 in normal and 2.0 in hard) or local difficulty (_optional_, defaults to false if _difficulty_ is not present, true otherwise)
 * **difficulty**: (Object) tags to change how the difficulty behaves on the values. (_optional_)
     * **affects_max_only**: If true, only the _max_ value will be affected by the difficulty (_optional_, defaults to false)
-    * **is_local_difficulty**: (true/false) if the chance should be multiplied by the [local difficulty](https://minecraft.gamepedia.com/Difficulty#Regional_difficulty), instead of Easy (x0.5), Normal (x1.0) or Hard (x2.0). (_optional_, defaults to false)
+    * **is_local_difficulty**: (true/false) if the chance should be multiplied by the [local difficulty](https://minecraft.gamepedia.com/Difficulty#Regional_difficulty), instead of Easy (x0.5), Normal (x1.0) or Hard (x2.0) (by default, those multiplicative values can be changed globally in the config). (_optional_, defaults to false)
     * **multiplier**: multiplier for the difficulty, or local difficulty (_optional_, defaults to 1.0)
 
 ## Example
