@@ -34,7 +34,7 @@ That's a list of all the keys available for the attribute object, if (_optional_
     * **items**: An array with all the possible items to apply to the above slot
         * **id**: the item id
         * **weight**: determines how often this item will be chosen out of all the items in the array. Items with higher weights will be used more often (chance is _this item weight ⁄ total of all considered items' weights_)
-        * **enchantments**: an array of the enchantments that will apply to the item
+        * **enchantments**: an Array of the enchantments that will apply to the item
             * [**chance** (Object)](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/Chance): chance to apply this enchantment.
             * **id**: enchantment id
             * **level**: enchantment min and max level
@@ -44,7 +44,7 @@ That's a list of all the keys available for the attribute object, if (_optional_
 
 ## Example
 
-In this examples Zombies have 10% chance to wear a leather helmet, .
+In this examples Zombies have 10% chance to wear a Leather Helmet and 5% chance (increased by local difficulty) to get a Diamond Chestplate that has 50% chance to have Protection IV.
 ```json
 {
 	"mob_id": "minecraft:zombie",
@@ -55,7 +55,32 @@ In this examples Zombies have 10% chance to wear a leather helmet, .
             },
             "items": [
                 {
-                    "id": "minecraft:leather_helmet"
+                    "id": "minecraft:leather_helmet",
+                    "weight": 1
+                }
+            ]
+        },
+        "chest": {
+            "chance": {
+                "amount": 5,
+                "is_local_difficulty": true,
+                "multiplier": 0.5
+            },
+            "items": [
+                {
+                    "id": "minecraft:diamond_chestplate",
+                    "weight": 1,
+                    "enchantments": [
+                        {
+                            "id": "minecraft:protection",
+                            "level": {
+                                "min": 4
+                            },
+                            "chance": {
+                                "amount": 50
+                            }
+                        }
+                    ]
                 }
             ]
         }
