@@ -33,6 +33,7 @@ That's a list of all the keys available for the attribute object, if (_optional_
     * [**chance** (Object)](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/Chance): percentage chance to set an item to the above slot.
     * **items**: An array with all the possible items to apply to the above slot
         * **id**: the item id
+        * **data**: meta of the item (e.g. for stained glass colors or stone variants. String meta will not be supported since 1.13 will remove meta e.g. "variant: granite")
         * **weight**: determines how often this item will be chosen out of all the items in the array. Items with higher weights will be used more often (chance is _this item weight ⁄ total of all considered items' weights_)
         * **enchantments**: an Array of the enchantments that will apply to the item
             * [**chance** (Object)](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/Chance): chance to apply this enchantment.
@@ -80,7 +81,8 @@ In this examples Zombies have 10% chance to wear a Leather Helmet and 5% chance 
                                 "amount": 50
                             }
                         }
-                    ]
+                    ],
+                    "nbt": "{display:{Name:\"Cool Chestplate\"}}"
                 }
             ]
         }
