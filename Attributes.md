@@ -30,6 +30,7 @@ That's a list of all the keys available for the attribute object, if (_optional_
     * **affects_max_only**: If true, only the _max_ value will be affected by the difficulty (_optional_, defaults to false)
     * **is_local_difficulty**: (true/false) if the chance should be multiplied by the [local difficulty](https://minecraft.gamepedia.com/Difficulty#Regional_difficulty), instead of Easy (x0.5), Normal (x1.0) or Hard (x2.0) (by default, those multiplicative values can be changed globally in the config). (_optional_, defaults to false)
     * **multiplier**: multiplier for the difficulty, or local difficulty (_optional_, defaults to 1.0)
+* **dimensions**: a list of dimensions ids (0 = overworld, -1 = nether, 1 = end) where this attribute modifier should be applied. (_optional_, if omitted the attribute modifier will be applied no matter in what dimension)
 
 ## Example
 
