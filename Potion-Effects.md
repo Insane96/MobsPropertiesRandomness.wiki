@@ -30,7 +30,7 @@ That's a list of all the keys available for the potion_effect object, if (option
     * **max**: max potion level, inclusive (can be equal to _min_)
 * **ambient**: (true/false) should particles be barely visible, like the ones you get from the beacon effects (_optional_, defaults to false)
 * **hide_particles**: (true/false) should particles be hidden? (_optional_, defaults to false)
-* **dimensions**: a list of dimensions ids (0 = overworld, -1 = nether, 1 = end) where this potion effect should be applied
+* **dimensions**: a list of dimensions ids (0 = overworld, -1 = nether, 1 = end) where this potion effect should be applied. (_optional_, if omitted the potion effect will be applied no matter in what dimension)
 
 ## Example
 
