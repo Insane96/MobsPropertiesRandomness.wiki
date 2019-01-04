@@ -41,11 +41,12 @@ That's a list of all the keys available for the attribute object, if (_optional_
             * **level**: enchantment min and max level
                 * **min**: minimum level of the enchantment
                 * **max**: maximum level of the enchantment (optional, if omitted will be equal to _min_)
+        * **attributes**: A list of [Item Attributes](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/Item-Attributes), really similar to loot tables attributes.
         * **nbt**: A string reppresenting custom NBT data given to the item (E.g. custom names, lore, etc.) (_optional_)
 
 ## Example
 
-In this examples Zombies have 10% chance to wear a Leather Helmet and 5% chance (increased by local difficulty) to get a Diamond Chestplate that has 50% chance to have Protection IV.
+In this examples Zombies have 10% chance to wear a Leather Helmet and 5% chance (increased by local difficulty) to get a Diamond Chestplate that has 50% chance to have Protection IV, is named "Cool Chestplate" and gives 10 more health to the wearer.
 ```json
 {
 	"mob_id": "minecraft:zombie",
@@ -82,6 +83,16 @@ In this examples Zombies have 10% chance to wear a Leather Helmet and 5% chance 
                             }
                         }
                     ],
+                    "attributes": [
+                        {
+                            "modifier": "coolChestplateMoreHealth",
+                            "attribute_name": "generic.maxHealth",
+                            "operation": "additive",
+                            "amount": {
+                                "min": 10
+                            }
+                        }
+                    ]
                     "nbt": "{display:{Name:\"Cool Chestplate\"}}"
                 }
             ]
