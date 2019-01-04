@@ -92,7 +92,7 @@ In this examples Zombies have 10% chance to wear a Leather Helmet and 5% chance 
                                 "min": 10
                             }
                         }
-                    ]
+                    ],
                     "nbt": "{display:{Name:\"Cool Chestplate\"}}"
                 }
             ]
