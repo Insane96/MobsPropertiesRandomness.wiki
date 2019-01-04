@@ -16,3 +16,4 @@
 
 ### Utils
 * [Chance](https://github.com/Insane-96/MobRandomness/wiki/Chance)
+* [Item Attributes](https://github.com/Insane-96/MobRandomness/wiki/Item-Attributes)
