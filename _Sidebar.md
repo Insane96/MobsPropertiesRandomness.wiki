@@ -1,6 +1,7 @@
 ### Main
 * [Home](https://github.com/Insane-96/MobRandomness/wiki)
 * [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/Getting-Started)
+* [Config](https://github.com/Insane-96/MobRandomness/wiki/Config)
 
 ### Modifiers
 * [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/Potion-Effects)
