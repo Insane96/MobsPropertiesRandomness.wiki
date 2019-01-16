@@ -17,6 +17,12 @@ Or, if you want to target every mob of a mod (or minecraft)
     "mob_id": "modid:*"
 }
 ```
+Or you can use [Groups](https://github.com/Insane-96/MobRandomness/wiki/Groups)
+```json
+{
+    "group": "hostiles"
+}
+```
 Now you can add other stuff, such as [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/Potion-Effects), [Attributes](https://github.com/Insane-96/MobRandomness/wiki/Attributes), etc.
 
 # Reload JSONs
