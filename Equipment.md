@@ -36,6 +36,8 @@ That's a list of all the keys available for the attribute object, if (_optional_
         * **id**: the item id
         * **data**: meta of the item (e.g. for stained glass colors or stone variants. String meta will not be supported since 1.13 will remove meta e.g. "variant: granite")
         * **weight**: determines how often this item will be chosen out of all the items in the array. Items with higher weights will be used more often (chance is _this item weight ⁄ total of all considered items' weights_)
+        * **weight_difficulty**: an Object with "easy", "normal" and "hard" that act as modifier for weight based on difficulty. Want more chance to get a diamond sword in hard? This is the tag for you!
+        * **dimension**: a list of dimension IDs where this item will be applied
         * **enchantments**: an Array of the enchantments that will apply to the item
             * [**chance** (Object)](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/Chance): chance to apply this enchantment.
             * **id**: enchantment id
@@ -47,7 +49,7 @@ That's a list of all the keys available for the attribute object, if (_optional_
 
 ## Example
 
-In this examples Zombies have 10% chance to wear a Leather Helmet and 5% chance (increased by local difficulty) to get a Diamond Chestplate that has 50% chance to have Protection IV, is named "Cool Chestplate" and gives 10 more health to the wearer.
+In this examples Zombies have 10% chance to wear either a Leather Helmet (66%) or Diamond Helmet (33%) with chance modified by difficulty, 5% chance (increased by local difficulty) to get a Diamond Chestplate only if spawns in the the Nether that has 50% chance to have Protection IV, is named "Cool Chestplate" and gives 10 more health to the wearer.
 ```json
 {
 	"mob_id": "minecraft:zombie",
@@ -59,7 +61,21 @@ In this examples Zombies have 10% chance to wear a Leather Helmet and 5% chance 
             "items": [
                 {
                     "id": "minecraft:leather_helmet",
-                    "weight": 1
+                    "weight": 10,
+                    "weight_difficulty": {
+                        "easy": 2,
+                        "normal": 0,
+                        "hard": -2
+                    }
+                },
+                {
+                    "id": "minecraft:diamond_helmet",
+                    "weight": 5,
+                    "weight_difficulty": {
+                        "easy": -2,
+                        "normal": 0,
+                        "hard": 2
+                    }
                 }
             ]
         },
@@ -73,6 +89,7 @@ In this examples Zombies have 10% chance to wear a Leather Helmet and 5% chance 
                 {
                     "id": "minecraft:diamond_chestplate",
                     "weight": 1,
+                    "dimensions": [-1],
                     "enchantments": [
                         {
                             "id": "minecraft:protection",
