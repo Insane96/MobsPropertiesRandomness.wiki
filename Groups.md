@@ -18,7 +18,8 @@ It's pretty simple, the jsons have a name to set the group name and a list of mo
         "minecraft:spider",
         "minecraft:creeper"
     ]
-}```
+}
+```
 
 Then you can use the group name into a mob json
 
@@ -28,4 +29,5 @@ Then you can use the group name into a mob json
     "attributes": {
         "..."
     }
-}```
+}
+```
