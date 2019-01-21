@@ -23,7 +23,7 @@ That's a list of all the keys available for the attribute object, if (_optional_
 * **id**: id of the attribute, [those are available as vanilla minecraft](https://minecraft.gamepedia.com/Attribute#Attributes_available_on_all_living_entities)
 * **modifier**: (Object) min and max values for the increase / decrease of the attribute
     * **min**: minimum percentage of increase / decrease of the attribute value
-    * **max**: maximum percentage of increase / decrease of the attribute value
+    * **max**: maximum percentage of increase / decrease of the attribute value (optional, if omitted will be equal to min)
 * **is_flat**: True if _min_ and _max_ values will be treated as flat values to set as new attribute and not percentages (_optional_, defaults to false)
 * **affected_by_difficulty**: true if _min_ and _max_ values should be multiplied by difficulty (0.5 in easy, 1.0 in normal and 2.0 in hard) or local difficulty (_optional_, defaults to false if _difficulty_ is not present, true otherwise)
 * **difficulty**: (Object) tags to change how the difficulty behaves on the values. (_optional_)
