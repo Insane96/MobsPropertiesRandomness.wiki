@@ -1,6 +1,6 @@
 Welcome to the Mobs Properties Randomness wiki!
 
-**The informations on this wiki apply for 2.2.0**
+**The informations on this wiki apply for 2.2.x**
 
 Here you can learn how to use the mod.
 
