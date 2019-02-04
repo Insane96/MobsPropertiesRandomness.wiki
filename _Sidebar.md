@@ -13,7 +13,7 @@
 * [Ghast](https://github.com/Insane-96/MobRandomness/wiki/Ghast)
 
 ### Other Mods
-* [Other Mods' Items](https://github.com/Insane-96/MobRandomness/wiki/Tinkers'-Construct)
+* [Other Mods' Items](https://github.com/Insane-96/MobRandomness/wiki/Other-Mods'-Items)
 
 ### Utils
 * [Chance](https://github.com/Insane-96/MobRandomness/wiki/Chance)
