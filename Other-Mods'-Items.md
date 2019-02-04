@@ -1,7 +1,8 @@
-## Adding Tinkers' Construct Items as Equipment
+## Adding Other mods Items as equipment
 
-You can add TConstruct items as equipment using the CraftTweaker mod.
-* First off get your TConstruct item in your hand.
+You can add any item from any mod to the equipment ... the problem is that some mods use NBT, like TConstruct that uses NBT to know which material is the item made of. In this tutorial I'll show how to use CraftTweaker to get items NBT and as an example mod I'll use Tinker's Contruct.
+
+* First off get your TConstruct (or whatever other mod) item in your hand.
 ![TConstruct item in your hotbar](https://i.imgur.com/heIRBeL.png)
 
 * Run the command `/ct hand`, you'll get something like this:
