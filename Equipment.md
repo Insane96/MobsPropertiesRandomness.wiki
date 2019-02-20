@@ -50,7 +50,7 @@ That's a list of all the keys available for the attribute object, if (_optional_
 
 ## Example
 
-In this examples Zombies have 10% chance to wear either a Leather Helmet (66%) or Diamond Helmet (33%) with chance modified by difficulty, 5% chance (increased by local difficulty) to get a Diamond Chestplate only if spawns in the the Nether that has 50% chance to have Protection IV, is named "Cool Chestplate" and gives 10 more health to the wearer.
+In this examples Zombies have 10% chance to wear either a Leather Helmet (66%) or Diamond Helmet (33%) with chance modified by difficulty, 5% chance (increased by local difficulty) to get a Diamond Chestplate only if spawns in the the Nether that has 50% chance to have Protection IV, is named "Cool Chestplate", gives 10 more health to the wearer and has 50% chance to drop on Zombie's death.
 ```json
 {
 	"mob_id": "minecraft:zombie",
@@ -91,6 +91,7 @@ In this examples Zombies have 10% chance to wear either a Leather Helmet (66%) o
                     "id": "minecraft:diamond_chestplate",
                     "weight": 1,
                     "dimensions": [-1],
+                    "drop_chance": 50,
                     "enchantments": [
                         {
                             "id": "minecraft:protection",
