@@ -23,14 +23,15 @@ That's a list of all the keys available for the attribute object, if (_optional_
 * **id**: id of the attribute, [those are available as vanilla minecraft](https://minecraft.gamepedia.com/Attribute#Attributes_available_on_all_living_entities)
 * **modifier**: (Object) min and max values for the increase / decrease of the attribute
     * **min**: minimum percentage of increase / decrease of the attribute value
-    * **max**: maximum percentage of increase / decrease of the attribute value (optional, if omitted will be equal to min)
-* **is_flat**: True if _min_ and _max_ values will be treated as flat values to set as new attribute and not percentages (_optional_, defaults to false)
-* **affected_by_difficulty**: true if _min_ and _max_ values should be multiplied by difficulty (0.5 in easy, 1.0 in normal and 2.0 in hard) or local difficulty (_optional_, defaults to false if _difficulty_ is not present, true otherwise)
-* **difficulty**: (Object) tags to change how the difficulty behaves on the values. (_optional_)
-    * **affects_max_only**: If true, only the _max_ value will be affected by the difficulty (_optional_, defaults to false)
-    * **is_local_difficulty**: (true/false) if the chance should be multiplied by the [local difficulty](https://minecraft.gamepedia.com/Difficulty#Regional_difficulty), instead of Easy (x0.5), Normal (x1.0) or Hard (x2.0) (by default, those multiplicative values can be changed globally in the config). (_optional_, defaults to false)
-    * **multiplier**: multiplier for the difficulty, or local difficulty (_optional_, defaults to 1.0)
-* **dimensions**: a list of dimensions ids (0 = overworld, -1 = nether, 1 = end) where this attribute modifier should be applied. (_optional_, if omitted the attribute modifier will be applied no matter in what dimension)
+    * **max** (_optional_): maximum percentage of increase / decrease of the attribute value (if omitted will be equal to min)
+* **is_flat** (_optional_): True if _min_ and _max_ values will be treated as flat values to set as new attribute and not percentages (defaults to false)
+* **affected_by_difficulty** (_optional_): true if _min_ and _max_ values should be multiplied by difficulty (0.5 in easy, 1.0 in normal and 2.0 in hard) or local difficulty (defaults to false if _difficulty_ is not present, true otherwise)
+* **difficulty** (_optional_): (Object) tags to change how the difficulty behaves on the values.
+    * **affects_max_only** (_optional_): If true, only the _max_ value will be affected by the difficulty (defaults to false)
+    * **is_local_difficulty** (_optional_): (true/false) if the chance should be multiplied by the [local difficulty](https://minecraft.gamepedia.com/Difficulty#Regional_difficulty), instead of Easy (x0.5), Normal (x1.0) or Hard (x2.0) (by default, those multiplicative values can be changed globally in the config). (defaults to false)
+    * **multiplier** (_optional_): multiplier for the difficulty, or local difficulty (defaults to 1.0)
+* **dimensions** (_optional_): a list of dimensions ids (0 = overworld, -1 = nether, 1 = end) where this attribute modifier should be applied. (if omitted the attribute modifier will be applied no matter in what dimension)
+* **biomes** (_optional_): a list of biome ids (if modded biomes the mod namespace must be specified, e.g. "traverse:autumnal_forest") where this attribute modifier should be applied if the mob spawns in this listed biomes. (if omitted the attribute modifier will be applied no matter in what biome)
 
 ## Example
 
