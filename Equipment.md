@@ -29,24 +29,24 @@ This example will make _zombies_ have _15% chance_ to spawn with iron or diamond
 ## Equipment ("equipment")
 That's a list of all the keys available for the attribute object, if (_optional_) is not present then the key is REQUIRED.
 * **head**/**chest**/**legs**/**feets**/**main_hand**/**off_hand**: the equipment slot
-    * **override_vanilla**: true if the equipment in the slot should be replaced (or removed) by one of the following items. E.g. Zombies can naturally spawn with armor, with this set to true, if a zombie spawns with armor or items in hand, those equipment can be replaced by the one in _items_ or removed if chance doesn't match. Be aware that this may replace even other mods equipment changes. (_optional_, defaults to false)
-    * **replace_only**: if true the equipment will be applied to the slot only if the mob spawned with something in that slot
+    * **override_vanilla** (_optional_): true if the equipment in the slot should be replaced (or removed) by one of the following items. E.g. Zombies can naturally spawn with armor, with this set to true, if a zombie spawns with armor or items in hand, those equipment can be replaced by the one in _items_ or removed if chance doesn't match. Be aware that this may replace even other mods equipment changes. (defaults to false)
+    * **replace_only** (_optional_): if true the equipment will be applied to the slot only if the mob spawned with something in that slot (defaults to false)
     * [**chance** (Object)](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/Chance): percentage chance to set an item to the above slot.
     * **items**: An array with all the possible items to apply to the above slot
         * **id**: the item id
-        * **data**: meta of the item (e.g. for stained glass colors or stone variants)
+        * **data** (_optional_): meta of the item (e.g. for stained glass colors or stone variants) (defaults to 0)
         * **weight**: determines how often this item will be chosen out of all the items in the array. Items with higher weights will be used more often (chance is _this item weight ⁄ total of all considered items' weights_)
-        * **weight_difficulty**: an Object with "easy", "normal" and "hard" that act as modifier for weight based on difficulty. Want more chance to get a diamond sword in hard? This is the tag for you!
-        * **drop_chance**: percentage chance for a mob to drop this item on death. This is affected by Looting as 1% increase per Looting level
-        * **dimension**: a list of dimension IDs where this item will be applied
-        * **enchantments**: an Array of the enchantments that will apply to the item
+        * **weight_difficulty** (_optional_): an Object with "easy", "normal" and "hard" that act as modifier for weight based on difficulty. Want more chance to get a diamond sword in hard? This is the tag for you!
+        * **drop_chance** (_optional_): percentage chance for a mob to drop this item on death. This is affected by Looting as 1% increase per Looting level (defaults to vanilla drop chance)
+        * **dimension** (_optional_): a list of dimension IDs where this item will be applied
+        * **enchantments** (_optional_): an Array of the enchantments that will apply to the item
             * [**chance** (Object)](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/Chance): chance to apply this enchantment.
-            * **id**: enchantment id
-            * **level**: enchantment min and max level
+            * **id**: enchantment id or "random". With "random" a random enchantment will be choosen out of all the possible enchantments for the item (to get an enchanted book you need to have item id as "enchanted_book" and not as book).
+            * **level** (_optional_): enchantment min and max level (min and max default to 1)
                 * **min**: minimum level of the enchantment
                 * **max**: maximum level of the enchantment (optional, if omitted will be equal to _min_)
-        * **attributes**: A list of [Item Attributes](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/Item-Attributes), really similar to loot tables attributes.
-        * **nbt**: A string reppresenting custom NBT data given to the item (E.g. custom names, lore, etc.) (_optional_)
+        * **attributes** (_optional_): A list of [Item Attributes](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/Item-Attributes), really similar to loot tables attributes.
+        * **nbt** (_optional_): A string reppresenting custom NBT data given to the item (E.g. custom names, lore, etc.)
 
 ## Example
 
