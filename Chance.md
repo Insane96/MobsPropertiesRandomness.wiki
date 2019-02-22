@@ -16,7 +16,7 @@ The chance object is used to set the percentage chance from something to happen,
 			"id": "minecraft:fire_resistance",
 			"chance": {
 				"amount": 30.0,
-                "affected_by_difficulty": true,
+				"affected_by_difficulty": true,
 				"is_local_difficulty": true,
 				"multiplier": 1.5
 			},
