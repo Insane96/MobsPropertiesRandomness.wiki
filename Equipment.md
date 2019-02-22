@@ -38,7 +38,8 @@ That's a list of all the keys available for the attribute object, if (_optional_
         * **weight**: determines how often this item will be chosen out of all the items in the array. Items with higher weights will be used more often (chance is _this item weight ⁄ total of all considered items' weights_)
         * **weight_difficulty** (_optional_): an Object with "easy", "normal" and "hard" that act as modifier for weight based on difficulty. Want more chance to get a diamond sword in hard? This is the tag for you!
         * **drop_chance** (_optional_): percentage chance for a mob to drop this item on death. This is affected by Looting as 1% increase per Looting level (defaults to vanilla drop chance)
-        * **dimension** (_optional_): a list of dimension IDs where this item will be applied
+        * **dimension** (_optional_): a list of dimension IDs where this item will be applied (if omitted the item will be applied no matter in what dimension)
+        * **biomes** (_optional_): a list of biome IDs (if modded biomes the mod namespace must be specified, e.g. "traverse:autumnal_forest") where this item should be applied. (if omitted the item will be applied no matter in what biome)
         * **enchantments** (_optional_): an Array of the enchantments that will apply to the item
             * [**chance** (Object)](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/Chance): chance to apply this enchantment.
             * **id**: enchantment id or "random". With "random" a random enchantment will be choosen out of all the possible enchantments for the item (to get an enchanted book you need to have item id as "enchanted_book" and not as book).
