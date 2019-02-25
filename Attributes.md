@@ -33,6 +33,11 @@ That's a list of all the keys available for the attribute object, if (_optional_
 * **dimensions** (_optional_): a list of dimensions ids (0 = overworld, -1 = nether, 1 = end) where this attribute modifier should be applied. (if omitted the attribute modifier will be applied no matter in what dimension)
 * **biomes** (_optional_): a list of biome ids (if modded biomes the mod namespace must be specified, e.g. "traverse:autumnal_forest") where this attribute modifier should be applied if the mob spawns in this listed biomes. (if omitted the attribute modifier will be applied no matter in what biome)
 
+## Note on Multiple modifiers
+
+Multiple modifiers of the same attribute on the same mob will be additive.
+E.g. a Zombie with 50% bonus health and another 100% bonus health will have 150% bonus health
+
 ## Example
 
 This example gives from 0% to 15% more movement speed to Creepers. Sets his health to 40 (20 hearts). Plus between 5%/10%/20% 
