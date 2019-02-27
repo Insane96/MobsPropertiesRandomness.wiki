@@ -4,4 +4,7 @@ Welcome to the Mobs Properties Randomness wiki!
 
 Here you can learn how to use the mod.
 
+You can even use a Web App to generate the JSONs without need to touch a single line.
+Be aware that is still WIP: https://insane-96.github.io/MobsPropertiesRandomness-GUI/
+
 [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/Getting-Started)
