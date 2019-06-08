@@ -10,4 +10,4 @@ Here you can learn how to use the mod.
 
 You can even use the Web App to generate the JSONs without need to touch a single JSON line. Just generate the JSON and paste it into a file.
 
-Be aware that is still WIP: https://insane-96.github.io/MobsPropertiesRandomness-GUI/
+Be aware that is still WIP: https://insane96.github.io/MobsPropertiesRandomness-GUI/
