@@ -8,6 +8,6 @@ Here you can learn how to use the mod.
 
 ## Web App
 
-You can even use the Web App to generate the JSONs without need to touch a single JSON line. Just generate the JSON and paste it into a file.
+You can even use the Web App to generate the JSONs without need to touch a single JSON line. Just generate the JSON and put it in the mobs folder.
 
 Be aware that is still WIP: https://insane96.github.io/MobsPropertiesRandomness-GUI/
