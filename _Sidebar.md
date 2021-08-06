@@ -1,3 +1,4 @@
+## 1.12
 ### Main
 * [Home](https://github.com/Insane-96/MobRandomness/wiki)
 * [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/Getting-Started)
@@ -19,3 +20,9 @@
 * [Chance](https://github.com/Insane-96/MobRandomness/wiki/Chance)
 * [Item Attributes](https://github.com/Insane-96/MobRandomness/wiki/Item-Attributes)
 * [Groups](https://github.com/Insane-96/MobRandomness/wiki/Groups)
+
+## 1.16
+### Main
+* [Home](https://github.com/Insane-96/MobRandomness/wiki)
+* [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/Getting-Started)
+* [Config](https://github.com/Insane-96/MobRandomness/wiki/Config)
