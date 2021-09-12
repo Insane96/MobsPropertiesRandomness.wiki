@@ -4,6 +4,11 @@
 * [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Getting-Started)
 * [Config](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Config)
 
+### Mob Specific Modifiers
+* [Creeper](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Creeper)
+* [Ghast](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Ghast)
+* [Phantom](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Phantom)
+
 ## 1.12
 ### Main
 * [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Getting-Started)
