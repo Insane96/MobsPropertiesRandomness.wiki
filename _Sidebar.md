@@ -12,7 +12,7 @@
 
 ### Modifiers
 * [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/Potion-Effects)
-* [Attributes](https://github.com/Insane-96/MobRandomness/wiki/1.12-Attributes)
+* [Attributes](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Attributes)
 * [Equipment](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/Equipment)
 
 ### Mob Specific Modifiers
