@@ -6,7 +6,6 @@
 
 ## 1.12
 ### Main
-* [Home](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Home)
 * [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Getting-Started)
 * [Config](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Config)
 
