@@ -4,10 +4,18 @@
 * [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Getting-Started)
 * [Config](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Config)
 
-### Mob Specific Modifiers
+### Mob Specific Properties
 * [Creeper](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Creeper)
 * [Ghast](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Ghast)
 * [Phantom](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Phantom)
+
+### Other Objects
+* [Range](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Range)
+* [Modifiable Value](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Modifiable-Value)
+
+### Modifiers
+* [Difficulty](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Difficulty-Modifier)
+* [Position](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Position-Modifier)
 
 ## 1.12
 ### Main
@@ -19,7 +27,7 @@
 * [Attributes](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Attributes)
 * [Equipment](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.12]-Equipment)
 
-### Mob Specific Modifiers
+### Mob Specific Properties
 * [Creeper](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Creeper)
 * [Ghast](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Ghast)
 
