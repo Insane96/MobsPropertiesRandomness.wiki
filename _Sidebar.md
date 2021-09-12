@@ -1,28 +1,28 @@
 ## 1.16
 ### Main
-* [Home](https://github.com/Insane-96/MobRandomness/1.16/wiki)
-* [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/1.16/Getting-Started)
-* [Config](https://github.com/Insane-96/MobRandomness/wiki/1.16/Config)
+* [Home](https://github.com/Insane-96/MobRandomness/wiki)
+* [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/Getting-Started)
+* [Config](https://github.com/Insane-96/MobRandomness/wiki/Config)
 
 ## 1.12
 ### Main
 * [Home](https://github.com/Insane-96/MobRandomness/wiki)
-* [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/1.12/Getting-Started)
-* [Config](https://github.com/Insane-96/MobRandomness/wiki/1.12/Config)
+* [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/Getting-Started)
+* [Config](https://github.com/Insane-96/MobRandomness/wiki/Config)
 
 ### Modifiers
-* [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/1.12/Potion-Effects)
-* [Attributes](https://github.com/Insane-96/MobRandomness/wiki/1.12/Attributes)
-* [Equipment](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/1.12/Equipment)
+* [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/Potion-Effects)
+* [Attributes](https://github.com/Insane-96/MobRandomness/wiki/Attributes)
+* [Equipment](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/Equipment)
 
 ### Mob Specific Modifiers
-* [Creeper](https://github.com/Insane-96/MobRandomness/wiki/1.12/Creeper)
-* [Ghast](https://github.com/Insane-96/MobRandomness/wiki/1.12/Ghast)
+* [Creeper](https://github.com/Insane-96/MobRandomness/wiki/Creeper)
+* [Ghast](https://github.com/Insane-96/MobRandomness/wiki/Ghast)
 
 ### Other Mods
-* [Other Mods' Items](https://github.com/Insane-96/MobRandomness/wiki/1.12/Other-Mods'-Items)
+* [Other Mods' Items](https://github.com/Insane-96/MobRandomness/wiki/Other-Mods'-Items)
 
 ### Utils
-* [Chance](https://github.com/Insane-96/MobRandomness/wiki/1.12/Chance)
-* [Item Attributes](https://github.com/Insane-96/MobRandomness/wiki/1.12/Item-Attributes)
-* [Groups](https://github.com/Insane-96/MobRandomness/wiki/1.12/Groups)
+* [Chance](https://github.com/Insane-96/MobRandomness/wiki/Chance)
+* [Item Attributes](https://github.com/Insane-96/MobRandomness/wiki/Item-Attributes)
+* [Groups](https://github.com/Insane-96/MobRandomness/wiki/Groups)
