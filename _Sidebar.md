@@ -4,6 +4,11 @@
 * [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Getting-Started)
 * [Config](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Config)
 
+### Properties
+* [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Potion-Effects)
+* [Attributes](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Attributes)
+* [Equipment](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.16]-Equipment)
+
 ### Mob Specific Properties
 * [Creeper](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Creeper)
 * [Ghast](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Ghast)
