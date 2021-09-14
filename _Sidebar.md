@@ -5,8 +5,8 @@
 * [Config](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Config)
 
 ### Properties
-* [Potion Effect](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Potion-Effect)
-* [Attribute](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Attribute)
+* [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Potion-Effects)
+* [Attributes](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Attributes)
 * [Equipment](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.16]-Equipment)
 
 ### Mob Specific Properties
