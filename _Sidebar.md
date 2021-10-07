@@ -4,6 +4,7 @@
 * [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Getting-Started)
 * [Config](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Config)
 * [Groups](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Groups)
+* [Presets](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Presets)
 
 ### Properties
 * [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Potion-Effects)
