@@ -1,7 +1,7 @@
 ## 1.16
 ### Main
 * [Home](https://github.com/Insane-96/MobRandomness/wiki)
-* [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Getting-Started)
+* [Mobs](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Mobs)
 * [Config](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Config)
 * [Groups](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Groups)
 * [Presets](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Presets)
