@@ -11,6 +11,7 @@
 * [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Potion-Effects)
 * [Attributes](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Attributes)
 * [Equipment](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.16]-Equipment)
+* [On Hit Effects](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.16]-On-Hit-Effects)
 
 ### Mob Specific Properties
 * [Creeper](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Creeper)
