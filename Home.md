@@ -1,6 +1,6 @@
 Welcome to the Mobs Properties Randomness wiki!
 
-**The informations on this wiki apply for version Beta 3.2.2**  
+**The informations on this wiki apply for version 3.2.3**  
 
 Start here: [Mobs](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Mobs)
 
