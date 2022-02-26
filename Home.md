@@ -2,6 +2,8 @@ Welcome to the Mobs Properties Randomness wiki!
 
 **The informations on this wiki apply for version 3.2.3**  
 
+This mod aims to change mobs properties (equipment, attributes and more) by just using json files.  
+
 Start here: [Mobs](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Mobs)
 
 (If need the 1.12 wiki: [[1.12] Getting Started](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Getting-Started))
