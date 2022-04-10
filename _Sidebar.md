@@ -1,30 +1,30 @@
 ## 1.16-1.18
 ### Main
 * [Home](https://github.com/Insane-96/MobRandomness/wiki)
-* [Examples](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Examples)
-* [Mobs](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Mobs)
-* [Config](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Config)
-* [Groups](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Groups)
-* [Presets](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Presets)
+* [Examples](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Examples)
+* [Mobs](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Mobs)
+* [Config](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Config)
+* [Groups](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Groups)
+* [Presets](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Presets)
 
 ### Properties
-* [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Potion-Effects)
-* [Attributes](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Attributes)
-* [Equipment](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.16]-Equipment)
-* [On Hit Effects](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.16]-On-Hit-Effects)
+* [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Potion-Effects)
+* [Attributes](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Attributes)
+* [Equipment](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.16+]-Equipment)
+* [On Hit Effects](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.16+]-On-Hit-Effects)
 
 ### Mob Specific Properties
-* [Creeper](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Creeper)
-* [Ghast](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Ghast)
-* [Phantom](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Phantom)
+* [Creeper](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Creeper)
+* [Ghast](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Ghast)
+* [Phantom](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Phantom)
 
 ### Other Objects
-* [Range](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Range)
-* [Modifiable Value](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Modifiable-Value)
+* [Range](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Range)
+* [Modifiable Value](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Modifiable-Value)
 
 ### Modifiers
-* [Difficulty](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Difficulty-Modifier)
-* [Position](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Position-Modifier)
+* [Difficulty](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Difficulty-Modifier)
+* [Position](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Position-Modifier)
 
 ## 1.12
 ### Main
