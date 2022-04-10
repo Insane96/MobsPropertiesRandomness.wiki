@@ -22,6 +22,9 @@
 * [Range](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Range)
 * [Modifiable Value](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Modifiable-Value)
 
+### Conditions
+* [Advancements Done](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Advancements)
+
 ### Modifiers
 * [Difficulty](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Difficulty-Modifier)
 * [Position](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Position-Modifier)
