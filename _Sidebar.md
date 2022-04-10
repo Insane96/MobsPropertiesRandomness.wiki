@@ -1,4 +1,4 @@
-## 1.16
+## 1.16-1.18
 ### Main
 * [Home](https://github.com/Insane-96/MobRandomness/wiki)
 * [Examples](https://github.com/Insane-96/MobRandomness/wiki/[1.16]-Examples)
