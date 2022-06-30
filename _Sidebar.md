@@ -28,6 +28,7 @@
 ### Modifiers
 * [Difficulty](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Difficulty-Modifier)
 * [Position](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Position-Modifier)
+* [Time Existed](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Time-Existed-Modifier)
 
 ## 1.12
 ### Main
