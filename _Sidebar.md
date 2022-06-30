@@ -1,53 +1,53 @@
 ## 1.16-1.18
 ### Main
-* [Home](https://github.com/Insane-96/MobRandomness/wiki)
-* [Examples](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Examples)
-* [Mobs](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Mobs)
-* [Config](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Config)
-* [Groups](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Groups)
-* [Presets](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Presets)
+* [Home](https://github.com/Insane96/MobsPropertiesRandomness/wiki)
+* [Examples](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Examples)
+* [Mobs](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Mobs)
+* [Config](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Config)
+* [Groups](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Groups)
+* [Presets](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Presets)
 
 ### Properties
-* [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Potion-Effects)
-* [Attributes](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Attributes)
+* [Potion Effects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Potion-Effects)
+* [Attributes](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Attributes)
 * [Equipment](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.16+]-Equipment)
 * [On Hit Effects](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.16+]-On-Hit-Effects)
 
 ### Mob Specific Properties
-* [Creeper](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Creeper)
-* [Ghast](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Ghast)
-* [Phantom](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Phantom)
+* [Creeper](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Creeper)
+* [Ghast](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Ghast)
+* [Phantom](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Phantom)
 
 ### Other Objects
-* [Range](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Range)
-* [Modifiable Value](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Modifiable-Value)
+* [Range](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Range)
+* [Modifiable Value](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Modifiable-Value)
 
 ### Conditions
-* [Advancements Done](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Advancements)
+* [Advancements Done](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Advancements)
 
 ### Modifiers
-* [Difficulty](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Difficulty-Modifier)
-* [Position](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Position-Modifier)
-* [Time Existed](https://github.com/Insane-96/MobRandomness/wiki/[1.16+]-Time-Existed-Modifier)
+* [Difficulty](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Difficulty-Modifier)
+* [Position](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Position-Modifier)
+* [Time Existed](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Time-Existed-Modifier)
 
 ## 1.12
 ### Main
-* [Getting Started](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Getting-Started)
-* [Config](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Config)
+* [Getting Started](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Getting-Started)
+* [Config](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Config)
 
 ### Modifiers
-* [Potion Effects](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Potion-Effects)
-* [Attributes](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Attributes)
+* [Potion Effects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Potion-Effects)
+* [Attributes](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Attributes)
 * [Equipment](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.12]-Equipment)
 
 ### Mob Specific Properties
-* [Creeper](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Creeper)
-* [Ghast](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Ghast)
+* [Creeper](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Creeper)
+* [Ghast](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Ghast)
 
 ### Other Mods
-* [Other Mods' Items](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Other-Mods'-Items)
+* [Other Mods' Items](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Other-Mods'-Items)
 
 ### Utils
-* [Chance](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Chance)
-* [Item Attributes](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Item-Attributes)
-* [Groups](https://github.com/Insane-96/MobRandomness/wiki/[1.12]-Groups)
+* [Chance](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Chance)
+* [Item Attributes](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Item-Attributes)
+* [Groups](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Groups)
