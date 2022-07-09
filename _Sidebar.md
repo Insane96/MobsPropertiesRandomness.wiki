@@ -10,8 +10,8 @@
 ### Properties
 * [Potion Effects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Potion-Effects)
 * [Attributes](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Attributes)
-* [Equipment](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.16+]-Equipment)
-* [On Hit Effects](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.16+]-On-Hit-Effects)
+* [Equipment](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Equipment)
+* [On Hit Effects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-On-Hit-Effects)
 
 ### Mob Specific Properties
 * [Creeper](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Creeper)
@@ -31,7 +31,7 @@
 * [Time Existed](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Time-Existed-Modifier)
 
 ## Other Mods
-* [Tinkers' Construct](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.18+]-TConstruct)
+* [Tinkers' Construct](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.18+]-TConstruct)
 
 ## 1.12
 ### Main
@@ -41,7 +41,7 @@
 ### Modifiers
 * [Potion Effects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Potion-Effects)
 * [Attributes](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Attributes)
-* [Equipment](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.12]-Equipment)
+* [Equipment](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Equipment)
 
 ### Mob Specific Properties
 * [Creeper](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Creeper)
