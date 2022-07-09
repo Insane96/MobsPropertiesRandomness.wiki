@@ -30,6 +30,9 @@
 * [Position](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Position-Modifier)
 * [Time Existed](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Time-Existed-Modifier)
 
+## Other Mods
+* [Tinkers' Construct](https://github.com/Insane-96/MobsPropertiesRandomness/wiki/[1.18+]-TConstruct)
+
 ## 1.12
 ### Main
 * [Getting Started](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Getting-Started)
