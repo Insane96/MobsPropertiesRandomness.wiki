@@ -12,6 +12,7 @@
 * [Attributes](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Attributes)
 * [Equipment](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Equipment)
 * [On Hit Effects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-On-Hit-Effects)
+* [NBT](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.18+]-NBT)
 
 ### Mob Specific Properties
 * [Creeper](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Creeper)
