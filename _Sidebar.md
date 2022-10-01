@@ -1,7 +1,6 @@
 ## 1.16-1.18
 ### Main
 * [Home](https://github.com/Insane96/MobsPropertiesRandomness/wiki)
-* [Examples](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Examples)
 * [Mobs](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Mobs)
 * [Config](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Config)
 * [Groups](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Groups)
