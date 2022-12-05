@@ -3,7 +3,7 @@ This value can also be modified with modifiers.
 
 ## Range
 * **`range`**: (Object) the object that contains all the range properties or a numeric value setting both min and max to that value.
-    * **`min`**: minimum value
+    * **`min`**: minimum value. `value` is an alias 
     * **`max`**: maximum value. Can be omitted and will be equal to min
     * **`round`**: the decimal places to round the random value between min and max after applying modifiers
 
@@ -19,6 +19,12 @@ equals to:
 "range": {
     "min": 10,
     "max": 10
+}
+```
+that equals to:
+```json
+"range": {
+    "value": 10
 }
 ```
 
