@@ -14,7 +14,7 @@ You can set add a random absorption amount to a mob
 ```json
 {
     "mob_id": "minecraft:zombie",
-    "nbt": [
+    "set_nbt": [
         {
             "nbt_tag": "AbsorptionAmount",
             "type": "double",
@@ -32,7 +32,7 @@ This makes a zombie have 70% chance to spawn with the ability to break blocks.
 ```json
 {
     "mob_id": "minecraft:zombie",
-    "nbt": [
+    "set_nbt": [
         {
             "nbt_tag": "enhancedai:miner",
             "type": "boolean",
