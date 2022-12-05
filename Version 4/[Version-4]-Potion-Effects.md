@@ -4,15 +4,15 @@ You can add potion effects by using the object array `potion_effects`.
 * **`potion_effects`**: An array of potion effects
     * A potion effect
         * **`id`**: id of the potion effect. This is mandatory.
-        * **`amplifier`**: [Range Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Range) representing the min and max possible levels that the potion effect can have. Remember that levels start from 0, so amplifier 0 is potion effect level I, amplifier 1 = potion level II, etc. If omitted the effect will be level I
-        * **`chance`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Modifiable-Value) rapresenting the percentage chance (between 0 and 1) to apply the effect. If omitted the effect will always be applied.
-        * **`duration`**: [Range Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Range) representing the duration (in seconds) of the potion effect. Mostly used for [events](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version 4]-Events)
+        * **`amplifier`**: [Range Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Range) representing the min and max possible levels that the potion effect can have. Remember that levels start from 0, so amplifier 0 is potion effect level I, amplifier 1 = potion level II, etc. If omitted the effect will be level I
+        * **`chance`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Modifiable-Value) rapresenting the percentage chance (between 0 and 1) to apply the effect. If omitted the effect will always be applied.
+        * **`duration`**: [Range Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Range) representing the duration (in seconds) of the potion effect. Mostly used for [events](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Events), if omitted will default to "infinite" duration
         * **`ambient`**: If true particles will be like the ones from Beacons, barely visible. 
         * **`hide_particles`**: If true particles will be hidden.
-        * **`world_whitelist`**: [World Whitelist Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-World-Whitelist)
+        * **`world_whitelist`**: [World Whitelist Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-World-Whitelist)
 
 ## Notes
-Potion effects on creepers will not generate a cloud on explosion
+Potion effects with duration higher than 60 minutes on creepers will not generate a cloud on explosion
 
 ## Examples
 This example will make creepers have 15% chance to get Resistance I on spawn. (amplifier is omitted and defaults to I)

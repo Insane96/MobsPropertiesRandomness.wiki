@@ -23,28 +23,27 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
 * **`entity_tag`**: entity type tag. Either this or `mob_id` must be present
 * **`conditions`**: [Conditions](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Conditions)
 * **`potion_effects`**: [Potion Effects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Potion-Effects)
-
-* **`attributes`**: [Attributes](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Attributes)
-* **`equipment`**: [Equipment](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Equipment)
-* **`on_hit_effects`**: [On Hit Effects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-On-Hit-Effects)
-* **mob specific properties**: [Creeper](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Creeper), [Ghast](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Ghast), [Phantom](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Phantom)
+* **`attributes`**: [Attributes](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Attributes)
+* **`equipment`**: [Equipment](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Equipment)
+* **`on_hit_effects`**: [On Hit Effects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-On-Hit-Effects)
+* **mob specific properties**: [Creeper](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Creeper), [Ghast](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Ghast), [Phantom](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Phantom)
 * **`loot_table`**: A string containing the loot table to apply to the mob. Useful for presets
-* **`silent`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Modifiable-Value) percentage chance (between 0 and 1) for mob to be silent on spawn
-* **`experience_multiplier`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Modifiable-Value) multiplier for experience dropped by the mob 
+* **`silent`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Modifiable-Value) percentage chance (between 0 and 1) for mob to be silent on spawn
+* **`experience_multiplier`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Modifiable-Value) multiplier for experience dropped by the mob 
 * **`custom_name`**: 
-    * **`chance`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Modifiable-Value) percentage chance (between 0 and 1) for mob to get a name from the list on spawn
+    * **`chance`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Modifiable-Value) percentage chance (between 0 and 1) for mob to get a name from the list on spawn
     * **`overrides`**: a string list of custom names to apply to the mob.
     * **`prefixes`**: a string list of prefixes to prepend to the mob's name. Works with `override`.
     * **`suffixes`**: a string list of suffixes to append to the mob's name. Works with `override`.
-* **`nbt`**: A List of [Nbt Objects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.18+]-NBT).
+* **`nbt`**: A List of [Nbt Objects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-NBT).
 * **`raw_nbt`**: A string representing the nbt of the mob. Will be applied to the mob on spawn
-* **`presets`**: [Check here for more about presets](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Presets)
+* **`presets`**: [Check here for more about presets](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Presets)
     * **`mode`**: How will the preset behave with the other properties in the file.  
     "exclusive": when the preset is chosen the other properties will not apply. This is the default behaviour  
     "before": the preset properties are applied before the mob properties. Note that equipment from mob properties will only apply with "override" set to true  
     "after": the preset properties are applied after the mob properties. Note that equipment from the preset will only apply with "override" set to true
-    * **`chance`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Modifiable-Value) percentage chance (between 0 and 1) for mob to get a preset applied
-    * **`list`**: a [Weighted Presets](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Presets#Weighted-Preset) list
+    * **`chance`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Modifiable-Value) percentage chance (between 0 and 1) for mob to get a preset applied
+    * **`list`**: a [Weighted Presets](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Presets#Weighted-Preset) list
 
 # Reload JSONs
 Just reload data packs with `/reload`
