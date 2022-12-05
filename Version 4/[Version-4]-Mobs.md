@@ -21,8 +21,8 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
 ### These are the available properties for each mob file:
 * **`mob_id`**: id of the mob. Either this or `entity_tag` must be present
 * **`entity_tag`**: entity type tag. Either this or `mob_id` must be present
-* **`conditions`**: [Conditions](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version 4]-Conditions)
-* **`potion_effects`**: [Potion Effects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version 4]-Potion-Effects)
+* **`conditions`**: [Conditions](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Conditions)
+* **`potion_effects`**: [Potion Effects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Potion-Effects)
 
 * **`attributes`**: [Attributes](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Attributes)
 * **`equipment`**: [Equipment](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Equipment)
