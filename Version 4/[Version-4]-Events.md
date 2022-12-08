@@ -2,7 +2,7 @@ You can execute stuff when certain actions happen by using the object `events`.
 
 
 ## Events
-* **`event`**: Main object
+* **`events`**: Main object
     * **`on_attack`**: Triggered when the mob attacks
         * One OnHit Object
             * **`target`**: This is also the executioner of the mcfunction
