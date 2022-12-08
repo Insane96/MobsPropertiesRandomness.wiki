@@ -25,7 +25,7 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
 * **`potion_effects`**: [Potion Effects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Potion-Effects)
 * **`attributes`**: [Attributes](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Attributes)
 * **`equipment`**: [Equipment](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Equipment)
-* **`on_hit_effects`**: [On Hit Effects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-On-Hit-Effects)
+* **`events`**: [Events](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Events)
 * **mob specific properties**: [Creeper](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Creeper), [Ghast](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Ghast), [Phantom](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Phantom)
 * **`loot_table`**: A string containing the loot table to apply to the mob. Useful for presets
 * **`silent`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Modifiable-Value) percentage chance (between 0 and 1) for mob to be silent on spawn
