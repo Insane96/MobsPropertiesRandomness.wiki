@@ -37,7 +37,7 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
     * **`suffixes`**: a string list of suffixes to append to the mob's name. Works with `override`.
 * **`set_nbt`**: A List of [Nbt Objects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-NBT).
 * **`set_raw_nbt`**: A string representing the nbt of the mob. Will be applied to the mob on spawn
-* **`scale_pehkui`**: An object containing a list of ScalePehkui objects
+* **`scale_pehkui`**: An array containing a list of ScalePehkui objects
     * A single ScalePehkui object
         * **`scale`**: [Range Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Range) for the scale amount
         * **`scale_types`**: A string list of resource locations containing the scale types to change. All the scale types in the list will have the same scale
