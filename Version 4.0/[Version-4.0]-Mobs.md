@@ -3,7 +3,7 @@ This folder can contain two folders `presets` and `mobs`.
 So the data pack structure should look something like `<namespace>/mobs_properties_randomness/presets` and `<namespace>/mobs_properties_randomness/mobs`.
 
 Create a new .json file in the `mobs` folder with whatever name you want (names starting with an \_underscore and .comma will be ignored), and add the main key: the `mob_id` key, used to determine which mob will be affected by this JSON file. You can even use entity type tags with `entity_tag` to target multiple mobs.  
-As value you must put a valid resource location (modid:mob_id) value. E.g. `minecraft:creeper` or `#minecraft:raiders`.
+As value you must put a valid resource location (modid:mob_id) value. E.g. `minecraft:creeper` or `minecraft:raiders`.
 
 This should be the resulting json. This will target all creepers.
 ```json
@@ -14,7 +14,7 @@ This should be the resulting json. This will target all creepers.
 Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_type_tags)
 ```json
 {
-    "entity_tag": "#minecraft:raiders"
+    "entity_tag": "minecraft:raiders"
 }
 ```
 
