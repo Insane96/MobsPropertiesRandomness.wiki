@@ -12,7 +12,7 @@ You can execute stuff when certain actions happen by using the object `events`.
             * **`damage_type`**: if omitted the damage is applied with any damage type
                 * "direct": effects will apply only if the damage source is direct (basically melee damage)
                 * "indirect": effects will apply only if the damage source is indirect (e.g. projectiles)
-            * **`damage_amount`**: [Range Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Range) defining the damage range at which the event should trigger (defaults to 0~Infinite)
+            * **`damage_amount`**: [Range Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Range) defining the damage range at which the event should trigger (defaults to 0~Infinite)
             * **`potion_effects`**: a list of potion effects to apply on hit
             * **`damage_modifier`**: Modifier that applies to the damage dealt
             * **`damage_modifier_operation`**: A string value (allowed values: "add", "multiply") representing if the modifier should affect the damage additively or multiplicatively
@@ -36,7 +36,7 @@ You can execute stuff when certain actions happen by using the object `events`.
 
 ## Event
 A generic event which all the events inherith from, contains the following common properties
-* **`chance`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Modifiable-Value) rapresenting the percentage chance (between 0 and 1) for the event to trigger. If omitted the effect will always be applied.
+* **`chance`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Modifiable-Value) rapresenting the percentage chance (between 0 and 1) for the event to trigger. If omitted the effect will always be applied.
 * **`play_sound`**: Sound to play as the event triggers. Can be either a simple string with the resource location of the sound or an object as described below
     * **`sound`**: the sound id
     * **`volume`**: the volume of the sound played. Defaults to 1

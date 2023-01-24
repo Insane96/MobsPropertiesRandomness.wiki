@@ -7,7 +7,7 @@ This value can also be modified with modifiers.
     * **`max`**: maximum value. Can be omitted and will be equal to min
     * **`round`**: the decimal places to round the random value between min and max after applying modifiers
 
-Those are the base keys, after those, modifiers objects can be added, such as [Difficulty Modifier](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Difficulty-Modifier).
+Those are the base keys, after those, modifiers objects can be added, such as [Difficulty Modifier](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Difficulty-Modifier).
 Modifiers of integer values will have the decimal part truncated. E.g. An enchantment level of 2 when modified by difficulty goes to 3.4, the result will be 3. 
 
 This:

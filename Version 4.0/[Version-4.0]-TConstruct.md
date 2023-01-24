@@ -56,8 +56,8 @@ This makes zombies wield a Tinkers' Construct Axe with random materials up to ti
 
 # Modifiers
 * **`id`**: A string representing the modifier id. Mandatory
-* **`level`**: A [Range Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Range) representing the level of the modifier. If omitted will default to 1
-* **`chance`**: A [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Modifiable-Value) representing the percentage chance (between 0 and 1) to add the modifier to the tool. If omitted will default to 100%
+* **`level`**: A [Range Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Range) representing the level of the modifier. If omitted will default to 1
+* **`chance`**: A [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Modifiable-Value) representing the percentage chance (between 0 and 1) to add the modifier to the tool. If omitted will default to 100%
 
 ## Examples
 This makes zombies wield a Tinkers' Construct Pickaxe with Luck I to III

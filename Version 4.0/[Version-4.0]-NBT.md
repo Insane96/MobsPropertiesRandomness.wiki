@@ -6,7 +6,7 @@ Lets you set dynamically a mob nbt by specifying the nbt tag, the type and the v
     * **`type`**: The value type of the nbt tag  
     "double" and "integer" represent a decimal number and an integer number  
     "boolean" represent a true/false value 
-    * **`value`**: [Range Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Range) represents the value to set in the nbt tag (in case of "double" and "integer"). Instead for a "boolean" value this represents the chance (0~1) for the result to be true.
+    * **`value`**: [Range Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Range) represents the value to set in the nbt tag (in case of "double" and "integer"). Instead for a "boolean" value this represents the chance (0~1) for the result to be true.
     * **`persistent_data`**: A true/false value that represents if the NBT tag set is inside the "ForgeData" tag
 
 ## Examples

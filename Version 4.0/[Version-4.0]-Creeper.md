@@ -4,10 +4,10 @@ Those _should_ work for other mods' creepers too if they inherit the vanilla cre
 ## Creeper
 That's a list of all the keys available for the `creeper` object, all the values are optional. The creeper object on a mob that's not a creeper will do nothing.
 * **`creeper`**
-    * **`fuse`**: [Range Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Range) that changes creepers' fuse (time in ticks to explode). Vanilla is 30.
-    * **`explosion_radius`**: [Range Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Range) that changes creepers' explosion power. Vanilla is 3.
-    * **`powered_chance`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Modifiable-Value) percentage chance (between 0 and 1) for the creeper being charged on spawn.
-    * **`fire_chance`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Modifiable-Value) percentage chance (between 0 and 1) for the creeper to generate fire on explosion
+    * **`fuse`**: [Range Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Range) that changes creepers' fuse (time in ticks to explode). Vanilla is 30.
+    * **`explosion_radius`**: [Range Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Range) that changes creepers' explosion power. Vanilla is 3.
+    * **`powered_chance`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Modifiable-Value) percentage chance (between 0 and 1) for the creeper being charged on spawn.
+    * **`fire_chance`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Modifiable-Value) percentage chance (between 0 and 1) for the creeper to generate fire on explosion
     
 ## Example
 This example makes creeper:

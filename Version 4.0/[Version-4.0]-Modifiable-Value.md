@@ -11,7 +11,7 @@ This value can also be modified with modifiers.
             * **`amount`**: The amount to apply to `value` if the conditions are fulfilled
             * **`operation`**: A string value (allowed values: "add", "multiply") representing if `amount` should affect `value` additively or multiplicatively
 
-Those are the base keys, after those, modifiers objects can be added, such as [Difficulty Modifier](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4]-Difficulty-Modifier). Check the sidebar for all the modifiers.
+Those are the base keys, after those, modifiers objects can be added, such as [Difficulty Modifier](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Difficulty-Modifier). Check the sidebar for all the modifiers.
 Modifiers of integer values will have the decimal part truncated. E.g. An enchantment level of 2 when modified by difficulty goes to 3.4, will result as 3. 
 
 ## Notes
