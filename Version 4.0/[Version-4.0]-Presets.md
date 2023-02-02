@@ -16,6 +16,7 @@ A weighted preset is a combination of a preset name (the preset file without the
 * A weighted preset
     * **`id`**: The preset id (the preset file with the namespace and without the .json at end)
     * **`weight`**: The chance for the preset to be picked. Can be omitted and will default to 1
+    * **`chance`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Modifiable-Value) rapresenting the percentage chance (between 0 and 1) to apply the preset. If omitted the preset will always be applied.
     * **`world_whitelist`**: [World Whitelist Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-World-Whitelist)
 
 ## Example

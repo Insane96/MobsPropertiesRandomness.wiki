@@ -48,6 +48,7 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
     "before": the preset properties are applied before the mob properties. Note that equipment from mob properties will only apply with "override" set to true  
     "after": the preset properties are applied after the mob properties. Note that equipment from the preset will only apply with "override" set to true
     * **`chance`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Modifiable-Value) percentage chance (between 0 and 1) for mob to get a preset applied
+    * **`apply_all`**: If true, all the presets are applied, not just a random one chosen via weight
     * **`list`**: a [Weighted Presets](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Presets#Weighted-Preset) list
 
 # Reload JSONs
