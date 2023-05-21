@@ -1,6 +1,6 @@
 After installing the mod you'll be able to create a folder called `mobs_properties_randomness` in a data pack and add stuff there.  
 This folder can contain two folders `presets` and `mobs`.
-So the data pack structure should look something like `<namespace>/mobs_properties_randomness/presets` and `<namespace>/mobs_properties_randomness/mobs`.
+So the data pack structure should look something like `data/<namespace>/mobs_properties_randomness/presets` and `data/<namespace>/mobs_properties_randomness/mobs`.
 
 Create a new .json file in the `mobs` folder with whatever name you want (names starting with an \_underscore and .comma will be ignored), and add the main key: the `target` key, used to determine which mob(s) will be affected by this JSON file.  
 As value you must put a valid resource location (modid:mob_id) value. E.g. `minecraft:creeper` or `#minecraft:raiders`.
