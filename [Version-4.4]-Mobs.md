@@ -33,10 +33,7 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
 * **`set_nbt`**: ([[Nbt Objects|[Version-4.4]-NBT]] List)
 * **`set_raw_nbt`**: (String) representing the raw nbt of the mob. Will be applied to the mob on spawn
 <!-- TODO Move to page -->
-* **`scale_pehkui`**: ([[Scale Pehkui Objects|[Version-4.4]-Pehkui]] list)
-    * A single ScalePehkui object
-        * **`scale`**: ([[Range Object|[Version-4.4]-Range]]) for the scale amount
-        * **`scale_types`**: (Resource Locations list) containing the scale types to change. All the scale types in the list will have the same scale
+* **`scale_pehkui`**: ([[Scale Pehkui Objects|[Version-4.4]-Scale-Pehkui]] list)
 * **`priority`**: An integer value representing the order at which Mobs are applied. Higher priorities are applied first.
 <!-- TODO Move to page -->
 * **`presets`**: ([[Presets Object|[Version-4.4]-Presets]])
