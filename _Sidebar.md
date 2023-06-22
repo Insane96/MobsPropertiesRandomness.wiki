@@ -5,6 +5,7 @@
 
 ### [[Properties|[Version-4.4]-Mobs]]
 * [[Potion Effect|[Version-4.4]-Potion-Effect]]
+* [[Attribute|[Version-4.4]-Attribute]]
 
 ### [[Conditions|[Version-4.4]-Conditions]]
 * [[World Whitelist|[Version-4.4]-World-Whitelist]]
@@ -12,6 +13,7 @@
 * [[Game Stage|[Version-4.4]-Game-Stage]]
 
 ### [[Modifiable|[Version-4.4]-Modifiable]]
+* [[Modifiable Value|[Version-4.4]-Modifiable-Value]]
 * [[Range|[Version-4.4]-Range]]
 
 ## Version 4

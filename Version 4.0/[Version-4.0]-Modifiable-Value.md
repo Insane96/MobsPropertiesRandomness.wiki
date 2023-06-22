@@ -1,7 +1,7 @@
 The Modifiable Value object is used in the mod to set a value of a property.  
 This value can also be modified with modifiers.
 
-## Range
+## Modifiable Value
 * **`modifiable_value`**: the object that contains the modifiable values properties or a numeric value.
     * **`value`**: the value
     * **`round`**: the decimal places to round "value" to after applying modifiers
