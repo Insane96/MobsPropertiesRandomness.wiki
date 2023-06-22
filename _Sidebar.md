@@ -10,6 +10,7 @@
 * [[Equipment|[Version-4.4]-Equipment]]
   * [[Tinkers' Construct|[Version-4.4]-Tinkers'-Construct]]
 * [[NBT|[Version-4.4]-NBT]]
+* [[Events|[Version-4.4]-Events]]
 * [[Custom Name|[Version-4.4]-Custom-Name]]
 * [[Scale Pehkui|[Version-4.4]-Scale-Pehkui]]
 
@@ -21,6 +22,12 @@
 ### [[Modifiable|[Version-4.4]-Modifiable]]
 * [[Modifiable Value|[Version-4.4]-Modifiable-Value]]
 * [[Range|[Version-4.4]-Range]]
+
+### [[Modifier|[Version-4.4]-Modifier]]
+* [[Difficulty Modifier|[Version-4.4]-Difficulty-Modifier]]
+* [[Pos Modifier|[Version-4.4]-Pos-Modifier]]
+* [[Time Existed Modifier|[Version-4.4]-Time-Existed-Modifier]]
+* [[Condition Modifier|[Version-4.4]-Condition-Modifier]]
 
 ## Version 4
 ### Main

@@ -5,5 +5,5 @@ Modifiers are applied in the order listed.
 * **`difficulty_modifier`**: ([[Difficulty Modifier Object|[Version-4.4]-Difficulty-Modifier]])
 * **`pos_modifier`**: ([[Pos Modifier Object|[Version-4.4]-Pos-Modifier]])
 * **`time_existed_modifier`**: ([[Time Existed Modifier Object|[Version-4.4]-Time-Existed-Modifier]])
-* **`condition_modifiers`**: ([[Time Existed Modifier Object|[Version-4.4]-Time-Existed-Modifier]])
+* **`condition_modifiers`**: ([[Condition Modifier Objects|[Version-4.4]-Condition-Modifier]] list)
 * **`round`**: the decimal places to round the final value after applying modifiers
