@@ -3,10 +3,10 @@
 * [Home](https://github.com/Insane96/MobsPropertiesRandomness/wiki)
 * [[Troubleshoot]]
 
-## [[Properties|[Version-4.4]-Mobs]]
+### [[Properties|[Version-4.4]-Mobs]]
 * [[Potion Effects|[Version-4.4]-Potion-Effects]]
 
-## [[Conditions|[Version-4.4]-Conditions]]
+### [[Conditions|[Version-4.4]-Conditions]]
 
 ## Version 4
 ### Main
