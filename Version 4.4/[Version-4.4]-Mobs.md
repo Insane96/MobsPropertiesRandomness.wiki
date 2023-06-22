@@ -22,7 +22,7 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
 ### These are the available keys for each "mob" file:
 * **`target`**: (Resource Location) id of the mob or the entity tag
 * **`conditions`**: ([[Conditions Object|[Version-4.4]-Conditions]])
-* **`potion_effects`**: ([[Potion Effect Objects|[Version-4.4]-Potion-Effects]] list)
+* **`potion_effects`**: ([[Potion Effect Objects|[Version-4.4]-Potion-Effect]] list)
 * **`attributes`**: ([[Attribute Objects|[Version-4.4]-Attributes]] list)
 * **`equipment`**: ([[Equipment Object|[Version-4.4]-Equipment]])
 * **`events`**: ([[Events Object|[Version-4.4]-Events]])

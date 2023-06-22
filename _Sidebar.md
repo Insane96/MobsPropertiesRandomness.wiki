@@ -4,9 +4,13 @@
 * [[Troubleshoot]]
 
 ### [[Properties|[Version-4.4]-Mobs]]
-* [[Potion Effects|[Version-4.4]-Potion-Effects]]
+* [[Potion Effect|[Version-4.4]-Potion-Effect]]
 
 ### [[Conditions|[Version-4.4]-Conditions]]
+* [[World Whitelist|[Version-4.4]-World-Whitelist]]
+
+### [[Modifiable|[Version-4.4]-Modifiable]]
+* [[Range|[Version-4.4]-Range]]
 
 ## Version 4
 ### Main
