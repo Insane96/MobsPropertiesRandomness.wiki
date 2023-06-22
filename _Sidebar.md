@@ -6,6 +6,7 @@
 ### [[Properties|[Version-4.4]-Mobs]]
 * [[Potion Effect|[Version-4.4]-Potion-Effect]]
 * [[Attribute|[Version-4.4]-Attribute]]
+* [[Equipment|[Version-4.4]-Equipment]]
 
 ### [[Conditions|[Version-4.4]-Conditions]]
 * [[World Whitelist|[Version-4.4]-World-Whitelist]]
