@@ -19,6 +19,8 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
 }
 ```
 
+### **If you want multiple properties to apply to a mob (e.g. a Boss mob), use [[Presets|[Version-4.4]-Presets]].**
+
 ### These are the available keys for each "mob" file:
 * **`target`**: (Resource Location) id of the mob or the entity tag
 * **`conditions`**: ([[Conditions Object|[Version-4.4]-Conditions]])
@@ -34,14 +36,7 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
 * **`set_raw_nbt`**: (String) representing the raw nbt of the mob. Will be applied to the mob on spawn
 * **`scale_pehkui`**: ([[Scale Pehkui Objects|[Version-4.4]-Scale-Pehkui]] list)
 * **`priority`**: An integer value representing the order at which Mobs are applied. Higher priorities are applied first.
-<!-- TODO Move to page -->
 * **`presets`**: ([[Presets Object|[Version-4.4]-Presets]])
-    * **`mode`**: How will the preset behave with the other properties in the file.  
-    "exclusive": when the preset is chosen the other properties will not apply. This is the default behaviour  
-    "before": the preset properties are applied before the mob properties. Note that equipment from mob properties will only apply with "override" set to true  
-    "after": the preset properties are applied after the mob properties. Note that equipment from the preset will only apply with "override" set to true
-    * **`chance`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) percentage chance (between 0 and 1) for mob to get a preset applied
-    * **`list`**: a ([[Weighted Presets|[Version-4.4]-Presets#Weighted-Preset]]) list
 
 # Reload JSONs
 Just reload data packs with `/reload`

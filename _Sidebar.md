@@ -4,9 +4,11 @@
 * [[Troubleshoot]]
 
 ### [[Properties|[Version-4.4]-Mobs]]
+* [[Presets|[Version-4.4]-Presets]]
 * [[Potion Effect|[Version-4.4]-Potion-Effect]]
 * [[Attribute|[Version-4.4]-Attribute]]
 * [[Equipment|[Version-4.4]-Equipment]]
+* [[NBT|[Version-4.4]-NBT]]
 * [[Custom Name|[Version-4.4]-Custom-Name]]
 * [[Scale Pehkui|[Version-4.4]-Scale-Pehkui]]
 
