@@ -40,7 +40,7 @@
 * [Position](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Position-Modifier)
 * [Time Existed](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Time-Existed-Modifier)
 
-## Other Mods
+### Other Mods
 * [Tinkers' Construct](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-TConstruct)
 
 ## 1.16-1.18
@@ -74,7 +74,7 @@
 * [Position](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Position-Modifier)
 * [Time Existed](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Time-Existed-Modifier)
 
-## Other Mods
+### Other Mods
 * [Tinkers' Construct](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.18+]-TConstruct)
 
 ## [[1.12 Index|[1.12]-Index]]
