@@ -77,4 +77,4 @@
 ## Other Mods
 * [Tinkers' Construct](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.18+]-TConstruct)
 
-## [[Conditions|[1.12]-Index]]
+## [[1.12|[1.12]-Index]]
