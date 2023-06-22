@@ -33,8 +33,7 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
     * **`prefixes`**: (String list) of prefixes to prepend to the mob's name. Works with `override`.
     * **`suffixes`**: (String list) of suffixes to append to the mob's name. Works with `override`.
 * **`silent`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) percentage chance (between 0 and 1) for mob to be silent on spawn
-* **`experience_multiplier`**: ([[Modifiable Value Object
-[Version-4.4]-Modifiable-Value]]) multiplier for experience dropped by the mob 
+* **`experience_multiplier`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) multiplier for experience dropped by the mob 
 * **`loot_table`**: (Resource Location) of the loot table to apply to the mob. Useful for presets
 * **`set_nbt`**: ([[Nbt Objects|[Version-4.4]-NBT]] List)
 * **`set_raw_nbt`**: (String) representing the raw nbt of the mob. Will be applied to the mob on spawn
