@@ -8,6 +8,7 @@
 * [[Attribute|[Version-4.4]-Attribute]]
 * [[Equipment|[Version-4.4]-Equipment]]
 * [[Custom Name|[Version-4.4]-Custom-Name]]
+* [[Scale Pehkui|[Version-4.4]-Scale-Pehkui]]
 
 ### [[Conditions|[Version-4.4]-Conditions]]
 * [[World Whitelist|[Version-4.4]-World-Whitelist]]

@@ -32,7 +32,6 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
 * **`loot_table`**: (Resource Location) of the loot table to apply to the mob. Useful for presets
 * **`set_nbt`**: ([[Nbt Objects|[Version-4.4]-NBT]] List)
 * **`set_raw_nbt`**: (String) representing the raw nbt of the mob. Will be applied to the mob on spawn
-<!-- TODO Move to page -->
 * **`scale_pehkui`**: ([[Scale Pehkui Objects|[Version-4.4]-Scale-Pehkui]] list)
 * **`priority`**: An integer value representing the order at which Mobs are applied. Higher priorities are applied first.
 <!-- TODO Move to page -->
@@ -43,9 +42,6 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
     "after": the preset properties are applied after the mob properties. Note that equipment from the preset will only apply with "override" set to true
     * **`chance`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) percentage chance (between 0 and 1) for mob to get a preset applied
     * **`list`**: a ([[Weighted Presets|[Version-4.4]-Presets#Weighted-Preset]]) list
-* **`creeper`**: [[Creeper Object|[Version-4.4]-Creeper]]
-* **`ghast`**: [[Ghast Object|[Version-4.4]-Ghast]]
-* **`phantom`**: [[Phantom Object|[Version-4.4]-Phantom]]
 
 # Reload JSONs
 Just reload data packs with `/reload`
