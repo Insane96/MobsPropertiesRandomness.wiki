@@ -8,6 +8,7 @@
 
 ### [[Conditions|[Version-4.4]-Conditions]]
 * [[World Whitelist|[Version-4.4]-World-Whitelist]]
+* [[Advancement|[Version-4.4]-Advancement]]
 
 ### [[Modifiable|[Version-4.4]-Modifiable]]
 * [[Range|[Version-4.4]-Range]]

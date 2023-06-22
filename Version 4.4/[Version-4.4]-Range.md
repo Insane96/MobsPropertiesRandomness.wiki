@@ -1,5 +1,5 @@
 The Range object is used to set a min and max value of a property.  
-This value can also be modified with modifiers.
+Inherits Modifiable Object, so can be modified with modifiers.
 
 ## Range (Inherits from [[Modifiable|[Version-4.4]-Modifiable]])
 * **`min`**: minimum value. `value` is an alias 
@@ -12,14 +12,14 @@ This:
 equals to:
 ```json
 "range": {
-    "min": 10,
-    "max": 10
+    "value": 10
 }
 ```
 that equals to:
 ```json
 "range": {
-    "value": 10
+    "min": 10,
+    "max": 10
 }
 ```
 
