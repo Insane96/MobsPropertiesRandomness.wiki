@@ -1,0 +1,77 @@
+You can execute stuff when certain actions happen by using the object `events`.
+
+## Event
+A generic event which all the events inherith from, contains the following common properties
+* **`chance`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) representing the percentage chance (between 0 and 1) for the event to trigger. If omitted the effect will always be applied.
+* **`play_sound`**: Sound to play as the event triggers. Can be either a simple string with the resource location of the sound or an object as described below
+    * **`sound`**: the sound id
+    * **`volume`**: the volume of the sound played. Defaults to 1
+    * **`pitch`**: the pitch of the sound played. Defaults to 1
+* **`function`**: an mcfunction executed when the event triggers. The function is executed as the mob and at the mob's position (unless specified otherwise by specific events)
+
+## Events
+* **`on_attack`**: (Object) Triggered when the mob attacks
+    * OnHit Object
+        * **`target`**: (String) This is also the executioner of the mcfunction
+            * "entity": targets the mob of the json
+            * "other": targets the other entity
+        * **`health_left`**: (Number) The effects will apply only if the mob has percentage health below this value. (This check only applies for `on_attacked`)
+        * **`damage_type`**: (String) if omitted the damage is applied with any damage type
+            * "direct": effects will apply only if the damage source is direct (basically melee damage)
+            * "indirect": effects will apply only if the damage source is indirect (e.g. projectiles)
+        * **`damage_amount`**: ([[Range Object|[Version-4.4]-Range]]) defining the damage range at which the event should trigger (defaults to 0~Infinite)
+        * **`potion_effects`**: ([[Range Object|[Version-4.4]-Range]]) potion effects to apply on event trigger
+        * **`damage_modifier`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) Modifier that applies to the damage dealt
+        * **`damage_modifier_operation`**: (String) (allowed values: "add", "multiply") representing if the modifier should affect the damage additively or multiplicatively
+* **`on_attacked`**: (Object) Triggered when the mob is attacked
+    * OnHit Object
+* **`on_death`**: (Object) Triggered when the mob dies
+    * OnDeath Object
+        * **`damage_type`**: (String) if omitted the damage is applied with any damage type
+            * "direct": effects will apply only if the damage source is direct (basically melee damage)
+            * "indirect": effects will apply only if the damage source is indirect (e.g. projectiles)
+        * **`target`**: (String) This is also the executioner of the mcfunction
+            * "entity": targets the mob of the json
+            * "other": targets the other entity
+* **`on_tick`**: (Object) Triggered when the mob dies
+    * OnTick Object
+        * **`update_speed`**: (Integer) Defaults to 20, every how many ticks is the event triggered
+
+## Notes
+* In case of `on_attack`, "target": "entity" refers to the attacking mob while in `on_attacked`, "target": "entity" refers to the attacked mob. Basically "entity" always refer to the json mob.  
+* `health_left` always refers to the json mob and to the health left **after** the hit.
+
+
+## Examples
+This example makes Creeper get Speed V, Regeneration II and Resistance II for 10 secs after begin hit indirectly (e.g. from a projectile) and their health drops below 50%.
+```json
+{
+    "mob_id": "minecraft:creeper",
+    "events": {
+        "on_attacked": [
+            {
+                "target": "entity",
+                "damage_type": "indirect",
+                "health_left": 0.5,
+                "potion_effects": [
+                    {
+                        "id": "minecraft:speed",
+                        "amplifier": 4,
+                        "duration": 10
+                    },
+                    {
+                        "id": "minecraft:regeneration",
+                        "amplifier": 1,
+                        "duration": 10
+                    },
+                    {
+                        "id": "minecraft:resistance",
+                        "amplifier": 1,
+                        "duration": 10
+                    }
+                ]
+            }
+        ]
+    }
+}
+```

@@ -25,8 +25,8 @@
                 * Attribute Object
                     * **`slot`**: The slot where the attribute will apply. When omitted the attribute will apply in any slot
             * **`nbt`**: (String) representing custom NBT data given to the item (E.g. custom names, lore, etc.). You can refer to [MCStacker](https://mcstacker.net/) and use the command /give to get the correct nbt (you need to escape double quotes with a backslash, so `{display:{Name:'{"text":"Cool Chestplate"}'}}` becomes `"nbt": "{display:{Name:'{\"text\":\"Cool Chestplate\"}'}}"`)
-            <!--* **`ticon_modifiers`**: A list of [TConstruct modifiers](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-TConstruct#modifiers) objects. Tinkers' Construct must be installed and the item must be a Tinkers' Tools or Armor
-            * **`ticon_materials`**: A [TConstruct materials](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-TConstruct#materials) object. Tinkers' Construct must be installed and the item must be a Tinkers' Tools or Armor-->
+            <!--* **`ticon_modifiers`**: A list of [TConstruct modifiers](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.4]-Tinkers-Construct#modifiers) objects. Tinkers' Construct must be installed and the item must be a Tinkers' Tools or Armor
+            * **`ticon_materials`**: A [TConstruct materials](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.4]-Tinkers-Construct#materials) object. Tinkers' Construct must be installed and the item must be a Tinkers' Tools or Armor-->
             * **`conditions`**: ([[Conditions Object|[Version-4.4]-Conditions]])
 
 ## Examples
