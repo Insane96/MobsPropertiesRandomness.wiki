@@ -9,9 +9,9 @@ This mod aims to change mobs properties (equipment, attributes and more) by just
 Start here for version 4.4: [[Mobs|[Version-4.4]-Mobs]].  
 **If you can't find a page for this version, refer to 4.0.**
 
-Start here for version 4: [Mobs](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Mobs)
+Start here for version 4: [[Mobs|[Version-4.0]-Mobs]]
 
-Start here for version 3: [Mobs](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.16+]-Mobs)
+Start here for version 3: [[Mobs|[1.16+]-Mobs]]
 
 (If need the 1.12 wiki: [[1.12] Getting Started](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Getting-Started))
 
