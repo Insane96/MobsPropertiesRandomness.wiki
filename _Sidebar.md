@@ -1,8 +1,12 @@
-## Version 4.1
+## Version 4.4
 ### Main
 * [Home](https://github.com/Insane96/MobsPropertiesRandomness/wiki)
 * [[Troubleshoot]]
-* [Mobs](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.1]-Mobs)
+
+## [[Properties|[Version-4.4]-Mobs]]
+* [[Potion Effects|[Version-4.4]-Potion-Effects]]
+
+## [[Conditions|[Version-4.4]-Conditions]]
 
 ## Version 4
 ### Main

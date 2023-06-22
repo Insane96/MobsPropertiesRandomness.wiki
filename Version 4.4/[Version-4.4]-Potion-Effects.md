@@ -1,5 +1,3 @@
-You can add potion effects by using the object array `potion_effects`.
-
 ## Potion Effect
 * **`id`**: (Resource location) id of the potion effect. This is mandatory.
 * **`amplifier`**: ([[Range Object|[Version-4.4]-Range]]) representing the min and max possible levels that the potion effect can have. Remember that levels start from 0, so amplifier 0 is potion effect level I, amplifier 1 = potion level II, etc. If omitted the effect will be level I
