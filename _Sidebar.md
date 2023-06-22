@@ -77,24 +77,4 @@
 ## Other Mods
 * [Tinkers' Construct](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.18+]-TConstruct)
 
-## 1.12
-### Main
-* [Getting Started](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Getting-Started)
-* [Config](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Config)
-
-### Modifiers
-* [Potion Effects](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Potion-Effects)
-* [Attributes](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Attributes)
-* [Equipment](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Equipment)
-
-### Mob Specific Properties
-* [Creeper](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Creeper)
-* [Ghast](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Ghast)
-
-### Other Mods
-* [Other Mods' Items](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Other-Mods'-Items)
-
-### Utils
-* [Chance](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Chance)
-* [Item Attributes](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Item-Attributes)
-* [Groups](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Groups)
+## [[1.12|[1.12]-Index]]
