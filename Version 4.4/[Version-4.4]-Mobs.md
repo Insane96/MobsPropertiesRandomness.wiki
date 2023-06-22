@@ -27,7 +27,7 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
 * **`equipment`**: ([Equipment Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.4]-Equipment))
 * **`events`**: ([Events Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.4]-Events))
 <!-- TODO Move to page -->
-* **`custom_name`**: (Object)
+* **`custom_name`**: [Custom Name Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.4]-Custom-Name)
     * **`chance`**: ([Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.4]-Modifiable-Value)) percentage chance (between 0 and 1) for mob to get a name from the list on spawn
     * **`overrides`**: (String list) of custom names to apply to the mob.
     * **`prefixes`**: (String list) of prefixes to prepend to the mob's name. Works with `override`.
@@ -44,7 +44,7 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
         * **`scale_types`**: (Resource Locations list) containing the scale types to change. All the scale types in the list will have the same scale
 * **`priority`**: An integer value representing the order at which Mobs are applied. Higher priorities are applied first.
 <!-- TODO Move to page -->
-* **`presets`**: [Check here for more about presets](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.4]-Presets)
+* **`presets`**: ([Presets Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.4]-Presets))
     * **`mode`**: How will the preset behave with the other properties in the file.  
     "exclusive": when the preset is chosen the other properties will not apply. This is the default behaviour  
     "before": the preset properties are applied before the mob properties. Note that equipment from mob properties will only apply with "override" set to true  
