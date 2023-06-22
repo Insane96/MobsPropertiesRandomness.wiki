@@ -26,12 +26,7 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
 * **`attributes`**: ([[Attribute Objects|[Version-4.4]-Attribute]] list)
 * **`equipment`**: ([[Equipment Object|[Version-4.4]-Equipment]])
 * **`events`**: ([[Events Object|[Version-4.4]-Events]])
-<!-- TODO Move to page -->
 * **`custom_name`**: ([[Custom Name Object|[Version-4.4]-Custom-Name]])
-    * **`chance`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) percentage chance (between 0 and 1) for mob to get a name from the list on spawn
-    * **`overrides`**: (String list) of custom names to apply to the mob.
-    * **`prefixes`**: (String list) of prefixes to prepend to the mob's name. Works with `override`.
-    * **`suffixes`**: (String list) of suffixes to append to the mob's name. Works with `override`.
 * **`silent`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) percentage chance (between 0 and 1) for mob to be silent on spawn
 * **`experience_multiplier`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) multiplier for experience dropped by the mob 
 * **`loot_table`**: (Resource Location) of the loot table to apply to the mob. Useful for presets

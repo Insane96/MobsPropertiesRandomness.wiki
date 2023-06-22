@@ -7,6 +7,7 @@
 * [[Potion Effect|[Version-4.4]-Potion-Effect]]
 * [[Attribute|[Version-4.4]-Attribute]]
 * [[Equipment|[Version-4.4]-Equipment]]
+* [[Custom Name|[Version-4.4]-Custom-Name]]
 
 ### [[Conditions|[Version-4.4]-Conditions]]
 * [[World Whitelist|[Version-4.4]-World-Whitelist]]
