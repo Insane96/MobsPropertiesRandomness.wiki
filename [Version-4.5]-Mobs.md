@@ -19,24 +19,24 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
 }
 ```
 
-### **If you want multiple properties to apply to a mob (e.g. a Boss mob), use [[Presets|[Version-4.4]-Presets]].**
+### **If you want multiple properties to apply to a mob (e.g. a Boss mob), use [[Presets|[Version-4.5]-Presets]].**
 
 ### These are the available keys for each "mob" file:
 * **`target`**: (Resource Location) id of the mob or the entity tag
-* **`conditions`**: ([[Conditions Object|[Version-4.4]-Conditions]])
-* **`potion_effects`**: ([[Range Object|[Version-4.4]-Range]])
-* **`attributes`**: ([[Attribute Objects|[Version-4.4]-Attribute]] list)
-* **`equipment`**: ([[Equipment Object|[Version-4.4]-Equipment]])
-* **`events`**: ([[Events Object|[Version-4.4]-Events]])
-* **`custom_name`**: ([[Custom Name Object|[Version-4.4]-Custom-Name]])
-* **`silent`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) percentage chance (between 0 and 1) for mob to be silent on spawn
-* **`experience_multiplier`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) multiplier for experience dropped by the mob 
+* **`conditions`**: ([[Conditions Object|[Version-4.5]-Conditions]])
+* **`potion_effects`**: ([[Range Object|[Version-4.5]-Range]])
+* **`attributes`**: ([[Attribute Objects|[Version-4.5]-Attribute]] list)
+* **`equipment`**: ([[Equipment Object|[Version-4.5]-Equipment]])
+* **`events`**: ([[Events Object|[Version-4.5]-Events]])
+* **`custom_name`**: ([[Custom Name Object|[Version-4.5]-Custom-Name]])
+* **`silent`**: ([[Modifiable Value Object|[Version-4.5]-Modifiable-Value]]) percentage chance (between 0 and 1) for mob to be silent on spawn
+* **`experience_multiplier`**: ([[Modifiable Value Object|[Version-4.5]-Modifiable-Value]]) multiplier for experience dropped by the mob 
 * **`loot_table`**: (Resource Location) of the loot table to apply to the mob. Useful for presets
-* **`set_nbt`**: ([[Nbt Objects|[Version-4.4]-NBT]] List)
+* **`set_nbt`**: ([[Nbt Objects|[Version-4.5]-NBT]] List)
 * **`set_raw_nbt`**: (String) representing the raw nbt of the mob. Will be applied to the mob on spawn
-* **`scale_pehkui`**: ([[Scale Pehkui Objects|[Version-4.4]-Scale-Pehkui]] list)
+* **`scale_pehkui`**: ([[Scale Pehkui Objects|[Version-4.5]-Scale-Pehkui]] list)
 * **`priority`**: An integer value representing the order at which Mobs are applied. Higher priorities are applied first.
-* **`presets`**: ([[Presets Object|[Version-4.4]-Presets]])
+* **`presets`**: ([[Presets Object|[Version-4.5]-Presets]])
 
 # Reload JSONs
 Just reload data packs with `/reload`

@@ -1,4 +1,4 @@
-## Version 4.4
+## Version 4.5
 ### Main
 * [Home](https://github.com/Insane96/MobsPropertiesRandomness/wiki)
 * [[Troubleshoot]]
