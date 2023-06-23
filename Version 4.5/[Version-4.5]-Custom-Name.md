@@ -1,5 +1,5 @@
 ## Custom Name
-* **`chance`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) percentage chance (between 0 and 1) for mob to get a name from the lists on spawn
+* **`chance`**: ([[Modifiable Value Object|[Version-4.5]-Modifiable-Value]]) percentage chance (between 0 and 1) for mob to get a name from the lists on spawn
 * **`overrides`**: (String list) of custom names to apply to the mob.
 * **`prefixes`**: (String list) of prefixes to prepend to the mob's name. Works with `override`.
 * **`suffixes`**: (String list) of suffixes to append to the mob's name. Works with `override`.

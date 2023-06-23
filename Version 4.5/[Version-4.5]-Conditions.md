@@ -11,9 +11,9 @@ That's a list of all the keys available for the Condition object, all the values
     "none": properties will apply to any mob. If `structure_behaviour` is omitted, this is the default value  
     "structure_only": properties will apply only to mobs spawned from structures  
     "natural_only": properties will apply only to mobs NOT spawned from structures  
-* **`world`**: ([[World Whitelist Object|[Version-4.4]-World-Whitelist]])
-* **`advancements_unlocked`**: ([[Advancement Objects|[Version-4.4]-Advancement]] list).
-* **`game_stages_unlocked`**: ([[Game Stage objects|[Version-4.4]-Game-Stage]] list).
+* **`world`**: ([[World Whitelist Object|[Version-4.5]-World-Whitelist]])
+* **`advancements_unlocked`**: ([[Advancement Objects|[Version-4.5]-Advancement]] list).
+* **`game_stages_unlocked`**: ([[Game Stage objects|[Version-4.5]-Game-Stage]] list).
 * **`nbt`**: (String) Raw NBT of the mob
 * **`inverted`**: (Boolean) If true, the conditions listed are negated
 

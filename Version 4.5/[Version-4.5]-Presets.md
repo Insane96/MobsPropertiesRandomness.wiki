@@ -3,7 +3,7 @@ A preset is a way to set some specific properties to a mob.
 E.g. it lets you make a boss zombie that rarely spawns.
 
 In the config folder you'll find a `presets` folder, in here you want to add your presets.
-A preset is a [[Mob property|[Version-4.4]-Mobs#these-are-the-available-keys-for-each-mob]] file without the `target` and `presets` keys.
+A preset is a [[Mob property|[Version-4.5]-Mobs#these-are-the-available-keys-for-each-mob]] file without the `target` and `presets` keys.
 
 Once you've created you preset you must add the preset to the mob with the `presets` key.  
 In the mob file under the `presets`.`list` key you'll have to add a Weighted preset.
@@ -16,14 +16,14 @@ Presets by default are exclusive to the mob (so other properties in the mob file
 "exclusive": when the preset is chosen the other properties will not apply. This is the default behaviour  
 "before": the preset properties are applied before the mob properties.
 "after": the preset properties are applied after the mob properties.
-* **`chance`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) percentage chance (between 0 and 1) for mob to get a preset applied
-* **`list`**: a ([[Weighted Presets|[Version-4.4]-Presets#Weighted-Preset]]) list
+* **`chance`**: ([[Modifiable Value Object|[Version-4.5]-Modifiable-Value]]) percentage chance (between 0 and 1) for mob to get a preset applied
+* **`list`**: a ([[Weighted Presets|[Version-4.5]-Presets#Weighted-Preset]]) list
 
 ## Weighted Preset
 * **`id`**: (Resource location) The preset id (the preset file with the namespace and without the .json at end)
-* **`weight`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) The weight of the preset. Can be omitted and will default to 1
-* **`chance`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) rapresenting the percentage chance (between 0 and 1) to apply the preset. If omitted the preset will always be applied.
-* **`conditions`**: ([[Conditions Object|[Version-4.4]-Conditions]])
+* **`weight`**: ([[Modifiable Value Object|[Version-4.5]-Modifiable-Value]]) The weight of the preset. Can be omitted and will default to 1
+* **`chance`**: ([[Modifiable Value Object|[Version-4.5]-Modifiable-Value]]) rapresenting the percentage chance (between 0 and 1) to apply the preset. If omitted the preset will always be applied.
+* **`conditions`**: ([[Conditions Object|[Version-4.5]-Conditions]])
 
 ## Example
 This examples shows how to make a "ghost" mob (an invisible silent zombie with glowing effect) that has 5% chance to spawn only above sea level.

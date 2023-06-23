@@ -1,11 +1,11 @@
 ## Potion Effect
 * **`id`**: (Resource location) id of the potion effect. This is mandatory.
-* **`amplifier`**: ([[Range Object|[Version-4.4]-Range]]) representing the min and max possible levels that the potion effect can have. Remember that levels start from 0, so amplifier 0 is potion effect level I, amplifier 1 = potion level II, etc. If omitted the effect will be level I
-* **`chance`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.4]-Modifiable-Value) rapresenting the percentage chance (between 0 and 1) to apply the effect. If omitted the effect will always be applied.
-* **`duration`**: ([[Range Object|[Version-4.4]-Range]]) representing the duration (in seconds) of the potion effect. Mostly used for [[events|[Version-4.4]-Events]], if omitted will default to infinite duration
+* **`amplifier`**: ([[Range Object|[Version-4.5]-Range]]) representing the min and max possible levels that the potion effect can have. Remember that levels start from 0, so amplifier 0 is potion effect level I, amplifier 1 = potion level II, etc. If omitted the effect will be level I
+* **`chance`**: [Modifiable Value Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.5]-Modifiable-Value) rapresenting the percentage chance (between 0 and 1) to apply the effect. If omitted the effect will always be applied.
+* **`duration`**: ([[Range Object|[Version-4.5]-Range]]) representing the duration (in seconds) of the potion effect. Mostly used for [[events|[Version-4.5]-Events]], if omitted will default to infinite duration
 * **`ambient`**: (Boolean) If true particles will be like the ones from Beacons, barely visible. 
 * **`hide_particles`**: (Boolean) If true particles will be hidden.
-* **`conditions`**: ([[Conditions Object|[Version-4.4]-Conditions]])
+* **`conditions`**: ([[Conditions Object|[Version-4.5]-Conditions]])
 
 ## Notes
 Potion effects with duration higher than 30 minutes on creepers will not generate a cloud on explosion

@@ -2,13 +2,13 @@ You can execute stuff when certain actions happen by using the object `events`.
 
 ## Event
 A generic event which all the events inherith from, contains the following common properties
-* **`chance`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) representing the percentage chance (between 0 and 1) for the event to trigger. If omitted the effect will always be applied.
+* **`chance`**: ([[Modifiable Value Object|[Version-4.5]-Modifiable-Value]]) representing the percentage chance (between 0 and 1) for the event to trigger. If omitted the effect will always be applied.
 * **`play_sound`**: (Object) Sound to play as the event triggers. Can be either a simple string with the resource location of the sound or an object as described below
     * **`sound`**: (Resource Location) the sound id
     * **`volume`**: (Number) the volume of the sound played. Defaults to 1
     * **`pitch`**: (Number) the pitch of the sound played. Defaults to 1
 * **`function`**: (Resource Location) an mcfunction executed when the event triggers. The function is executed as the mob and at the mob's position (unless specified otherwise by specific events)
-* **`scale_pehkui`**: ([[Scale Pehkui Objects|[Version-4.4]-Scale-Pehkui]] list) Scales applied when the event is triggered
+* **`scale_pehkui`**: ([[Scale Pehkui Objects|[Version-4.5]-Scale-Pehkui]] list) Scales applied when the event is triggered
 
 ## Events
 * **`on_attack`**: (Object) Triggered when the mob attacks
@@ -20,9 +20,9 @@ A generic event which all the events inherith from, contains the following commo
         * **`damage_type`**: (String) if omitted the damage is applied with any damage type
             * "direct": effects will apply only if the damage source is direct (basically melee damage)
             * "indirect": effects will apply only if the damage source is indirect (e.g. projectiles)
-        * **`damage_amount`**: ([[Range Object|[Version-4.4]-Range]]) defining the damage range at which the event should trigger (defaults to 0~Infinite)
-        * **`potion_effects`**: ([[Range Object|[Version-4.4]-Range]]) potion effects to apply on event trigger
-        * **`damage_modifier`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) Modifier that applies to the damage dealt
+        * **`damage_amount`**: ([[Range Object|[Version-4.5]-Range]]) defining the damage range at which the event should trigger (defaults to 0~Infinite)
+        * **`potion_effects`**: ([[Range Object|[Version-4.5]-Range]]) potion effects to apply on event trigger
+        * **`damage_modifier`**: ([[Modifiable Value Object|[Version-4.5]-Modifiable-Value]]) Modifier that applies to the damage dealt
         * **`damage_modifier_operation`**: (String) (allowed values: "add", "multiply") representing if the modifier should affect the damage additively or multiplicatively
 * **`on_attacked`**: (Object) Triggered when the mob is attacked
     * OnHit Object
