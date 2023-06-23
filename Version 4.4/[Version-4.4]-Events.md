@@ -3,11 +3,12 @@ You can execute stuff when certain actions happen by using the object `events`.
 ## Event
 A generic event which all the events inherith from, contains the following common properties
 * **`chance`**: ([[Modifiable Value Object|[Version-4.4]-Modifiable-Value]]) representing the percentage chance (between 0 and 1) for the event to trigger. If omitted the effect will always be applied.
-* **`play_sound`**: Sound to play as the event triggers. Can be either a simple string with the resource location of the sound or an object as described below
-    * **`sound`**: the sound id
-    * **`volume`**: the volume of the sound played. Defaults to 1
-    * **`pitch`**: the pitch of the sound played. Defaults to 1
-* **`function`**: an mcfunction executed when the event triggers. The function is executed as the mob and at the mob's position (unless specified otherwise by specific events)
+* **`play_sound`**: (Object) Sound to play as the event triggers. Can be either a simple string with the resource location of the sound or an object as described below
+    * **`sound`**: (Resource Location) the sound id
+    * **`volume`**: (Number) the volume of the sound played. Defaults to 1
+    * **`pitch`**: (Number) the pitch of the sound played. Defaults to 1
+* **`function`**: (Resource Location) an mcfunction executed when the event triggers. The function is executed as the mob and at the mob's position (unless specified otherwise by specific events)
+* **`scale_pehkui`**: ([[Scale Pehkui Objects|[Version-4.4]-Scale-Pehkui]] list) Scales applied when the event is triggered
 
 ## Events
 * **`on_attack`**: (Object) Triggered when the mob attacks

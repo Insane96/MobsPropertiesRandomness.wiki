@@ -22,7 +22,7 @@ This example makes Skeletons get Resistance II when the player has defeated the 
         }
     ],
     "conditions": {
-        "advancements_done": [
+        "advancements_unlocked": [
             {
                 "advancements": [ "minecraft:end/kill_dragon" ],
                 "player_mode": "any"
@@ -44,7 +44,7 @@ This example makes Skeletons get Resistance II when the player has either defeat
         }
     ],
     "conditions": {
-        "advancements_done": [
+        "advancements_unlocked": [
             {
                 "advancements": [ "minecraft:end/kill_dragon" ],
                 "player_mode": "any"
@@ -70,7 +70,7 @@ This example makes Skeletons get Resistance II when the player has defeated the 
         }
     ],
     "conditions": {
-        "advancements_done": [
+        "advancements_unlocked": [
             {
                 "advancements": [ "minecraft:end/kill_dragon", "minecraft:nether/summon_wither" ],
                 "player_mode": "any"

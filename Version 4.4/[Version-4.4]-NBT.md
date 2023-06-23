@@ -7,6 +7,7 @@ Lets you set dynamically a mob nbt by specifying the nbt tag, the type and the v
 "boolean" represent a true/false value 
 * **`value`**: ([[Range Object|[Version-4.4]-Range]]) represents the value to set in the nbt tag (in case of "double" and "integer"). Instead for a "boolean" value this represents the chance (0~1) for the result to be true.
 * **`persistent_data`**: A true/false value that represents if the NBT tag set is inside the "ForgeData" tag
+* **`conditions`**: ([[Conditions Object|[Version-4.4]-Conditions]])
 
 ## InsaneLib
 * Insane lib adds a new `ForgeData` tag `insanelib:explosion_causes_fire` so mobs that cause explosions can also cause fire.

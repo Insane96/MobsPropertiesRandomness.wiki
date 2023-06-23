@@ -33,7 +33,7 @@ This example will make spiders have between 15% and 30% more health on spawn.
 This example gives to zombies:
 * Between 0% and 15% more movement speed. 
 * Have 50% chance to get 20 more health (so a total of 40 health).
-* 1-3/2-4/4-6 (in Easy/Normal/Hard) more armor.
+* 1-2/2-4/4-8 (in Easy/Normal/Hard) more armor.
 ```json
 {
     "mob_id": "minecraft:zombie",
@@ -58,13 +58,23 @@ This example gives to zombies:
             "id": "minecraft:generic.armor",
             "modifier_name": "Base armor for Zombies",
             "amount": {
-                "min": 2,
-                "max": 4,
-                "difficulty_modifier": {
-                    "operation": "add",
-                    "easy": -1,
-                    "normal": 0,
-                    "hard": 2
+                "min": {
+                    "value": 2,
+                    "difficulty_modifier": {
+                        "operation": "add",
+                        "easy": -1,
+                        "normal": 0,
+                        "hard": 2
+                    }
+                },
+                "max": {
+                    "value": 4,
+                    "difficulty_modifier": {
+                        "operation": "add",
+                        "easy": -2,
+                        "normal": 0,
+                        "hard": 4
+                    }
                 }
             },
             "operation": "addition"

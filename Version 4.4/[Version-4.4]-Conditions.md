@@ -12,12 +12,13 @@ That's a list of all the keys available for the Condition object, all the values
     "structure_only": properties will apply only to mobs spawned from structures  
     "natural_only": properties will apply only to mobs NOT spawned from structures  
 * **`world`**: ([[World Whitelist Object|[Version-4.4]-World-Whitelist]])
-* **`advancements_done`**: ([[Advancement Objects|[Version-4.4]-Advancement]] list).
+* **`advancements_unlocked`**: ([[Advancement Objects|[Version-4.4]-Advancement]] list).
 * **`game_stages_unlocked`**: ([[Game Stage objects|[Version-4.4]-Game-Stage]] list).
 * **`nbt`**: (String) Raw NBT of the mob
+* **`inverted`**: (Boolean) If true, the conditions listed are negated
 
 ## Note
-Multiple Advancement Objects in `advancements_done` work as an OR condition, only one of the advancement objects must be fulfilled.  
+Multiple Advancement Objects in `advancements_unlocked` work as an OR condition, only one of the advancement objects must be fulfilled.  
 Game Stage Objects in `game_stages_unlocked` work as an OR condition, only one of the advancement objects must be fulfilled. 
 
 ## Example
@@ -34,7 +35,7 @@ Spiders get 5% more movement speed if the nearest player's advancement "Free the
         }
     ],
     "conditions": {
-        "advancements_done": [
+        "advancements_unlocked": [
             {
                 "advancements": [ "minecraft:end/kill_dragon" ],
                 "player_mode": "any"
