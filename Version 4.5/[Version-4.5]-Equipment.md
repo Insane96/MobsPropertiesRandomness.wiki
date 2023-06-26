@@ -110,6 +110,7 @@ In this example Skeletons have:
                             "chance": {
                                 "value": 0.5,
                                 "pos_modifier": {
+                                    "operation": "multiply",
                                     "depth_bonus": 0.01,
                                     "depth_step": 1,
                                     "depth_starting_level": 64
