@@ -24,7 +24,8 @@
 
 ### [[Modifier|[Version-4.5]-Modifier]]
 * [[Difficulty Modifier|[Version-4.5]-Difficulty-Modifier]]
-* [[Pos Modifier|[Version-4.5]-Pos-Modifier]]
+* [[World Spawn Distance Modifier|[Version-4.5]-World-Spawn-Distance-Modifier]]
+* [[Depth Modifier|[Version-4.5]-Depth-Modifier]]
 * [[Time Existed Modifier|[Version-4.5]-Time-Existed-Modifier]]
 * [[Condition Modifier|[Version-4.5]-Condition-Modifier]]
 
