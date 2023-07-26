@@ -1,9 +1,16 @@
-The Range object is used to set a min and max value of a property.  
+The Range object is used to set a min and max value of a property.
+Range inherits from ([[Modifiable Value Object|[Version-4.5]-Modifiable-Value]]) so can use modifiers and rounding.  
 
 ## Range
-* **`min`**: ([[Modifiable Value Object|[Version-4.5]-Modifiable-Value]]) minimum value. `value` is an alias 
-* **`max`**: ([[Modifiable Value Object|[Version-4.5]-Modifiable-Value]]) maximum value. Can be omitted and will be equal to min
+* **`min`**: (Number) minimum value. `value` is an alias 
+* **`max`**: (Number) maximum value. Can be omitted and will be equal to min
+* **`modifiers_behaviour`**: (String) Defines how modifiers behave:
+    * "both" (default): Modifiers will affect both min and max
+    * "min_only"
+    * "max_only"
 
+## Shortened version
+Ranges can be shortened in various ways  
 This:
 ```json
 "range": 10
@@ -21,29 +28,13 @@ that equals to:
     "max": 10
 }
 ```
-that equals to:
-```json
-"range": {
-    "min": {
-        "value": 10
-    },
-    "max": {
-        "value": 10
-    }
-}
-```
 
 Simple round example. This will round the value to the nearest integer:
 ```json
 "range": {
-    "min": {
-        "value": 0,
-        "round": 0
-    },
-    "max": {
-        "value": 5,
-        "round": 0
-    },
+    "min": 0,
+    "max": 5,
+    "round": 0
 }
 ```
 

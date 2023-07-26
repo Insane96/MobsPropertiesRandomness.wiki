@@ -21,7 +21,7 @@
 ### [[Modifiable|[Version-4.5]-Modifiable]]
 * [[Modifiable Value|[Version-4.5]-Modifiable-Value]]
 * [[Range|[Version-4.5]-Range]]
-* ### [[Modifier|[Version-4.5]-Modifier]]
+* [[Modifier|[Version-4.5]-Modifier]]
   * [[Difficulty Modifier|[Version-4.5]-Difficulty-Modifier]]
   * [[World Spawn Distance Modifier|[Version-4.5]-World-Spawn-Distance-Modifier]]
   * [[Depth Modifier|[Version-4.5]-Depth-Modifier]]
