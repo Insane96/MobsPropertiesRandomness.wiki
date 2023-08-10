@@ -1,9 +1,9 @@
-A preset is a way to set some specific properties to a mob.
-
-E.g. it lets you make a boss zombie that rarely spawns.
+A preset is a way to set some specific properties to a single mob (E.g. it lets you make a boss zombie that rarely spawns).
 
 In the config folder you'll find a `presets` folder, in here you want to add your presets.
 A preset is a [[Mob property|[Version-4.5]-Mobs#these-are-the-available-keys-for-each-mob]] file without the `target` and `presets` keys.
+### But also has this bonus properties:
+* **`boss_bar`**: ([[Boss Bar Object|[Version-4.5]-Boss-Bar]])
 
 Once you've created you preset you must add the preset to the mob with the `presets` key.  
 In the mob file under the `presets`.`list` key you'll have to add a Weighted preset.
