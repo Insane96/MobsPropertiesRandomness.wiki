@@ -33,7 +33,7 @@
 This example will make zombies have 15% chance to spawn with iron or diamond helmet, with iron begin more common than diamond (\~71% for iron and \~29% for diamond).
 ```json
 {
-    "mob_id": "minecraft:zombie",
+    "target": "minecraft:zombie",
     "equipment": {
         "head": {
             "chance": 0.15,
@@ -58,7 +58,7 @@ In this example Skeletons have:
     * The chestplate has 50% chance (up to 100% at Y=14) to have Protection IV, is named "Cool Chestplate", gives between 10 and 20 more health to the wearer and has 50% chance to drop on Skeleton's death.
 ```json
 {
-    "mob_id": "minecraft:skeleton",
+    "target": "minecraft:skeleton",
     "equipment": {
         "head": {
             "chance": 0.1,
