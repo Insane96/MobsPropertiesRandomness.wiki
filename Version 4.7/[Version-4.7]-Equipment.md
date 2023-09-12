@@ -1,6 +1,6 @@
 ## Equipment ("equipment")
 * **`head`**/**`chest`**/**`legs`**/**`feet`**/**`main_hand`**/**`off_hand`**: (Object) the equipment slot
-    * **`override`**: (Boolean) if true the equipment will replace already worn items. E.g. Zombies can naturally spawn with armor, with this set to true, if a zombie spawns with armor or items in hand, those equipment can be replaced. Defaults to false
+    * **`keep_spawned`**: (Boolean) if true the equipment will not replace already worn items. E.g. Zombies can naturally spawn with armor, with this set to false, if a zombie spawns with armor or items in hand, those equipment can be replaced. Defaults to false
     * **`replace_only`**: (Boolean) if true the equipment will be applied to the slot only if the mob spawned with something in that slot. Defaults to false
     * **`chance`**: ([[Modifiable Value Object|[Version-4.5]-Modifiable-Value]]) representing the percentage chance (between 0 and 1) to set an item to the slot. If omitted will always try to equip an item
     * **`items`**: An array with all the possible items to apply to the above slot
