@@ -1,4 +1,4 @@
-## Difficulty Modifier (Inherits from [[Modifier|[Version-4.5]-Modifier]])
+## Difficulty Modifier (Inherits from [[Modifier|[Version-4.7]-Modifier]])
 * **`easy`**: (Number) the modifier if the difficulty is easy
 * **`normal`**: (Number) the modifier if the difficulty is normal
 * **`hard`**: (Number) the modifier if the difficulty is hard
@@ -7,4 +7,4 @@
 If `operation` is set to "add", omitted values will default to 0, instead if set to "multiply", omitted values will default to 1.
 
 ## Example
-Check [[Equipment|[Version-4.5]-Equipment]] for use cases.
+Check [[Equipment|[Version-4.7]-Equipment]] for use cases.
