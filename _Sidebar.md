@@ -9,6 +9,7 @@
 * [[Equipment|[Version-4.7]-Equipment]]
   * [[Tinkers' Construct|[Version-4.7]-Tinkers'-Construct]]
 * [[NBT|[Version-4.7]-NBT]]
+* [[Boss Bar|[Version-4.7]-Boss-Bar]]
 * [[Events|[Version-4.7]-Events]]
 * [[Custom Name|[Version-4.7]-Custom-Name]]
 * [[Scale Pehkui|[Version-4.7]-Scale-Pehkui]]
