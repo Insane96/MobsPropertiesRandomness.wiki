@@ -30,12 +30,13 @@ Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_t
 * **`events`**: ([[Events Object|[Version-4.7]-Events]])
 * **`custom_name`**: ([[Custom Name Object|[Version-4.7]-Custom-Name]])
 * **`silent`**: ([[Modifiable Value Object|[Version-4.7]-Modifiable-Value]]) percentage chance (between 0 and 1) for mob to be silent on spawn
-* **`experience_multiplier`**: ([[Modifiable Value Object|[Version-4.7]-Modifiable-Value]]) multiplier for experience dropped by the mob 
+* **`experience_multiplier`**: ([[Modifiable Value Object|[Version-4.7]-Modifiable-Value]]) multiplier for experience dropped by the mob. Please note that multiple multipliers will overwrite each-other 
 * **`loot_table`**: (Resource Location) of the loot table to apply to the mob. Useful for presets
 * **`set_nbt`**: ([[Nbt Objects|[Version-4.7]-NBT]] List)
+* **`boss_bar`**: ([[Boss Bar Object|[Version-4.7]-Boss-Bar]])
 * **`set_raw_nbt`**: (String) representing the raw nbt of the mob. Will be applied to the mob on spawn
 * **`scale_pehkui`**: ([[Scale Pehkui Objects|[Version-4.7]-Scale-Pehkui]] list)
-* **`priority`**: An integer value representing the order at which Mobs are applied. Higher priorities are applied first.
+* **`priority`**: An integer value representing the order at which Mobs are applied. Higher priorities are applied first. Please note that before 4.7.1 the order is reversed, so lower priorities are applied first.
 * **`presets`**: ([[Presets Object|[Version-4.7]-Presets]])
 
 # Reload JSONs
