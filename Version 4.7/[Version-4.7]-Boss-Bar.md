@@ -5,7 +5,7 @@
 * **`range`**: (Number) Defaults to 40. The range from the mob at which the boss bar will be visible
 
 ## Notes
-Refer to https://minecraft.fandom.com/wiki/Commands/bossbar for colors, and styles.  
+Refer to https://minecraft.wiki/wiki/Commands/bossbar for colors, and styles.  
 Boss bars can only be used in presets.
 
 ## Example

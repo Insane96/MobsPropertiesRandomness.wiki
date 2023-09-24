@@ -11,7 +11,7 @@ This should be the resulting json. This will target all creepers.
     "mob_id": "minecraft:creeper"
 }
 ```
-Or you can use [Entity Type Tags](https://minecraft.fandom.com/wiki/Tag#Entity_type_tags)
+Or you can use [Entity Type Tags](https://minecraft.wiki/wiki/Tag#Entity_type_tags)
 ```json
 {
     "entity_tag": "minecraft:raiders"
