@@ -3,7 +3,7 @@ The World Whitelist object is used to make properties apply only in certain dime
 ## World Whitelist
 * **`dimensions`**: (Resource Location list) of dimensions where the condition is fulfilled
 * **`biomes`**: (Resource Location list) of biomes where the condition is fulfilled
-* **`deepness`**: ([[Range Object|[Version-4.7]-Range]]) representing the min and max Y level where the condition is fulfilled
+* **`deepness`**: ([[Range Object|[Version-4.8]-Range]]) representing the min and max Y level where the condition is fulfilled
 * **`moon_phases`**: (String list) Of moon phases where the condition is fulfilled
     * Valid values: "full_moon", "waning_gibbous", "last_quarter", "waning_crescent", "new_moon", "waxing_crescent", "first_quarter", "waxing_gibbous"
 * **`structures`**: (String list) Of structure ids (e.g. minecraft:fortress) where the condition is fulfilled

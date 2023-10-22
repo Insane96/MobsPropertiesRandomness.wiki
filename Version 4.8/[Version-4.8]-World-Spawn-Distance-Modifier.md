@@ -1,7 +1,7 @@
-## World Spawn Distance Modifier (Inherits from [[Modifier|[Version-4.7]-Modifier]])
-* **`amount_per_step`**: ([[Modifiable Value Object|[Version-4.7]-Modifiable-Value]]) Each `step` blocks from spawn will increase the value to modify by this value.  
-* **`step`**: ([[Modifiable Value Object|[Version-4.7]-Modifiable-Value]])
-* **`shift`**: ([[Modifiable Value Object|[Version-4.7]-Modifiable-Value]]) Shifts the distance from spawn by this value
+## World Spawn Distance Modifier (Inherits from [[Modifier|[Version-4.8]-Modifier]])
+* **`amount_per_step`**: ([[Modifiable Value Object|[Version-4.8]-Modifiable-Value]]) Each `step` blocks from spawn will increase the value to modify by this value.  
+* **`step`**: ([[Modifiable Value Object|[Version-4.8]-Modifiable-Value]])
+* **`shift`**: ([[Modifiable Value Object|[Version-4.8]-Modifiable-Value]]) Shifts the distance from spawn by this value
 
 ## Notes
 If `operation` is "multiply" the result is treated as a percentage increase, the formula is  

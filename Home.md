@@ -6,7 +6,7 @@ This mod aims to change mobs properties (equipment, attributes and more) by just
 
 ## Problems? Check [[Troubleshoot]]
 
-Start here for version 4.7: [[Mobs|[Version-4.7]-Mobs]].
+Start here for version 4.7: [[Mobs|[Version-4.8]-Mobs]].
 
 Start here for version 4: [[Mobs|[Version-4.0]-Mobs]]
 
