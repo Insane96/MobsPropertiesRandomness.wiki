@@ -1,12 +1,12 @@
 Welcome to the Mobs Properties Randomness wiki!
 
-**The informations on this wiki apply for version 4.7.x (1.20.1), 4.0.1 (1.18+), 3.6.0 (1.16+) and the latest 1.12 version**. For 1.19.2 check 4.0, for 1.19.4 check 4.7, should be close enough.  
+**The informations on this wiki apply for version 4.8.x (1.20.1), 4.0.1 (1.18+), 3.6.0 (1.16+) and the latest 1.12 version**. For 1.19.2 check 4.0, for 1.19.4 check 4.8, should be close enough.  
 
 This mod aims to change mobs properties (equipment, attributes and more) by just using datapacks (in version 4), or files in the config folder prior to version 4.  
 
 ## Problems? Check [[Troubleshoot]]
 
-Start here for version 4.7: [[Mobs|[Version-4.8]-Mobs]].
+Start here for version 4.8: [[Mobs|[Version-4.8]-Mobs]].
 
 Start here for version 4: [[Mobs|[Version-4.0]-Mobs]]
 
