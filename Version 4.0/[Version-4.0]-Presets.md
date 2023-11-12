@@ -2,7 +2,7 @@ A preset is a way to set some specific properties to a mob.
 
 E.g. it lets you make a boss zombie that rarely spawns.
 
-In the config folder you'll find a `presets` folder, in here you want to add your presets.
+You can create a `presets` folder in the datapack within `<namespace>/mobs_properties_randomness/presets`, in here you want to add your presets.
 A preset is a [Mob property](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Getting-Started#these-are-the-available-keys-for-each-mob) file without the `mob_id`, `entity_tag` and `presets` keys.
 
 Once you've created you preset you must add the preset to the mob with the `presets` key.  
