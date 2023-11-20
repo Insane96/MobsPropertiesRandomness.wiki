@@ -15,7 +15,7 @@ E.g. a Zombie with 50% bonus health and another 100% bonus health will give 150%
 This example will make spiders have between 15% and 30% more health on spawn.
 ```json
 {
-    "mob_id": "minecraft:spider",
+    "target": "minecraft:spider",
     "attributes": [
         {
             "id": "minecraft:generic.max_health",
@@ -36,7 +36,7 @@ This example gives to zombies:
 * 1-2/2-4/4-8 (in Easy/Normal/Hard) more armor.
 ```json
 {
-    "mob_id": "minecraft:zombie",
+    "target": "minecraft:zombie",
     "attributes": [
         {
             "id": "minecraft:generic.movement_speed",
