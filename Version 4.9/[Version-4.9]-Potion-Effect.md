@@ -14,7 +14,7 @@ Potion effects with duration higher than 30 minutes on creepers will not generat
 Creepers have 15% chance to get Resistance I on spawn. (amplifier is omitted and defaults to I)
 ```json
 {
-    "mob_id": "minecraft:creeper",
+    "target": "minecraft:creeper",
     "potion_effects": [
         {
             "id": "minecraft:resistance",
@@ -31,7 +31,7 @@ This example on endermen have:
 * 30% chance to get Fire Resistance if the enderman spawns in the Nether.
 ```json
 {
-    "mob_id": "minecraft:enderman",
+    "target": "minecraft:enderman",
     "potion_effects": [
         {
             "id": "minecraft:regeneration",
