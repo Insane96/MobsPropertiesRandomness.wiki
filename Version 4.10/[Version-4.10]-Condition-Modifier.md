@@ -1,6 +1,6 @@
-## Condition Modifier (Inherits from [[Modifier|[Version-4.9]-Modifier]])
-* **`condition`**: ([[Conditions Object|[Version-4.9]-Conditions]]) The condition to be fulfilled
-* **`amount`**: ([[Modifiable Value Object|[Version-4.9]-Modifiable-Value]]) The amount to apply if the condition is fulfilled
+## Condition Modifier (Inherits from [[Modifier|[Version-4.10]-Modifier]])
+* **`condition`**: ([[Conditions Object|[Version-4.10]-Conditions]]) The condition to be fulfilled
+* **`amount`**: ([[Modifiable Value Object|[Version-4.10]-Modifiable-Value]]) The amount to apply if the condition is fulfilled
 
 ## Example
 With this example, Creepers get Speed I on spawn, if the Ender Dragon has been defeated, they get Speed II.

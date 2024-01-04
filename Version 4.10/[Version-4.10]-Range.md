@@ -1,5 +1,5 @@
 The Range object is used to set a min and max value of a property.
-Range inherits from ([[Modifiable Value Object|[Version-4.9]-Modifiable-Value]]) so can use modifiers and rounding.  
+Range inherits from ([[Modifiable Value Object|[Version-4.10]-Modifiable-Value]]) so can use modifiers and rounding.  
 
 ## Range
 * **`min`**: (Number) minimum value. `value` is an alias 
@@ -39,4 +39,4 @@ Simple round example. This will round the value to the nearest integer:
 ```
 
 ## Example
-[[Potion Effect|[Version-4.9]-Potion-Effect]] has an example using a Range Object.
+[[Potion Effect|[Version-4.10]-Potion-Effect]] has an example using a Range Object.

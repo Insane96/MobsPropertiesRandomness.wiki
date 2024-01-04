@@ -1,7 +1,7 @@
-## Depth Modifier (Inherits from [[Modifier|[Version-4.9]-Modifier]])
-* **`amount_per_step`**: ([[Modifiable Value Object|[Version-4.9]-Modifiable-Value]]) Each `step` blocks below `starting_y` will increase the value to modify by this value.
-* **`step`**: ([[Modifiable Value Object|[Version-4.9]-Modifiable-Value]])
-* **`starting_y`**: ([[Modifiable Value Object|[Version-4.9]-Modifiable-Value]])
+## Depth Modifier (Inherits from [[Modifier|[Version-4.10]-Modifier]])
+* **`amount_per_step`**: ([[Modifiable Value Object|[Version-4.10]-Modifiable-Value]]) Each `step` blocks below `starting_y` will increase the value to modify by this value.
+* **`step`**: ([[Modifiable Value Object|[Version-4.10]-Modifiable-Value]])
+* **`starting_y`**: ([[Modifiable Value Object|[Version-4.10]-Modifiable-Value]])
 
 ## Notes
 If `operation` is "multiply" the result is treated as a percentage increase, the formula is  

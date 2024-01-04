@@ -2,13 +2,13 @@ You can execute stuff when certain actions happen by using the object `events`.
 
 ## Event
 A generic event which all the events inherith from, contains the following common properties
-* **`chance`**: ([[Modifiable Value Object|[Version-4.9]-Modifiable-Value]]) representing the percentage chance (between 0 and 1) for the event to trigger. If omitted the effect will always be applied.
+* **`chance`**: ([[Modifiable Value Object|[Version-4.10]-Modifiable-Value]]) representing the percentage chance (between 0 and 1) for the event to trigger. If omitted the effect will always be applied.
 * **`play_sound`**: (Object) Sound to play as the event triggers. Can be either a simple string with the resource location of the sound or an object as described below
     * **`sound`**: (Resource Location) the sound id
     * **`volume`**: (Number) the volume of the sound played. Defaults to 1
     * **`pitch`**: (Number) the pitch of the sound played. Defaults to 1
 * **`function`**: (Resource Location) an mcfunction executed when the event triggers. The function is executed as the mob and at the mob's position (unless specified otherwise by specific events)
-* **`scale_pehkui`**: ([[Scale Pehkui Objects|[Version-4.9]-Scale-Pehkui]] list) Scales applied when the event is triggered
+* **`scale_pehkui`**: ([[Scale Pehkui Objects|[Version-4.10]-Scale-Pehkui]] list) Scales applied when the event is triggered
 
 ## Events
 * **`on_attack`**: (Object) Triggered when the mob attacks
@@ -20,12 +20,12 @@ A generic event which all the events inherith from, contains the following commo
         * **`damage_type`**: (String) if omitted the damage is applied with any damage type
             * "direct": effects will apply only if the damage source is direct (basically melee damage)
             * "indirect": effects will apply only if the damage source is indirect (e.g. projectiles)
-        * **`damage_amount`**: ([[Range Object|[Version-4.9]-Range]]) defining the damage range at which the event should trigger (defaults to 0~Infinite)
-        * **`potion_effects`**: ([[Range Object|[Version-4.9]-Range]]) potion effects to apply on event trigger
-        * **`damage_modifier`**: ([[Modifiable Value Object|[Version-4.9]-Modifiable-Value]]) Modifier that applies to the damage dealt
-        * **`set_fire`**: ([[Range Object|[Version-4.9]-Range]]) set the target on fire for this amount of seconds
+        * **`damage_amount`**: ([[Range Object|[Version-4.10]-Range]]) defining the damage range at which the event should trigger (defaults to 0~Infinite)
+        * **`potion_effects`**: ([[Range Object|[Version-4.10]-Range]]) potion effects to apply on event trigger
+        * **`damage_modifier`**: ([[Modifiable Value Object|[Version-4.10]-Modifiable-Value]]) Modifier that applies to the damage dealt
+        * **`set_fire`**: ([[Range Object|[Version-4.10]-Range]]) set the target on fire for this amount of seconds
         * **`additive_fire`**: (boolean) if true, `set_fire` will accumulate each trigger
-        * **`set_freeze`**: ([[Range Object|[Version-4.9]-Range]]) set the target to freeze for this amount of seconds
+        * **`set_freeze`**: ([[Range Object|[Version-4.10]-Range]]) set the target to freeze for this amount of seconds
         * **`additive_freeze`**: (boolean) if true, `set_freeze` will accumulate each trigger
         * **`damage_modifier_operation`**: (String) (allowed values: "add", "multiply") representing if the modifier should affect the damage additively or multiplicatively
 * **`on_attacked`**: (Object) Triggered when the mob is attacked
@@ -38,9 +38,9 @@ A generic event which all the events inherith from, contains the following commo
         * **`target`**: (String) This is also the executioner of the mcfunction
             * "this": targets the mob targeted by the json
             * "other": targets the other entity
-        * **`set_fire`**: ([[Range Object|[Version-4.9]-Range]]) set the target on fire for this amount of seconds. Only works for "other" target.
+        * **`set_fire`**: ([[Range Object|[Version-4.10]-Range]]) set the target on fire for this amount of seconds. Only works for "other" target.
         * **`additive_fire`**: (boolean) if true, `set_fire` will accumulate each trigger
-        * **`set_freeze`**: ([[Range Object|[Version-4.9]-Range]]) set the target to freeze for this amount of seconds. Only works for "other" target.
+        * **`set_freeze`**: ([[Range Object|[Version-4.10]-Range]]) set the target to freeze for this amount of seconds. Only works for "other" target.
         * **`additive_freeze`**: (boolean) if true, `set_freeze` will accumulate each trigger
 * **`on_tick`**: (Object) Triggered when the mob dies
     * OnTick Object
