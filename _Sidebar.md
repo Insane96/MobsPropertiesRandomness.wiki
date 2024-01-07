@@ -1,6 +1,7 @@
-## Version 4.10
 ### [Home](https://github.com/Insane96/MobsPropertiesRandomness/wiki)
 * [[Troubleshoot]]
+
+## Version 4.10
 
 ### [[Properties|[Version-4.10]-Mobs]]
 * [[Presets|[Version-4.10]-Presets]]
