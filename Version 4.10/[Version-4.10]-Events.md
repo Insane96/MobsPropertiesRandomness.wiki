@@ -15,21 +15,24 @@ A generic event which all the events inherith from, contains the following commo
     * OnHit Object
         * **`target`**: (String) This is also the executioner of the mcfunction
             * "this": targets the mob targeted by the json
-            * "other": targets the other entity
-        * **`health_left`**: (Number) The effects will apply only if the mob has percentage health below this value. (This check only applies for `on_attacked`)
+            * "other": targets the attacked entity
         * **`damage_type`**: (String) if omitted the damage is applied with any damage type
             * "direct": effects will apply only if the damage source is direct (basically melee damage)
             * "indirect": effects will apply only if the damage source is indirect (e.g. projectiles)
         * **`damage_amount`**: ([[Range Object|[Version-4.10]-Range]]) defining the damage range at which the event should trigger (defaults to 0~Infinite)
         * **`potion_effects`**: ([[Range Object|[Version-4.10]-Range]]) potion effects to apply on event trigger
-        * **`damage_modifier`**: ([[Modifiable Value Object|[Version-4.10]-Modifiable-Value]]) Modifier that applies to the damage dealt
         * **`set_fire`**: ([[Range Object|[Version-4.10]-Range]]) set the target on fire for this amount of seconds
         * **`additive_fire`**: (boolean) if true, `set_fire` will accumulate each trigger
         * **`set_freeze`**: ([[Range Object|[Version-4.10]-Range]]) set the target to freeze for this amount of seconds
         * **`additive_freeze`**: (boolean) if true, `set_freeze` will accumulate each trigger
+        * **`damage_modifier`**: ([[Modifiable Value Object|[Version-4.10]-Modifiable-Value]]) Modifier that applies to the damage dealt
         * **`damage_modifier_operation`**: (String) (allowed values: "add", "multiply") representing if the modifier should affect the damage additively or multiplicatively
-* **`on_attacked`**: (Object) Triggered when the mob is attacked
-    * OnHit Object
+* **`on_damaged`**: (Object) Triggered when the mob is attacked
+    * Same as OnHit Object except for: 
+        * **`target`**: (String) This is also the executioner of the mcfunction
+            * "this": targets the mob targeted by the json
+            * "other": targets the entity that attacked the mob (**if present**)
+        * **`health_left`**: (Number) The effects will apply only if the mob has percentage health below this value.
 * **`on_death`**: (Object) Triggered when the mob dies
     * OnDeath Object
         * **`damage_type`**: (String) if omitted the damage is applied with any damage type
