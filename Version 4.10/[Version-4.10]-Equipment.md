@@ -25,6 +25,7 @@
         * Item Object
             * **`id`**: the item id (e.g. _minecraft:iron_sword_). Obviously Mandatory  
             **NOTE**: Enchanted Books require you to set the item as _enchanted_book_ and not as _book_
+            * **`count`**: the amount of items
             * **`weight`**: ([[Modifiable Value Object|[Version-4.10]-Modifiable-Value]]) representing how often this item will be chosen out of all the items in the array. Basically, items with higher weights will be used more often. If omitted will default to 1
             * **`drop_chance`**: ([[Modifiable Value Object|[Version-4.10]-Modifiable-Value]]) representing the percentage chance (between 0 and 1) for a mob to drop this item on death. This is affected by Looting as 1% increase per Looting level (defaults to vanilla drop chance)
             * **`enchantments`**: (Enchantment Objects list). Same as described above
