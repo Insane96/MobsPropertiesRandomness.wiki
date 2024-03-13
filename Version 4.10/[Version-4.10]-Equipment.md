@@ -60,7 +60,7 @@ This example will make zombies have 15% chance to spawn with iron or diamond hel
 In this example Skeletons have:
 * 10% chance to wear either a Leather Helmet (91%/80%/60%) or Diamond Helmet (9%/20%/40%) (chances are in easy/normal/hard difficulty).  
 * Have 5% chance to get a Diamond Chestplate, only if the skeleton spawns in the the Nether.
-    * The chestplate has 50% chance (up to 100% at Y=14) to have Protection IV, is named "Cool Chestplate", gives between 10 and 20 more health to the wearer and has 50% chance to drop on Skeleton's death.
+    * The chestplate has 50% chance (up to 100% at Y=14) to have Protection IV, will always have either Unbreaking or Mending, is named "Cool Chestplate", gives between 10 and 20 more health to the wearer and has 50% chance to drop on Skeleton's death.
 ```json
 {
     "target": "minecraft:skeleton",
@@ -120,6 +120,14 @@ In this example Skeletons have:
                                     "depth_step": 1,
                                     "depth_starting_level": 64
                                 }
+                            }
+                        },
+                        {
+                            "random": {
+                                "list": [
+                                    "minecraft:unbreaking",
+                                    "minecraft:mending"
+                                ]
                             }
                         }
                     ],
