@@ -5,4 +5,4 @@ If the json seems to not work then check the `MobsPropertiesRandomness.log` file
 Examples might be wrong, always check the log for errors.
 
 # No Mobs/Presets loaded
-If no mobs or preset seem to load, make sure you have them in the right folders (`data/<namespace>/mobs_properties_randomness/mobs`) and **make sure file names are all lowercase**
+If no mobs or preset seem to load, make sure you have them in the right folders (`data/<namespace>/mobs_properties_randomness/mobs`) and **make sure file names are all lowercase**. Also make sure the datapack is loading through the `/datapack list` command
