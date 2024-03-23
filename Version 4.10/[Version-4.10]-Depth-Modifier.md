@@ -39,14 +39,12 @@ Here instead, the amount of bonus health the creeper gets is 10 plus 20% more ev
             "id": "minecraft:generic.max_health",
             "modifier_name": "More Health for Spiders",
             "amount": {
-                "value": {
-                    "value": 0.15,
-                    "depth_modifier": {
-                        "operation": "add",
-                        "amount_per_step": 0.20,
-                        "step": 100,
-                        "starting_y": 64
-                    }
+                "value": 0.15,
+                "depth_modifier": {
+                    "operation": "add",
+                    "amount_per_step": 0.20,
+                    "step": 100,
+                    "starting_y": 64
                 }
             },
             "operation": "multiply_base"
