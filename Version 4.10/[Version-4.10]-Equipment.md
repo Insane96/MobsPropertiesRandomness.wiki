@@ -20,7 +20,7 @@
         * Attribute Object
             * **`slot`**: The slot where the attribute will apply. When omitted the attribute will apply in any slot
     * **`nbt`**: (String) representing custom NBT data given to the item (E.g. custom names, lore, etc.). You can refer to [MCStacker](https://mcstacker.net/) and use the command /give to get the correct nbt (you need to escape double quotes with a backslash, so `{display:{Name:'{"text":"Cool Chestplate"}'}}` becomes `"nbt": "{display:{Name:'{\"text\":\"Cool Chestplate\"}'}}"`)
-    * **`items`**: An array with all the possible items to apply to the above slot
+    * **`items`**: An array with all the possible items to apply to the above slot. Optional. If omitted the above properties will apply to the item already in the mob's hand
         * Item Object
             * **`id`**: the item id (e.g. _minecraft:iron_sword_). Obviously Mandatory  
             **NOTE**: Enchanted Books require you to set the item as _enchanted_book_ and not as _book_
