@@ -50,7 +50,7 @@ This examples shows how to make a "ghost" mob (an invisible silent zombie with g
 `data/<namespace>/mobs_properties_randomness/mobs/zombies.json`
 ```json
 {
-    "mob_id": "minecraft:zombie",
+    "target": "minecraft:zombie",
     "presets": {
         "chance": 0.05,
         "list": [
