@@ -20,7 +20,7 @@ Skeletons that DON'T spawn in desert temples to have Slowness.
 
 ```json
 {
-    "mob_id": "minecraft:skeleton",
+    "target": "minecraft:skeleton",
     "potion_effects": [
         {
             "id": "minecraft:speed",

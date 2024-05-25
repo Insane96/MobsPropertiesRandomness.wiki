@@ -14,7 +14,7 @@ Else if `operation` is "add" the result is added to the value, the formula is
 With this example, Creepers have 10% chance to spawn with Speed I, increased by 2% flat every 100 blocks from world spawn. So if a creeper spawns 150 blocks from spawn, the chance for Speed I to apply will be 0.10 + ((150 / 100) * 0.02) = 0.10 + 0.03 = 13%
 ```json
 {
-    "mob_id": "minecraft:creeper",
+    "target": "minecraft:creeper",
     "potion_effects": [
         {
             "id": "minecraft:speed",
@@ -33,7 +33,7 @@ With this example, Creepers have 10% chance to spawn with Speed I, increased by 
 Here instead, the amount of bonus health the creeper gets is 10 plus 20% more every 100 blocks from spawn. So if a creeper spawns 150 blocks from spawn, the bonus health applied will be 10 * (1 + (150 / 100) * 0.20) = 0.10 * 1.3 = 13
 ```json
 {
-    "mob_id": "minecraft:creeper",
+    "target": "minecraft:creeper",
     "attributes": [
         {
             "id": "minecraft:generic.max_health",

@@ -6,7 +6,7 @@
 With this example, Creepers get Speed I on spawn, if the Ender Dragon has been defeated, they get Speed II.
 ```json
 {
-    "mob_id": "minecraft:creeper",
+    "target": "minecraft:creeper",
     "potion_effects": [
         {
             "id": "minecraft:speed",

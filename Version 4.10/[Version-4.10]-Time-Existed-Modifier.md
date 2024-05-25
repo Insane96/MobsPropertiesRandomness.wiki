@@ -15,7 +15,7 @@ In this example the chance for the creeper to get speed on spawn increases by a 
 So after 2 hours of play the chance will be 0.15 + (0.05 * 2) = 0.15 + 0.10 = 0.25 = 25%
 ```json
 {
-    "mob_id": "minecraft:creeper",
+    "target": "minecraft:creeper",
     "potion_effects": [
         {
             "id": "minecraft:speed",
@@ -36,7 +36,7 @@ In this example instead, the chance increases by 25% every hour (doubles every 4
 So after 2 hours of play the chance will be 0.15 * (0.25 * 2 + 1) = 0.15 * 1.50 = 0.30 = 30%
 ```json
 {
-    "mob_id": "minecraft:creeper",
+    "target": "minecraft:creeper",
     "potion_effects": [
         {
             "id": "minecraft:speed",

@@ -13,7 +13,7 @@ Multiple advancments in `advancements` work as an AND condition. All the advance
 This example makes Skeletons get Resistance II when the player has defeated the Ender Dragon.
 ```json
 {
-    "mob_id": "minecraft:skeleton",
+    "target": "minecraft:skeleton",
     "potion_effects": [
         {
             "id": "minecraft:resistance",
@@ -35,7 +35,7 @@ This example makes Skeletons get Resistance II when the player has defeated the 
 This example makes Skeletons get Resistance II when the player has either defeated the Ender Dragon OR summoned the Wither.
 ```json
 {
-    "mob_id": "minecraft:skeleton",
+    "target": "minecraft:skeleton",
     "potion_effects": [
         {
             "id": "minecraft:resistance",
@@ -61,7 +61,7 @@ This example makes Skeletons get Resistance II when the player has either defeat
 This example makes Skeletons get Resistance II when the player has defeated the Ender Dragon AND summoned the Wither.
 ```json
 {
-    "mob_id": "minecraft:skeleton",
+    "target": "minecraft:skeleton",
     "potion_effects": [
         {
             "id": "minecraft:resistance",

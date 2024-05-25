@@ -25,7 +25,7 @@ Game Stage Objects in `game_stages_unlocked` work as an OR condition, only one o
 Spiders get 5% more movement speed if the nearest player's advancement "Free the End" has been completed
 ```json
 {
-    "mob_id": "minecraft:spider",
+    "target": "minecraft:spider",
     "attributes": [
         {
             "id": "minecraft:generic.movement_speed",

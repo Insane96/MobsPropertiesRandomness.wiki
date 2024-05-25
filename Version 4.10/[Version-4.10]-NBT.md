@@ -16,7 +16,7 @@ Lets you set dynamically a mob nbt by specifying the nbt tag, the type and the v
 You can set add a random absorption amount to a mob
 ```json
 {
-    "mob_id": "minecraft:zombie",
+    "target": "minecraft:zombie",
     "set_nbt": [
         {
             "nbt_tag": "AbsorptionAmount",
@@ -34,7 +34,7 @@ You can also set mods' data like EnhancedAI.
 This makes a zombie have 70% chance to spawn with the ability to break blocks.
 ```json
 {
-    "mob_id": "minecraft:zombie",
+    "target": "minecraft:zombie",
     "set_nbt": [
         {
             "nbt_tag": "enhancedai:miner",

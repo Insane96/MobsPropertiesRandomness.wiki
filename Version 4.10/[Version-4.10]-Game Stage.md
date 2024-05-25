@@ -11,7 +11,7 @@ Game Stages in `game_stages` work as an AND condition. All the advancements in t
 This example makes Skeletons get Resistance II when the player has unlocked the iron_age stage.
 ```json
 {
-    "mob_id": "minecraft:skeleton",
+    "target": "minecraft:skeleton",
     "potion_effects": [
         {
             "id": "minecraft:resistance",
@@ -33,7 +33,7 @@ This example makes Skeletons get Resistance II when the player has unlocked the 
 This example makes Skeletons get Resistance II when the player has either unlocked the iron_age or the bronze_age stages
 ```json
 {
-    "mob_id": "minecraft:skeleton",
+    "target": "minecraft:skeleton",
     "potion_effects": [
         {
             "id": "minecraft:resistance",
@@ -59,7 +59,7 @@ This example makes Skeletons get Resistance II when the player has either unlock
 This example makes Skeletons get Resistance II when the player has unlocked the iron_age and the bronze_age stages
 ```json
 {
-    "mob_id": "minecraft:skeleton",
+    "target": "minecraft:skeleton",
     "potion_effects": [
         {
             "id": "minecraft:resistance",

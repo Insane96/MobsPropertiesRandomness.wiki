@@ -58,7 +58,7 @@ A generic event which all the events inherith from, contains the following commo
 This example makes Creeper get Speed V, Regeneration II and Resistance II for 10 secs after begin hit indirectly (e.g. from a projectile) and their health drops below 50%.
 ```json
 {
-    "mob_id": "minecraft:creeper",
+    "target": "minecraft:creeper",
     "events": {
         "on_attacked": [
             {
