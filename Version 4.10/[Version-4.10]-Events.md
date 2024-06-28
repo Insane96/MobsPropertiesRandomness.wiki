@@ -60,7 +60,7 @@ This example makes Creeper get Speed V, Regeneration II and Resistance II for 10
 {
     "target": "minecraft:creeper",
     "events": {
-        "on_attacked": [
+        "on_damaged": [
             {
                 "target": "this",
                 "damage_type": "indirect",
