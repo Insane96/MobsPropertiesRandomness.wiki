@@ -25,6 +25,7 @@ With this example, Creepers get Speed I on spawn, if the Ender Dragon has been d
                         },
                         "amount": 1
                     }
+                ]
             }
         }
     ]
