@@ -12,18 +12,19 @@ With this example, Creepers get Speed I on spawn, if the Ender Dragon has been d
             "id": "minecraft:speed",
             "amplifier": {
                 "value": 0,
-                "condition_modifier": {
-                    "operation": "add",
-                    "condition": {
-                        "advancements_unlocked": [
-                            {
-                                "advancements": [ "minecraft:end/kill_dragon" ],
-                                "player_mode": "any"
-                            }
-                        ]
-                    },
-                    "amount": 1
-                }
+                "condition_modifiers": [
+                    {
+                        "operation": "add",
+                        "condition": {
+                            "advancements_unlocked": [
+                                {
+                                    "advancements": [ "minecraft:end/kill_dragon" ],
+                                    "player_mode": "any"
+                                }
+                            ]
+                        },
+                        "amount": 1
+                    }
             }
         }
     ]
