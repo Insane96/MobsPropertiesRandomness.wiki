@@ -45,7 +45,7 @@ A generic event which all the events inherith from, contains the following commo
         * **`additive_fire`**: (boolean) if true, `set_fire` will accumulate each trigger
         * **`set_freeze`**: ([[Range Object|[Version-4.10]-Range]]) set the target to freeze for this amount of seconds. Only works for "other" target.
         * **`additive_freeze`**: (boolean) if true, `set_freeze` will accumulate each trigger
-* **`on_tick`**: (Object) Triggered when the mob dies
+* **`on_tick`**: (Object) Triggered every second (or a custom time set in `update_speed`)
     * OnTick Object
         * **`update_speed`**: (Integer) Defaults to 20, every how many ticks is the event triggered
 
