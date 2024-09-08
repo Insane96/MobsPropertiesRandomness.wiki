@@ -50,7 +50,7 @@ A generic event which all the events inherith from, contains the following commo
         * **`update_speed`**: (Integer) Defaults to 20, every how many ticks is the event triggered
 
 ## Notes
-* In case of `on_attack`, "target": "this" refers to the attacking mob while in `on_attacked`, "target": "this" refers to the attacked mob. Basically "entity" always refer to the mob targeted by the json.  
+* In case of `on_attack`, "target": "this" refers to the attacking mob while in `on_attacked`, "target": "this" refers to the attacked mob. Basically "this" always refer to the mob targeted by the json.  
 * `health_left` always refers to the json mob and to the health left **after** the hit.
 
 
