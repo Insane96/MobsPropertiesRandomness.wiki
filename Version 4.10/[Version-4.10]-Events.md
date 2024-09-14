@@ -64,7 +64,10 @@ This example makes Creeper get Speed V, Regeneration II and Resistance II for 10
             {
                 "target": "this",
                 "damage_type": "indirect",
-                "health_left": 0.5,
+                "health_left": {
+                    "min": 0,
+                    "max": 0.5
+                },
                 "potion_effects": [
                     {
                         "id": "minecraft:speed",
