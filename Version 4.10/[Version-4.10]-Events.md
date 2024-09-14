@@ -32,7 +32,7 @@ A generic event which all the events inherith from, contains the following commo
         * **`target`**: (String) This is also the executioner of the mcfunction
             * "this": targets the mob targeted by the json
             * "other": targets the entity that attacked the mob (**if present**)
-        * **`health_left`**: ([[Range Object|[Version-4.10]-Range]]) The effects will apply only if the mob has percentage health between min and max.
+        * **`health_left`**: ([[Range Object|[Version-4.10]-Range]]) The effects will apply only if the mob has percentage health between min and max. PLEASE NOTE that you must specify both min and max, otherwise `"health_left": 0.9` means when the mob reaches exactly 90% health, which is almost impossible)
 * **`on_death`**: (Object) Triggered when the mob dies
     * OnDeath Object
         * **`damage_type`**: (String) if omitted the damage is applied with any damage type
