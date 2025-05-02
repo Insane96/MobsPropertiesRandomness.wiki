@@ -1,4 +1,4 @@
-Lets you set dynamically a mob nbt by specifying the nbt tag, the type and the value.
+Lets you set dynamically a mob nbt by specifying the nbt tag, the type and the value. You can check entity tags on the entities' [Minecraft Wiki](https://minecraft.wiki/) page, under Data values > Entity data.
 
 ## NBT
 * An NBT Object
