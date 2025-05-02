@@ -48,7 +48,7 @@ This example makes Creeper get Speed V, Regeneration II and Resistance II for 10
 ```json
 {
     "mob_id": "minecraft:creeper",
-    "on_hit_effects": {
+    "events": {
         "on_attacked": [{
             "target": "entity",
             "damage_type": "indirect",

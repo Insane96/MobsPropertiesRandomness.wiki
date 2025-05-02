@@ -32,7 +32,7 @@ A generic event which all the events inherith from, contains the following commo
         * **`target`**: (String) This is also the executioner of the mcfunction
             * "this": targets the mob targeted by the json
             * "other": targets the entity that attacked the mob (**if present**)
-        * **`health_left`**: ([[Range Object|[Version-4.10]-Range]]) The effects will apply only if the mob has percentage health between min and max.
+        * **`health_left`**: ([[Range Object|[Version-4.10]-Range]]) The effects will apply only if the mob has percentage health between min and max. PLEASE NOTE that you must specify both min and max, otherwise something like `"health_left": 0.9` means that the trigger will happen when the mob reaches exactly 90% health, which is almost impossible
 * **`on_death`**: (Object) Triggered when the mob dies
     * OnDeath Object
         * **`damage_type`**: (String) if omitted the damage is applied with any damage type
@@ -45,12 +45,12 @@ A generic event which all the events inherith from, contains the following commo
         * **`additive_fire`**: (boolean) if true, `set_fire` will accumulate each trigger
         * **`set_freeze`**: ([[Range Object|[Version-4.10]-Range]]) set the target to freeze for this amount of seconds. Only works for "other" target.
         * **`additive_freeze`**: (boolean) if true, `set_freeze` will accumulate each trigger
-* **`on_tick`**: (Object) Triggered when the mob dies
+* **`on_tick`**: (Object) Triggered every second (or a custom time set in `update_speed`)
     * OnTick Object
         * **`update_speed`**: (Integer) Defaults to 20, every how many ticks is the event triggered
 
 ## Notes
-* In case of `on_attack`, "target": "this" refers to the attacking mob while in `on_attacked`, "target": "this" refers to the attacked mob. Basically "entity" always refer to the mob targeted by the json.  
+* In case of `on_attack`, "target": "this" refers to the attacking mob while in `on_attacked`, "target": "this" refers to the attacked mob. Basically "this" always refer to the mob targeted by the json.  
 * `health_left` always refers to the json mob and to the health left **after** the hit.
 
 
@@ -60,11 +60,14 @@ This example makes Creeper get Speed V, Regeneration II and Resistance II for 10
 {
     "target": "minecraft:creeper",
     "events": {
-        "on_attacked": [
+        "on_damaged": [
             {
                 "target": "this",
                 "damage_type": "indirect",
-                "health_left": 0.5,
+                "health_left": {
+                    "min": 0,
+                    "max": 0.5
+                },
                 "potion_effects": [
                     {
                         "id": "minecraft:speed",
