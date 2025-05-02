@@ -30,7 +30,7 @@
   * [[Time Existed Modifier|[Version-4.10]-Time-Existed-Modifier]]
   * [[Condition Modifier|[Version-4.10]-Condition-Modifier]]
 
-## Version 4
+## Version 4.0.1
 ### Main
 * [Home](https://github.com/Insane96/MobsPropertiesRandomness/wiki)
 * [Mobs](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Mobs)

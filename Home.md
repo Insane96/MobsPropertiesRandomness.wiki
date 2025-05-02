@@ -7,9 +7,9 @@ This mod aims to change mobs properties (equipment, attributes and more) by just
 ## Problems? Check [[Troubleshoot]]
 ## Example Data Packs? Check [Discord](https://discord.gg/wVjTNryzet)
 
-Start here for version 4.10: [[Mobs|[Version-4.10]-Mobs]].
+Start here for version 4.10.x: [[Mobs|[Version-4.10]-Mobs]].
 
-Start here for version 4: [[Mobs|[Version-4.0]-Mobs]]
+Start here for version 4.0.1: [[Mobs|[Version-4.0]-Mobs]]
 
 Start here for version 3: [[Mobs|[1.16+]-Mobs]]
 
