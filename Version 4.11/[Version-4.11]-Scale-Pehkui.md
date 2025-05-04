@@ -1,5 +1,5 @@
 ## Scale Pehkui
-* **`scale`**: ([[Range|[Version-4.10]-Range]]) The scale of the specified scale type
+* **`scale`**: ([[Range|[Version-4.11]-Range]]) The scale of the specified scale type
 * **`scale_types`**: (Resource Locations list) containing the scale types to change. All the scale types in the list will have the same scale.
 * **`operation`**: (String) "set", "add" or "multiply".
 

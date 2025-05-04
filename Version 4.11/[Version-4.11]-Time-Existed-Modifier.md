@@ -1,7 +1,7 @@
-## Time Existed Modifier (Inherits from [[Modifier|[Version-4.10]-Modifier]])
-* **`bonus_per_seconds`**: ([[Modifiable Value Object|[Version-4.10]-Modifiable-Value]]) bonus applied each time `seconds` have passed
-* **`seconds`**: ([[Modifiable Value Object|[Version-4.10]-Modifiable-Value]]) Every how many seconds will the value increase by `bonus_per_seconds`
-* **`max_bonus_percentage`**: ([[Modifiable Value Object|[Version-4.10]-Modifiable-Value]]) The maximum value `bonus_per_seconds` can reach
+## Time Existed Modifier (Inherits from [[Modifier|[Version-4.11]-Modifier]])
+* **`bonus_per_seconds`**: ([[Modifiable Value Object|[Version-4.11]-Modifiable-Value]]) bonus applied each time `seconds` have passed
+* **`seconds`**: ([[Modifiable Value Object|[Version-4.11]-Modifiable-Value]]) Every how many seconds will the value increase by `bonus_per_seconds`
+* **`max_bonus_percentage`**: ([[Modifiable Value Object|[Version-4.11]-Modifiable-Value]]) The maximum value `bonus_per_seconds` can reach
 * **`mode`**: (String) How the `bonus_per_seconds` is calculated when there are multiple players near (up to 128 blocks) the mob spawned. If omitted, defaults to "average"  
     * "average": Makes an average of time played of the nearby players
     * "sum": Sums the time played of the nearby players

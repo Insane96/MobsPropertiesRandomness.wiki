@@ -1,7 +1,7 @@
 The Range object is used to set a value of a property.  
 Inherits Modifiable Object, so can be modified with modifiers.
 
-## Modifiable Value (Inherits from [[Modifiable|[Version-4.10]-Modifiable]])
+## Modifiable Value (Inherits from [[Modifiable|[Version-4.11]-Modifiable]])
 * **`value`**: the value
 
 ## Notes

@@ -2,10 +2,10 @@
 * **`uuid`**: (String) uuid of the modifier. If omitted a random one will be generated. Multiple modifiers with the same UUID and attribute don't stack
 * **`id`**: (Resource location) id of the attribute, [those are the ones available in vanilla minecraft](https://minecraft.gamepedia.com/Attribute#Attributes).
 * **`modifier_name`**: (String) The name to identify the modifier
-* **`amount`**: ([[Range Object|[Version-4.10]-Range]]) representing the min and max possible modifier value of the attribute
+* **`amount`**: ([[Range Object|[Version-4.11]-Range]]) representing the min and max possible modifier value of the attribute
 * **`operation`**: The modifier attribute as vanilla minecraft defines. Valid values are "addition", "multiply_base", "multiply_total"
-* **`chance`**: ([[Modifiable Value Object|[Version-4.10]-Modifiable-Value]]) representing the percentage chance (between 0 and 1) to apply the attribute modifier. If omitted the attribute will always be applied
-* **`conditions`**: ([[Conditions Object|[Version-4.10]-Conditions]])
+* **`chance`**: ([[Modifiable Value Object|[Version-4.11]-Modifiable-Value]]) representing the percentage chance (between 0 and 1) to apply the attribute modifier. If omitted the attribute will always be applied
+* **`conditions`**: ([[Conditions Object|[Version-4.11]-Conditions]])
 
 ## Note on Multiple modifiers
 Multiple modifiers of the same attribute on the same mob will be additive.  
