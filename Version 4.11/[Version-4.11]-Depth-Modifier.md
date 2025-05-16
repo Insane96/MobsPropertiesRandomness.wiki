@@ -30,20 +30,20 @@ With this example, Creepers have 10% chance to spawn with Speed I, increased by 
     ]
 }
 ```
-Here instead, the amount of bonus health the creeper gets is 10 plus 20% more every 16 blocks below y=16. So if a creeper spawns at y=16, the bonus health applied will be 10 * (1 + (48 / 16) * 0.20) = 0.10 * 1.6 = 16
+Here instead, the amount of bonus health the creeper gets is 15% plus 20% more every 16 blocks below y=16. So if a creeper spawns at y=32, the bonus health applied will be 15% + ((64 - 32) / 16) * 20% = 15% + 2 * 20% = 55%
 ```json
 {
     "target": "minecraft:creeper",
     "attributes": [
         {
             "id": "minecraft:generic.max_health",
-            "modifier_name": "More Health for Spiders",
+            "modifier_name": "More Health for Creepers",
             "amount": {
                 "value": 0.15,
                 "depth_modifier": {
                     "operation": "add",
                     "amount_per_step": 0.20,
-                    "step": 100,
+                    "step": 16,
                     "starting_y": 64
                 }
             },
