@@ -1,0 +1,40 @@
+Before starting, I recommend learning about data packs first: https://minecraft.wiki/wiki/Data_pack
+
+After installing the mod you'll be able to create a folder called `mobs_properties_randomness` in a data pack and add stuff there.  
+This folder can contain two folders `presets` and `mobs`.
+So the data pack structure should look something like `data/<namespace>/mobs_properties_randomness/presets` and `data/<namespace>/mobs_properties_randomness/mobs`.  
+
+Create a new .json file in the `mobs` folder with whatever name you want (names starting with an \_underscore and .comma will be ignored), and add the main key: the `target` key, used to determine which mob(s) will be affected by this JSON file.  
+As value you must put a valid resource location (modid:mob_id) value. E.g. `minecraft:creeper` or `#minecraft:raiders`.
+
+This should be the resulting json. This will target all creepers.
+```json
+{
+    "target": "minecraft:creeper"
+}
+```
+Or you can use [Entity Type Tags](https://minecraft.wiki/wiki/Tag#Entity_type_tags)
+```json
+{
+    "target": "#minecraft:raiders"
+}
+```
+
+After that you can add [[properties|[Version-5]-Properties]] or [[conditions|[Version-5]-Conditions]].
+
+```json
+{
+    "target": "minecraft:creeper",
+    "properties": [
+        
+    ],
+    "conditions": [
+        
+    ]
+}
+```
+
+### **If you want multiple specific properties to apply to a target (e.g. a Boss mob), use [[Presets|[Version-5]-Presets]].**
+
+# Reload JSONs
+Just reload data packs with `/reload`

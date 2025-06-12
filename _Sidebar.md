@@ -1,6 +1,11 @@
 ### [Home](https://github.com/Insane96/MobsPropertiesRandomness/wiki)
 * [[Troubleshoot]]
 
+## Version 5
+* [[Mobs|[Version-5]-Mobs]]
+* [[Properties|[Version-5]-Properties]]
+* [[Conditions|[Version-5]-Conditions]]
+
 ## Version 4.11
 
 ### [[Properties|[Version-4.11]-Mobs]]
