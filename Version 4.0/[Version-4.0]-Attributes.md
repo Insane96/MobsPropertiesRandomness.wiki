@@ -3,7 +3,7 @@ You can change mobs attributes by using the object array `attributes`.
 ## Attribute
 * **`attributes`**: An array of attributes
     * An attribute modifier
-        * **`id`**: id of the attribute, [those are the ones available in vanilla minecraft](https://minecraft.gamepedia.com/Attribute#Attributes). mandatory
+        * **`id`**: id of the attribute, [those are the ones available in vanilla minecraft](https://minecraft.wiki/w/Attribute). mandatory
         * **`uuid`**: uuid of the modifier. If omitted a random one will be generated. Multiple modifiers with the same UUID and attribute don't stack
         * **`modifier_name`**: The name to identify the modifier. Mandatory
         * **`amount`**: [Range Object](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[Version-4.0]-Range) representing the min and max possible modifier value of the attribute. Mandatory

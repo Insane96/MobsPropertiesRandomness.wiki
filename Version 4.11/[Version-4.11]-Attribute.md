@@ -1,6 +1,6 @@
 ## Attribute
 * **`uuid`**: (String) uuid of the modifier. If omitted a random one will be generated. Multiple modifiers with the same UUID and attribute don't stack
-* **`id`**: (Resource location) id of the attribute, [those are the ones available in vanilla minecraft](https://minecraft.gamepedia.com/Attribute#Attributes).
+* **`id`**: (Resource location) id of the attribute, [those are the ones available in vanilla minecraft](https://minecraft.wiki/w/Attribute).
 * **`modifier_name`**: (String) The name to identify the modifier
 * **`amount`**: ([[Range Object|[Version-4.11]-Range]]) representing the min and max possible modifier value of the attribute
 * **`operation`**: The modifier attribute as vanilla minecraft defines. Valid values are "addition", "multiply_base", "multiply_total"
