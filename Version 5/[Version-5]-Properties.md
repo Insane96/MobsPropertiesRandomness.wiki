@@ -18,6 +18,8 @@ Each property is in the mpr namespace which can be omitted when writing them
 # Available properties
 All the keys are required unless default values are specified
 
+* [[Potion Effect|#mpr:potion_effect]]
+
 ## mpr:potion_effect
 * **`effect`**: (Resource location) id of the potion effect
 * **`amplifier`**: ([[Range Object|[Version-5]-Range]]) representing the min and max possible levels that the potion effect can have. Remember that levels start from 0, so amplifier 0 is potion effect level I, amplifier 1 = potion level II, etc. Defaults to I
