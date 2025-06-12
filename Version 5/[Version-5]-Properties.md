@@ -18,7 +18,7 @@ Each property is in the mpr namespace which can be omitted when writing them
 # Available properties
 All the keys are required unless default values are specified
 
-* [[Potion Effect|#mpr:potion_effect]]
+* [Potion Effect](#mprpotion_effect) 
 
 ## mpr:potion_effect
 * **`effect`**: (Resource location) id of the potion effect
