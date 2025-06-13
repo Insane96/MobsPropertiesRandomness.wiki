@@ -22,6 +22,23 @@ All the keys are required unless default values are specified
 * [Or](#mpror)
 * [Chance](#mprchance) 
 * [Is baby](#mpris_baby) 
+* [Spawn type](#mprspawn_type)
+* [Moon Phase](#mprmoon_phase)
+* [Day Time](#mprday_time)
+* [Time Played](#mprtime_played)
+* [Dimensions](#mprdimension)
+* [Biomes](#mprbiome)
+* [Structures](#mprstructure)
+* [Deepness](#mprdeepness)
+* [Distance From Spawn](#mprdistance_from_spawn)
+* [Advancements](#mpradvancement)
+* [Difficulty](#mprdifficulty)
+* [Temperature](#mprtemperature)
+* [Has Target](#mprhas_target)
+* [Light Level](#mprlight_level)
+* [Weather](#mprweather)
+* [NBT](#mprnbt)
+* [Game Stages](#mprgame_stages)
 
 ## mpr:or
 Condition matches if at least one of the conditions is true
