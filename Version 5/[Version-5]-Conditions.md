@@ -1,0 +1,394 @@
+Conditions can be applied to almost anything, from properties to events to condition modifier.
+
+Each condition is an object, defining the condition type, and the relative options and if the check it's inverted.
+* **`condition`**: (String) the condition type
+* **`inverted`**: (Boolean) if true, the check is inverted
+* ... any other condition options
+
+```json
+{
+    "condition": "namespace:condition",
+    "inverted": true,
+    "condition_option": 25
+}
+```
+
+Each integrated condition is in the `mpr` namespace which can be omitted when writing them  
+`"condition": "chance"` is the same as `"condition": "mpr:chance"`
+
+# Available conditions
+All the keys are required unless default values are specified
+
+* [Or](#mpror)
+* [Chance](#mprchance) 
+* [Is baby](#mpris_baby) 
+
+## mpr:or
+Condition matches if at least one of the conditions is true
+
+This examples gives the target the potion effect if is NOT a baby or has been spawned by a spawner
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "or",
+            "conditions": [
+                {
+                    "condition": "is_baby",
+                    "inverted": true
+                },
+                {
+                    "condition": "spawn_type",
+                    "spawn_types": ["spawner"]
+                }
+            ]
+        }
+    ]
+}
+```
+
+## mpr:chance
+Condition matches with a 0~1 (0%~100%) chance.
+* **`chance`**: ([[Modifiable Value Object|[Version-5]-Modifiable-Value]]) representing the percentage chance (between 0 and 1) to apply the condition
+
+This examples gives the target the potion effect with 20% chance
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "chance",
+            "chance": 0.2
+        }
+    ]
+}
+```
+
+## mpr:is_baby
+Condition matches if the mob is a baby
+
+## mpr:spawn_type
+Condition matches if the mob has been spawned with the specified spawn type(s)
+* **`spawn_types`**: (String list) of spawn types. Valid values are: natural, chunk_generation, spawner, structure, breeding, mob_summoned, jockey, event, conversion, reinforcement, triggered, bucket, spawn_egg, command, dispenser, patrol.
+
+This examples gives the target the potion effect if was spawned from a spawner or from a structure
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "spawn_type",
+            "spawn_types": ["spawner", "structure"]
+        }
+    ]
+}
+```
+
+## mpr:moon_phase
+Condition matches during the specified moon phase(s)
+* **`phases`**: (String list) of phases. Valid values are: full_moon, waning_gibbous, last_quarter, waning_crescent, new_moon, waxing_crescent, first_quarter, waxing_gibbous
+
+This examples gives the target the potion effect during a full moon
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "moon_phase",
+            "phases": ["full_moon"]
+        }
+    ]
+}
+```
+
+## mpr:day_time
+Condition matches during the specified day time range
+* **`day_time`**: ([[Range Object|[Version-5]-Range]]) representing the min and max day time
+
+This examples gives the target the potion effect during the day
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "day_time",
+            "day_time": {
+                "min": 0,
+                "max": 12000
+            }
+        }
+    ]
+}
+```
+
+## mpr:time_played
+Condition matches if the target is near a player has the specified time played
+* **`minutes_played`**: ([[Range Object|[Version-5]-Range]]) representing the min and max time played in minutes
+* **`player`**: ("nearest"|"any") If nearest, the check is done for the nearest player. If any, the check is done for any player in a 128 blocks radius. Defaults to "nearest"
+
+This examples gives the target the potion effect near a player who played at least 2 hours (and less than 20 years)
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "time_played",
+            "minutes_played": {
+                "min": 120,
+                "max": 9999999
+            },
+            "player": "nearest"
+        }
+    ]
+}
+```
+
+## mpr:dimension
+Condition matches if the target is in the specified dimension(s)
+* **`dimensions`**: (Resource location list) of dimensions. Valid values are: overworld, the_nether, the_end
+
+This examples gives the target the potion effect if in the overworld
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "dimension",
+            "dimensions": ["overworld"]
+        }
+    ]
+}
+```
+
+## mpr:biome
+Condition matches if the target is in the specified biome(s)
+* **`biomes`**: (Resource location list) of biome IDs or biome tags (prefixed with #)
+
+This examples gives the target the potion effect if in a forest
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "biome",
+            "biomes": ["minecraft:forest"]
+        }
+    ]
+}
+```
+
+## mpr:structure
+Condition matches if the target is in the specified structure(s)
+* **`structures`**: (Resource location list) of structure IDs
+
+This examples gives the target the potion effect if in a village
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "structure",
+            "structures": ["minecraft:village"]
+        }
+    ]
+}
+```
+
+## mpr:deepness
+Condition matches if the target is in the specified deepness range
+* **`y`**: ([[Range Object|[Version-5]-Range]]) representing the min and max Y level
+* **`sea_level_relative`**: (Boolean) if true, the `y` range is relative to the sea level
+
+This examples gives the target the potion effect if above sea level
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "deepness",
+            "y": {
+                "min": 0,
+                "max": 999
+            },
+            "sea_level_relative": true
+        }
+    ]
+}
+```
+
+## mpr:distance_from_spawn
+Condition matches if the target is in the specified range from world spawn
+* **`distance`**: ([[Range Object|[Version-5]-Range]]) representing the min and max distance from world spawn in blocks
+
+This examples gives the target the potion effect if at least 1000 blocks from world spawn
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "distance_from_spawn",
+            "distance": {
+                "min": 1000,
+                "max": 30000000
+            }
+        }
+    ]
+}
+```
+
+## mpr:advancement
+Condition matches if the target is near a player with the specified advancement(s)
+* **`advancements`**: (Resource location list) of advancements that must be completed by the player
+* **`player`**: ("nearest"|"any") If nearest, the check is done for the nearest player. If any, the check is done for any player in a 128 blocks radius. Defaults to "nearest"
+
+This examples gives the target the potion effect if near a player who has defeated the Ender Dragon and has made a beacon
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "advancement",
+            "advancements": ["minecraft:end/kill_dragon", "minecraft:nether/create_beacon"]
+        }
+    ]
+}
+```
+
+## mpr:difficulty
+Condition matches if the current difficulty is in the specified difficulties
+* **`difficulties`**: (String list) of difficulties. Valid values are: peaceful, easy, normal, hard
+
+This examples gives the target the potion effect if the current difficulty is hard
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "difficulty",
+            "difficulties": ["hard"]
+        }
+    ]
+}
+```
+
+## mpr:temperature
+Condition matches if the target is in the specified biome temperature range
+* **`temperature`**: ([[Range Object|[Version-5]-Range]]) representing the min and max temperature. A temperature above 0.15 means it can rain, otherwise it's snow. Temperatures are affected by height too. Vanilla temperatures go between -0.7 in peaks and 2 in deserts.
+
+This examples gives the target the potion effect if in a biome where doesn't snow
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "temperature",
+            "temperature": {
+                "min": 0.15,
+                "max": 2
+            }
+        }
+    ]
+}
+```
+
+## mpr:has_target
+Condition matches if the target has an attack target
+
+## mpr:light_level
+Condition matches if the target is in the specified light level range
+* **`light_level`**: ([[Range Object|[Version-5]-Range]]) representing the min and max light level between 0 and 15
+
+This examples gives the target the potion effect if in a dark area
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "light_level",
+            "light_level": {
+                "min": 0,
+                "max": 5
+            }
+        }
+    ]
+}
+```
+
+## mpr:weather
+Condition matches if the current weather is in the specified weather type
+* **`weather`**: (String) Valid values are: clear, rain, thunder
+
+This examples gives the target the potion effect during a thunderstorm
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "weather",
+            "weather": "thunder"
+        }
+    ]
+}
+```
+
+## mpr:nbt
+Condition matches if the target has the specified NBT tag(s)
+* **`path`**: (String) path to the nbt tag. Use dots to access nested tags (e.g. `ForgeData.mpr.processed` will check `{ForgeData:{mpr:{processed:1b}}}`)
+* **`type`**: (String) type of the nbt tag. Valid values are "double", "integer", "boolean"
+* **`value`**: ([[Range Object|[Version-5]-Range]]) representing the min and max possible value of the nbt tag for "double" and "integer" types, a chance to be true for "boolean" types
+
+This examples gives the target the potion effect if has absorption
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "nbt",
+            "path": "AbsorptionAmount",
+            "type": "double",
+            "value": {
+                "min": 0,
+                "max": 999999
+            }
+        }
+    ]
+}
+```
+
+## mpr:game_stage
+Condition matches if the player's is in the specified game stages. Requires GameStages mod
+* **`game_stages`**: (String list) of game stages. All must match
+* **`player_mode`**: ("nearest"|"any") If nearest, the check is done for the nearest player. If any, the check is done for any player in a 128 blocks radius. Defaults to "nearest"
+
+This examples gives the target the potion effect if any player in a 128 blocks radius has the game stage "iron_age"
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "game_stage",
+            "game_stages": ["iron_age"],
+            "player_mode": "any"
+        }
+    ]
+}
+```

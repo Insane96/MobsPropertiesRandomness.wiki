@@ -1,6 +1,9 @@
 Properties can be applied to mobs or with events.
 
 Each property is an object, defining the property type, the relative options and a list of conditions if the property should be applied.
+* **`property`**: (String) the property type
+* **`conditions`**: (([[Conditions|[Version-5]-Conditions]]) list)
+* ... any other property options
 
 ```json
 {
@@ -12,7 +15,7 @@ Each property is an object, defining the property type, the relative options and
 }
 ```
 
-Each property is in the mpr namespace which can be omitted when writing them  
+Each integrated property is in the `mpr` namespace which can be omitted when writing them  
 `"property": "potion_effect"` is the same as `"property": "mpr:potion_effect"`
 
 # Available properties
