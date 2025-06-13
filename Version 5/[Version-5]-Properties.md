@@ -138,11 +138,11 @@ This example makes the target get either the zombie (25% chance) or skeleton (75
     "property": "loot_table",
     "loot_tables": [
         {
-            "loot_table": "minecraft:zombie",
+            "loot_table": "minecraft:entities/zombie",
             "weight": 1
         },
         {
-            "loot_table": "minecraft:skeleton",
+            "loot_table": "minecraft:entities/skeleton",
             "weight": 3
         }
     ]
