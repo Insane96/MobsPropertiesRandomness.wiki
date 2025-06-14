@@ -102,7 +102,7 @@ This example makes the target apply a slowness effect to the attacker but reduce
 Triggers when the target attacks. `"target": "other"` refers to the attacked entity. Uses same keys as `mpr:attacked`
 
 ## mpr:kill
-Triggers when the target kills another entity. `"target": "other"` refers to the killed entity. Uses [[Hurt Data](#hurt-data)]
+Triggers when the target kills another entity. `"target": "other"` refers to the killed entity. Uses [Hurt Data](#hurt-data)
 
 This example makes the target get a speed effect on kill
 ```json
