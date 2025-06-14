@@ -29,6 +29,12 @@ All modifiers have the following keys:
 * **`operation`**: If the modifier should be additive or multiplicative on the value. Valid values are "add", "multiply"
 * **`conditions`**: ([[Conditions List|[Version-5]-Conditions]])
 
+* [Difficulty](#mprdifficulty)
+* [Deepness](#mprdeepness)
+* [Time played](#mprtime_played)
+* [Distance from spawn](#mprdistance_from_spawn)
+* [Condition](#mprcondition)
+
 ## mpr:difficulty
 Change value based on world difficulty
 * **`easy`**: ([[Modifiable Value|[Version-5]-Modifiable-Value]]) the modifier for easy difficulty. Can be omitted
