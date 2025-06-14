@@ -268,7 +268,7 @@ This example makes the target play the anvil land sound with a random pitch
 }
 ```
 
-### mpr:fire
+## mpr:fire
 * **`seconds_on_fire`**: ([[Range Object|[Version-5]-Range]]) seconds the target should be set on fire for
 * **`additive`**: (Boolean) if true, `seconds_on_fire` will accumulate each property apply. Defaults to false
 
@@ -280,7 +280,7 @@ This example makes the target on fire for 5 seconds
 }
 ```
 
-### mpr:freeze
+## mpr:freeze
 * **`seconds_frozen`**: ([[Range Object|[Version-5]-Range]]) seconds the target should be frozen for
 * **`additive`**: (Boolean) if true, `seconds_frozen` will accumulate each property apply. Defaults to false
 
@@ -292,7 +292,7 @@ This example makes the target frozen for 5 seconds (actually less due to how fre
 }
 ```
 
-### mpr:heal
+## mpr:heal
 * **`amount`**: ([[Range Object|[Version-5]-Range]]) amount of healing for the target
 
 This example makes the target heal 5 health
@@ -303,7 +303,7 @@ This example makes the target heal 5 health
 }
 ```
 
-### mpr:scale
+## mpr:scale
 Requires Pehkui mod
 * **`scale`**: ([[Range Object|[Version-5]-Range]]) scale to apply to the defined scale types
 * **`scale_types`**: (String list) list of resource locations containing the scale types to change. All the scale types in the list will have the same `scale` applied to them
@@ -322,8 +322,8 @@ This example makes the target be 50% bigger
 ```
 
 
-### mpr:event
+## mpr:event
 Special Property, check [[Events|[Version-5]-Events]]
 
-### mpr:presets
+## mpr:presets
 Special Property, check [[Presets|[Version-5]-Presets]]
