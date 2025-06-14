@@ -28,7 +28,7 @@ Simple round example. This will round the value to _8.3_:
 All modifiers have the following keys:
 * **`operation`**: If the modifier should be additive or multiplicative on the value. Valid values are "add", "multiply"
 * **`conditions`**: ([[Conditions List|[Version-5]-Conditions]])
-
+---
 * [Difficulty](#mprdifficulty)
 * [Deepness](#mprdeepness)
 * [Time played](#mprtime_played)
