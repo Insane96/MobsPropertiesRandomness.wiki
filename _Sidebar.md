@@ -9,7 +9,6 @@
 * [[Events|[Version-5]-Events]]
 * [[Modifiable Value|[Version-5]-Modifiable-Value]]
 * [[Range|[Version-5]-Range]]
-* [[Modifiers|[Version-5]-Modifiers]]
 
 ## Version 4.11
 

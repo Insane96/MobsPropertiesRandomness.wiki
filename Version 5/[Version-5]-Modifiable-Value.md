@@ -25,6 +25,9 @@ Simple round example. This will round the value to _8.3_:
 ```
 
 # Modifiers
+Each integrated modifier is in the `mpr` namespace which can be omitted when writing them  
+`"modifier": "difficulty"` is the same as `"modifier": "mpr:difficulty"`
+
 All modifiers have the following keys:
 * **`operation`**: If the modifier should be additive or multiplicative on the value. Valid values are "add", "multiply"
 * **`conditions`**: ([[Conditions List|[Version-5]-Conditions]])

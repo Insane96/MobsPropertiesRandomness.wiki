@@ -323,7 +323,7 @@ This example makes the target be 50% bigger
 
 
 ### mpr:event
-WIP
+Special Property, check [[Events|[Version-5]-Events]]
 
 ### mpr:presets
-WIP
+Special Property, check [[Presets|[Version-5]-Presets]]
