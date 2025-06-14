@@ -1,6 +1,6 @@
 Before starting, I recommend learning about data packs first: https://minecraft.wiki/wiki/Data_pack
 
-After installing the mod you'll be able to create a folder called `mobs_properties_randomness` in a data pack and add stuff there.  
+After installing the mod you'll be able to create a folder called `mobs_properties_randomness` in the namespace under the data folder and add stuff there.  
 This folder can contain two folders `presets` and `mobs`.
 So the data pack structure should look something like `data/<namespace>/mobs_properties_randomness/presets` and `data/<namespace>/mobs_properties_randomness/mobs`.  
 
