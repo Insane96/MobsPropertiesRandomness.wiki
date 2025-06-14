@@ -17,7 +17,6 @@
 * [[Potion Effect|[Version-4.11]-Potion-Effect]]
 * [[Attribute|[Version-4.11]-Attribute]]
 * [[Equipment|[Version-4.11]-Equipment]]
-  * [[Tinkers' Construct|[Version-4.11]-Tinkers'-Construct]]
 * [[NBT|[Version-4.11]-NBT]]
 * [[Boss Bar|[Version-4.11]-Boss-Bar]]
 * [[Events|[Version-4.11]-Events]]
