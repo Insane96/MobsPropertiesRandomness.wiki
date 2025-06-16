@@ -65,7 +65,7 @@ This example makes 5% of zombies that spawn like ghosts (only if on the surface 
             "property": "presets",
             "presets": [
                 {
-                    "id": "mprwiki:ghost_zombie",
+                    "preset": "mprwiki:ghost_zombie",
                     "weight": 1,
                     "conditions": [
                         {
@@ -86,7 +86,7 @@ This example makes 5% of zombies that spawn like ghosts (only if on the surface 
                     ]
                 },
                 {
-                    "id": "mprwiki:bulky_zombie",
+                    "preset": "mprwiki:bulky_zombie",
                     "weight": 1
                 }
             ],
