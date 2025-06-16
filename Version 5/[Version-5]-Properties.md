@@ -21,25 +21,31 @@ Each integrated property is in the `mpr` namespace which can be omitted when wri
 # Available properties
 All the keys are required unless default values are specified
 
-* [Potion Effect](#mprpotion_effect) 
 * [Attribute Modifier](#mprattribute_modifier)
-* [Custom Name](#mprcustom_name)
-* [Silent](#mprsilent)
-* [Experience Multiplier](#mprexperience_multiplier)
-* [Loot Table](#mprloot_table)
-* [Effect Immunity](#mpreffect_immunity)
-* [Team](#mprteam)
-* [Set NBT](#mprset_nbt)
-* [Set Raw NBT](#mprset_raw_nbt)
-* [Equipment](#mprequipment)
 * [Boss Bar](#mprboss_bar)
-* [Play Sound](#mprplay_sound)
+* [Custom Name](#mprcustom_name)
+* [Effect Immunity](#mpreffect_immunity)
+* [Equipment](#mprequipment)
+  * [Set Count](#mprset_count)
+  * [Set Drop Chance](#mprset_drop_chance)
+  * [Set NBT](#mprset_nbt)
+  * [Set Raw NBT](#mprset_raw_nbt)
+  * [Add Attribute Modifier](#mpradd_attribute_modifier)
+  * [Enchant](#mprenchant)
+* [Event](#mprevent)
+* [Experience Multiplier](#mprexperience_multiplier)
 * [Fire](#mprfire)
 * [Freeze](#mprfreeze)
 * [Heal](#mprheal)
-* [Scale](#mprscale)
-* [Event](#mprevent)
+* [Loot Table](#mprloot_table)
+* [Play Sound](#mprplay_sound)
+* [Potion Effect](#mprpotion_effect) 
 * [Presets](#mprpresets)
+* [Scale](#mprscale)
+* [Set NBT](#mprset_nbt)
+* [Set Raw NBT](#mprset_raw_nbt)
+* [Silent](#mprsilent)
+* [Team](#mprteam)
 
 ## mpr:potion_effect
 * **`effect`**: (Resource location) id of the potion effect
@@ -206,12 +212,12 @@ This example makes the target have 20 absorption
   * One Item
     * **`item`** (Resource Location) item id
     * **`weight`**: ([[Modifiable Value Object|[Version-5]-Modifiable-Value]]) weight of the item. Defaults to 1
-    * **`functions`**: ([[Functions|[Version-5]-Functions]] list) to apply to the chosen item
+    * **`functions`**: (Item functions list) to apply to this item if chosen
 * **`loot_tables`**: (Resource Location list with weight) to pick an item from if items is empty or no item from `items` can be applied
     * One Weighted Loot Table
         * **`loot_table`**: (Resource Location) of the loot table to apply to the target
         * **`weight`**: ([[Modifiable Value Object|[Version-5]-Modifiable-Value]]) weight of the loot table. Defaults to 1
-* **`functions`**: ([[Functions|[Version-5]-Functions]] list) to apply to the chosen item
+* **`functions`**: (Item functions list) to apply to the chosen item, or, if there's no item and loot table to pick from, these functions will be applied to the currently equipped item. Optional
 
 This example makes the target have an iron helmet with a random level I enchantment
 ```json
@@ -232,6 +238,111 @@ This example makes the target have an iron helmet with a random level I enchantm
     ]
 }
 ```
+
+### Item functions
+Item functions are functions that can be applied to an item, work similar to properties so have a similar structure
+* **`function`**: (String) the function type, check below
+* **`conditions`**: ([[Conditions|[Version-5]-Conditions]] list). Optional
+
+Available item functions
+* [Set Count](#mprset_count)
+* [Set Drop Chance](#mprset_drop_chance)
+* [Set NBT](#mprset_nbt-1)
+* [Set Raw NBT](#mprset_raw_nbt-1)
+* [Add Attribute Modifier](#mpradd_attribute_modifier)
+* [Enchant](#mprenchant)
+
+### mpr:set_count
+* **`count`**: ([[Range Object|[Version-5]-Range]]) representing the amount of the item to set
+
+This example makes the target get 5 Ender Eearls
+```json
+{
+    "property": "equipment",
+    "slot": "mainhand",
+    "items": [
+        {
+            "item": "minecraft:ender_pearl",
+            "functions": [
+                {
+                    "function": "set_count",
+                    "count": 5
+                }
+            ]
+        }
+    ]
+}
+```
+
+### mpr:set_drop_chance
+* **`drop_chance`**: ([[Range Object|[Version-5]-Range]]) representing the chance of the item to drop. Please note that looting enchantment increases the drop chance by 1% per level
+
+This example makes the target always drop ender pearls
+```json
+{
+    "property": "equipment",
+    "slot": "mainhand",
+    "items": [
+        {
+            "item": "minecraft:ender_pearl",
+            "functions": [
+                {
+                    "function": "set_drop_chance",
+                    "drop_chance": 1
+                }
+            ]
+        }
+    ]
+}
+```
+
+### mpr:set_nbt
+Check [Set NBT](#mprset_nbt)
+
+### mpr:set_raw_nbt
+Check [Set Raw NBT](#mprset_raw_nbt)
+
+### mpr:add_attribute_modifier
+Same fields as [Attribute Modifier](#mprattribute_modifier), plus:
+* **`slots`**: (String list) list of slots to apply the modifier to. All the slots in the list will have the same modifier applied to them. If omitted, the modifier will be applied to the slot specified in the `slot` field of the `equipment` property
+
+This example makes the target get a stick with 10 attack damage
+```json
+{
+    "property": "equipment",
+    "slot": "mainhand",
+    "items": [
+        {
+            "item": "minecraft:stick",
+            "functions": [
+                {
+                    "function": "add_attribute_modifier",
+                    "attribute": "minecraft:generic.attack_damage",
+                    "modifier_name": "Beeg Stick",
+                    "operation": "addition",
+                    "amount": 10
+                }
+            ]
+        }
+    ]
+}
+```
+
+### mpr:enchant
+* **`type`**: (single|random|with_levels) the type of enchantment.
+
+* "single" type
+  * **`id`**: (String) the enchantment id
+  * **`lvl`**: ([[Range Object|[Version-5]-Range]]) the level of the enchantment. if omitted will get a random level between the minimum and maximum level of the enchantment.
+* "random" type
+  * **`enchantments`**: (String list) a list of enchantments to choose from. If omitted, a random enchantment out of all the possible ones for the item will be chosen
+  * **`allow_curses`**: (Boolean) When false, curses will not be chosen. Defaults to true
+  * **`allow_treasure`**: (Boolean) When false, treasure enchantments will not be chosen. Defaults to true
+  * **`lvl`**: ([[Range Object|[Version-5]-Range]]) the level of the enchantment. if omitted will get a random level between the minimum and maximum level of the enchantment.
+* "with_levels" type
+  * **`allow_curses`**: (Boolean) When false, curses will not be chosen. Defaults to true
+  * **`allow_treasure`**: (Boolean) When false, treasure enchantments will not be chosen. Defaults to true
+  * **`lvl`**: ([[Range Object|[Version-5]-Range]]) enchants the items with this amount of levels, like an enchanting table
 
 ## mpr:boss_bar
 * **`color`**: (String) The color of the boss bar. Defaults to "white"
