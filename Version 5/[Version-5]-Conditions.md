@@ -38,7 +38,8 @@ All the keys are required unless default values are specified
 * [Light Level](#mprlight_level)
 * [Weather](#mprweather)
 * [NBT](#mprnbt)
-* [Game Stages](#mprgame_stages)
+* [Mod Loaded](#mprmod_loaded)
+* [Game Stages](#mprgame_stage)
 
 ## mpr:or
 Condition matches if at least one of the conditions is true
@@ -385,6 +386,24 @@ This examples gives the target the potion effect if has absorption
                 "min": 0,
                 "max": 999999
             }
+        }
+    ]
+}
+```
+
+## mpr:mod_loaded
+Condition matches if the the specified mod is present
+* **`mod_id`**: (String) the mod id 
+
+This examples gives the target the potion effect if Atmospheric mod is present
+```json
+{
+    "property": "potion_effect",
+    "effect": "atmospheric:worsening",
+    "conditions": [
+        {
+            "condition": "mod_loaded",
+            "mod_id": "atmospheric"
         }
     ]
 }

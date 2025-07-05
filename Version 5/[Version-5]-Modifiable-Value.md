@@ -41,9 +41,9 @@ Available modifiers:
 
 ## mpr:difficulty
 Change value based on world difficulty
-* **`easy`**: ([[Modifiable Value|[Version-5]-Modifiable-Value]]) the modifier for easy difficulty. Can be omitted
-* **`normal`**: ([[Modifiable Value|[Version-5]-Modifiable-Value]]) the modifier for normal difficulty. Can be omitted
-* **`hard`**: ([[Modifiable Value|[Version-5]-Modifiable-Value]]) the modifier for hard difficulty. Can be omitted
+* **`easy`**: ([[Range Object|[Version-5]-Range]]) the modifier for easy difficulty. Can be omitted
+* **`normal`**: ([[Range Object|[Version-5]-Range]]) the modifier for normal difficulty. Can be omitted
+* **`hard`**: ([[Range Object|[Version-5]-Range]]) the modifier for hard difficulty. Can be omitted
 
 This examples gives the target the level I potion effect in easy and normal, level II in hard
 ```json
@@ -66,7 +66,7 @@ This examples gives the target the level I potion effect in easy and normal, lev
 ## mpr:deepness
 Change the value based on the y position of the target
 * **`starting_amount`**: ([[Modifiable Value|[Version-5]-Modifiable-Value]]) flat value to add to the modifier. Can be omitted
-* **`amount_per_step`**: ([[Modifiable Value|[Version-5]-Modifiable-Value]]) Each `step` blocks below `starting_y` will increase the value to modify by this value.
+* **`amount_per_step`**: ([[Range Object|[Version-5]-Range]]) Each `step` blocks below `starting_y` will increase the value to modify by this value.
 * **`step`**: ([[Modifiable Value|[Version-5]-Modifiable-Value]])
 * **`starting_y`**: ([[Modifiable Value|[Version-5]-Modifiable-Value]])
 
@@ -92,7 +92,7 @@ This examples gives the target 10% chance to get effect, increased by 5% every 1
 
 ## mpr:time_played
 Change the value based on the time played
-* **`amount_per_minutes`**: ([[Modifiable Value|[Version-5]-Modifiable-Value]]) Each `minutes` played will increase the value to modify by this value
+* **`amount_per_minutes`**: ([[Range Object|[Version-5]-Range]]) Each `minutes` played will increase the value to modify by this value
 * **`minutes`**: ([[Modifiable Value|[Version-5]-Modifiable-Value]])
 * **`cap`**: ([[Modifiable Value|[Version-5]-Modifiable-Value]]) The maximum value this modifier can reach. Can be omitted
 * **`mode`**: (average|sum|nearest) average will make an average of the time played of the nearby players, sum will sum them all, nearest will take into account only the time played of the nearest player
@@ -119,7 +119,7 @@ This examples gives the target 10% chance to get effect, increased by 1% every 1
 
 ## mpr:distance_from_spawn
 Change the value based on the distance from spawn
-* **`amount_per_step`**: ([[Modifiable Value Object|[Version-5]-Modifiable-Value]]) Each `step` blocks from spawn will increase the value to modify by this value.
+* **`amount_per_step`**: ([[Range Object|[Version-5]-Range]]) Each `step` blocks from spawn will increase the value to modify by this value.
 * **`step`**: ([[Modifiable Value Object|[Version-5]-Modifiable-Value]])
 * **`shift`**: ([[Modifiable Value Object|[Version-5]-Modifiable-Value]]) Shifts the distance from spawn by this value
 * **`cap`**: ([[Modifiable Value Object|[Version-5]-Modifiable-Value]]) The maximum value this modifier can reach. Can be omitted
@@ -144,8 +144,8 @@ This examples gives the target 10% chance to get effect, increased by 1% every 1
 ```
 
 ## mpr:condition
-Change the value based on conditions. Uses the [modifier conditions](#modifiers) list
-* **`value`**: ([[Modifiable Value Object|[Version-5]-Modifiable-Value]]) the modifier to apply if the conditions are met
+Change the value based on conditions. Uses the `conditions` list mentioned in [modifier conditions](#modifiers)
+* **`value`**: ([[Range Object|[Version-5]-Range]]) the modifier to apply if the conditions are met
 
 This examples gives the target 10% chance to get effect, increased to 20% if it's day time
 ```json
