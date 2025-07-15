@@ -6,3 +6,6 @@ Examples might be wrong, always check the log for errors and wiki page of object
 
 # No Mobs/Presets loaded
 If no mobs or preset seem to load, make sure you have them in the right folders (`data/<namespace>/mobs_properties_randomness/mobs`) and **make sure file names are all lowercase with only a-z and underscores in the names**. Also make sure the datapack is loading through the `/datapack list` command
+
+# Before reporting issues
+Check if the problem still occurs with MPR only
