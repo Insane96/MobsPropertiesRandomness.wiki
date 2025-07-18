@@ -2,6 +2,7 @@ An extension of [[Modifiable Value|[Version-5]-Modifiable-Value]] that has a min
 
 * **`min`**: (Number) minimum value. `value` is an alias
 * **`max`**: (Number) maximum value. Can be omitted and will be equal to min
+* **`bias`** ("min", "max") if the number generated should be biased to min or max
 * **`round`**: the decimal places to round "value" to after applying modifiers. Won't round if omitted
 * **`modifiers`**: A list of modifiers
 * **`modifiers_behaviour`**: (String) Defines how modifiers behave:
