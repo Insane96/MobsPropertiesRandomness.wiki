@@ -19,27 +19,27 @@ Each integrated condition is in the `mpr` namespace which can be omitted when wr
 # Available conditions
 All the keys are required unless default values are specified
 
-* [Or](#mpror)
-* [Chance](#mprchance) 
-* [Is baby](#mpris_baby) 
-* [Spawn type](#mprspawn_type)
-* [Moon Phase](#mprmoon_phase)
-* [Day Time](#mprday_time)
-* [Time Played](#mprtime_played)
-* [Dimensions](#mprdimension)
-* [Biomes](#mprbiome)
-* [Structures](#mprstructure)
-* [Deepness](#mprdeepness)
-* [Distance From Spawn](#mprdistance_from_spawn)
 * [Advancements](#mpradvancement)
+* [Biomes](#mprbiome)
+* [Chance](#mprchance)
+* [Day Time](#mprday_time)
+* [Deepness](#mprdeepness)
 * [Difficulty](#mprdifficulty)
-* [Temperature](#mprtemperature)
-* [Has Target](#mprhas_target)
-* [Light Level](#mprlight_level)
-* [Weather](#mprweather)
-* [NBT](#mprnbt)
-* [Mod Loaded](#mprmod_loaded)
+* [Dimensions](#mprdimension)
+* [Distance From Spawn](#mprdistance_from_spawn)
 * [Game Stages](#mprgame_stage)
+* [Has Target](#mprhas_target)
+* [Is baby](#mpris_baby)
+* [Light Level](#mprlight_level)
+* [Mod Loaded](#mprmod_loaded)
+* [Moon Phase](#mprmoon_phase)
+* [NBT](#mprnbt)
+* [Or](#mpror)
+* [Spawn type](#mprspawn_type)
+* [Structures](#mprstructure)
+* [Temperature](#mprtemperature)
+* [Time Played](#mprtime_played)
+* [Weather](#mprweather)
 
 ## mpr:or
 Condition matches if at least one of the conditions is true
@@ -330,6 +330,7 @@ Condition matches if the target has an attack target
 ## mpr:light_level
 Condition matches if the target is in the specified light level range
 * **`light_level`**: ([[Range Object|[Version-5]-Range]]) representing the min and max light level between 0 and 15
+* **`type`**: ("sky", "block") The type of light level to check.
 
 This examples gives the target the potion effect if in a dark area
 ```json
