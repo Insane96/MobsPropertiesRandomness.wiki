@@ -27,6 +27,7 @@ All the keys are required unless default values are specified
 * [Difficulty](#mprdifficulty)
 * [Dimensions](#mprdimension)
 * [Distance From Spawn](#mprdistance_from_spawn)
+* [Equipment](#mprequipment)
 * [Game Stages](#mprgame_stage)
 * [Has Target](#mprhas_target)
 * [Is baby](#mpris_baby)
@@ -298,6 +299,38 @@ This examples gives the target the potion effect if the current difficulty is ha
         {
             "condition": "difficulty",
             "difficulties": ["hard"]
+        }
+    ]
+}
+```
+
+## mpr:equipment
+Condition matches if one of the specified items is in the specified slot
+* **`slot`**: (String) the equipment slot. Valid values are "head", "chest", "legs", "feet", "mainhand", "offhand"
+* **`items`**:(List of item ids) that will be checked against the `slot`
+
+This examples gives the target a diamond chestplate if spawns with a crossbow
+```json
+{
+    "target": "minecraft:piglin",
+    "properties": [
+        {
+            "property": "equipment",
+            "slot": "chest",
+            "items": [
+                {
+                    "item": "minecraft:diamond_chestplate"
+                }
+            ],
+            "conditions": [
+                {
+                    "condition": "equipment",
+                    "slot": "mainhand",
+                    "items": [
+                        "minecraft:crossbow"
+                    ]
+                }
+            ]
         }
     ]
 }

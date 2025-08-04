@@ -21,7 +21,7 @@ All the keys are required unless default values are specified
 
 * [Tick](#mprtick)
 * [Death](#mprdeath)
-* [Attacked](#mprattacked)
+* [Damaged](#mprdamaged)
 * [Attack](#mprattack)
 * [Kill](#mprkill)
 * [Change Target](#mprchange_target)
@@ -71,8 +71,8 @@ This example makes the target give a slowness effect to the killer on death, if 
 }
 ```
 
-## mpr:attacked
-Triggers when the target is attacked. `"target": "other"` refers to the attacker. Uses [Hurt Data](#hurt-data)
+## mpr:damaged
+Triggers when the target is damaged. `"target": "other"` refers to the attacker. Uses [Hurt Data](#hurt-data)
 * **`damage_amount`**: ([[Range Object|[Version-5]-Range]]) the damage range at which the event should trigger (defaults to 0~Infinite)
 * **`damage_modifier`**: ([[Range Object|[Version-5]-Range]]) Modifier that applies to the damage dealt. Can be omitted
 * **`damage_modifier_operation`**: (add|multiply) if `damage_modifier` should affect the damage additively or multiplicatively. Can be omitted
@@ -99,7 +99,7 @@ This example makes the target apply a slowness effect to the attacker but reduce
 ```
 
 ## mpr:attack
-Triggers when the target attacks. `"target": "other"` refers to the attacked entity. Uses same fields as `mpr:attacked`
+Triggers when the target attacks. `"target": "other"` refers to the attacked entity. Uses same fields as `mpr:damaged`
 
 ## mpr:kill
 Triggers when the target kills another entity. `"target": "other"` refers to the killed entity. Uses [Hurt Data](#hurt-data)
