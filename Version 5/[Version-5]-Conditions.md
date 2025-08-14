@@ -312,24 +312,19 @@ Condition matches if one of the specified items is in the specified slot
 This examples gives the target a diamond chestplate if spawns with a crossbow
 ```json
 {
-    "target": "minecraft:piglin",
-    "properties": [
+    "property": "equipment",
+    "slot": "chest",
+    "items": [
         {
-            "property": "equipment",
-            "slot": "chest",
+            "item": "minecraft:diamond_chestplate"
+        }
+    ],
+    "conditions": [
+        {
+            "condition": "equipment",
+            "slot": "mainhand",
             "items": [
-                {
-                    "item": "minecraft:diamond_chestplate"
-                }
-            ],
-            "conditions": [
-                {
-                    "condition": "equipment",
-                    "slot": "mainhand",
-                    "items": [
-                        "minecraft:crossbow"
-                    ]
-                }
+                "minecraft:crossbow"
             ]
         }
     ]
