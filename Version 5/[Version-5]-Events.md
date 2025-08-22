@@ -83,7 +83,7 @@ This example makes the target apply a slowness effect to the attacker but reduce
 ```json
 {
     "property": "event",
-    "event": "attacked",
+    "event": "damaged",
     "id": "mprwiki:slowness_effect",
     "target": "other",
     "damage_modifier": 0.5,
