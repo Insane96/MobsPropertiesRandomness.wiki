@@ -29,6 +29,7 @@ All the keys are required unless default values are specified
 * [Distance From Spawn](#mprdistance_from_spawn)
 * [Equipment](#mprequipment)
 * [Game Stages](#mprgame_stage)
+* [Hardcore](#mprhardcore)
 * [Has Target](#mprhas_target)
 * [Is baby](#mpris_baby)
 * [Light Level](#mprlight_level)
@@ -354,6 +355,9 @@ This examples gives the target the potion effect if in a biome where doesn't sno
 
 ## mpr:has_target
 Condition matches if the target has an attack target
+
+## mpr:hardcore
+Condition matches if the world is in Hardcore mode
 
 ## mpr:light_level
 Condition matches if the target is in the specified light level range

@@ -332,7 +332,7 @@ This example makes the target get a stick with 10 attack damage
 * **`type`**: (single|random|with_levels) the type of enchantment.
 
 * "single" type
-  * **`id`**: (String) the enchantment id
+  * **`enchantment`**: (String) the enchantment id
   * **`lvl`**: ([[Range Object|[Version-5]-Range]]) the level of the enchantment. if omitted will get a random level between the minimum and maximum level of the enchantment.
 * "random" type
   * **`enchantments`**: (String list) a list of enchantments to choose from. If omitted, a random enchantment out of all the possible ones for the item will be chosen
