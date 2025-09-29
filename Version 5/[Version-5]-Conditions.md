@@ -249,7 +249,7 @@ This examples gives the target the potion effect if above sea level
 
 ## mpr:distance_from_spawn
 Condition matches if the target is in the specified range from world spawn
-* **`distance`**: ([[Range Object|[Version-5]-Range]]) representing the min and max distance from world spawn in blocks
+* **`distance`**: ([[Range Object|[Version-5]-Range]]) representing the min and max distance from world spawn in blocks. Can be omitted
 
 This examples gives the target the potion effect if at least 1000 blocks from world spawn
 ```json
