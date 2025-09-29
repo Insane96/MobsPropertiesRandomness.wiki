@@ -355,6 +355,7 @@ This examples gives the target the potion effect if in a biome where doesn't sno
 
 ## mpr:has_target
 Condition matches if the target has an attack target
+* **`distance`**: ([[Range Object|[Version-5]-Range]]) representing the min and max distance from the target
 
 ## mpr:hardcore
 Condition matches if the world is in Hardcore mode
