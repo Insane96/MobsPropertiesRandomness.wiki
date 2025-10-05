@@ -178,7 +178,7 @@ This example makes the target join the team "red"
 ```
 
 ## mpr:set_nbt
-* **`path`**: (String) path to the nbt tag
+* **`path`**: (String) path to the nbt tag, like you would in the `/data` command.
 * **`type`**: (String) type of the nbt tag. Valid values are "double", "integer", "boolean"
 * **`value`**: ([[Range Object|[Version-5]-Range]]) representing the min and max possible value of the nbt tag for "double" and "integer" types, a chance to be true for "boolean" types
 
@@ -187,6 +187,19 @@ This example makes sets the target absorption between 10 and 20
 {
     "property": "set_nbt",
     "path": "AbsorptionAmount",
+    "type": "double",
+    "value": {
+        "min": 10,
+        "max": 20
+    }
+}
+```
+
+To target nested NBT tags, use a dot to separate the tags. for example for the following NBT `{ForgeData:{randommod:{randomnbt:11b}}}`
+```json
+{
+    "property": "set_nbt",
+    "path": "ForgeData.randommod.randomnbt",
     "type": "double",
     "value": {
         "min": 10,
