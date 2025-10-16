@@ -308,26 +308,45 @@ This examples gives the target the potion effect if the current difficulty is ha
 ## mpr:equipment
 Condition matches if one of the specified items is in the specified slot
 * **`slot`**: (String) the equipment slot. Valid values are "head", "chest", "legs", "feet", "mainhand", "offhand"
-* **`items`**:(List of item ids) that will be checked against the `slot`
+* **`items`**: (Item id, Item tag or list of item ids) that will be checked against the `slot`
 
 This examples gives the target a diamond chestplate if spawns with a crossbow
 ```json
 {
-    "property": "equipment",
-    "slot": "chest",
+	"property": "equipment",
+	"slot": "chest",
+	"items": [
+		{
+			"item": "minecraft:diamond_chestplate"
+		}
+	],
+	"conditions": [
+		{
+			"condition": "equipment",
+			"slot": "mainhand",
+			"items": "minecraft:crossbow"
+		}
+	]
+}
+```
+
+This examples if spawns with any axe
+```json
+{
+    "condition": "equipment",
+    "slot": "mainhand",
+    "items": "#minecraft:axes"
+}
+```
+
+This examples if spawns with an iron sword or shovel
+```json
+{
+    "condition": "equipment",
+    "slot": "mainhand",
     "items": [
-        {
-            "item": "minecraft:diamond_chestplate"
-        }
-    ],
-    "conditions": [
-        {
-            "condition": "equipment",
-            "slot": "mainhand",
-            "items": [
-                "minecraft:crossbow"
-            ]
-        }
+        "minecraft:iron_sword",
+        "minecraft:iron_shovel"
     ]
 }
 ```
