@@ -339,7 +339,7 @@ This examples if spawns with any axe
 }
 ```
 
-This examples if spawns with an iron sword or shovel
+This examples if spawns with an iron sword or shovel. Lists don't support item tags
 ```json
 {
     "condition": "equipment",
