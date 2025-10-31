@@ -27,6 +27,7 @@ All the keys are required unless default values are specified
 * [Difficulty](#mprdifficulty)
 * [Dimensions](#mprdimension)
 * [Distance From Spawn](#mprdistance_from_spawn)
+* [Effect](#mpreffect)
 * [Equipment](#mprequipment)
 * [Game Stages](#mprgame_stage)
 * [Hardcore](#mprhardcore)
@@ -284,6 +285,29 @@ This examples gives the target the potion effect if near a player who has defeat
             "advancements": ["minecraft:end/kill_dragon", "minecraft:nether/create_beacon"]
         }
     ]
+}
+```
+
+## mpr:effect
+Condition matches if the target has the specified effect and amplifier
+* **`effect`**: (Resource location) id of the potion effect
+* **`amplifier`**: ([[Range Object|[Version-5]-Range]]) representing the min and max levels that the potion effect must have. Remember that levels start from 0, so amplifier 0 is potion effect level I, amplifier 1 = potion level II, etc. Defaults to any amplifier
+
+This examples gives the target the potion effect if it has the slowness effect at least III
+```json
+{
+	"property": "potion_effect",
+	"effect": "minecraft:speed",
+	"conditions": [
+		{
+			"condition": "effect",
+			"effect": "slowness",
+			"amplifier": {
+				"min": 2,
+				"max": 255
+			}
+		}
+	]
 }
 ```
 
