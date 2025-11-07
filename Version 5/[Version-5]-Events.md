@@ -1,4 +1,4 @@
-Events are a special property that applies properties to the target when certain actions happen, like on attack or on death.
+Properties in a mob json apply on spawn. Events are a special property that applies properties to the target when certain actions happen, like on attack or on death.
 
 Each event has the following keys:
 * **`event`**: (String) the event type
