@@ -85,11 +85,15 @@ This examples damages the target for 2 fall damage
 
 ## mpr:potion_effect
 * **`effect`**: (Resource location) id of the potion effect
-* **`amplifier`**: ([[Range Object|[Version-5]-Range]]) representing the min and max possible levels that the potion effect can have. Remember that levels start from 0, so amplifier 0 is potion effect level I, amplifier 1 = potion level II, etc. Defaults to I
-* **`duration`**: ([[Range Object|[Version-5]-Range]]) representing the duration (in seconds) of the potion effect. Mostly used for mostly useful for events. Defaults to infinite duration
-* **`stack_duration`**: (Boolean) If true the duration will be added to the current duration. Defaults to false
+* **`amplifier`**: ([Stackable Object](#stackable-object)) representing the min and max possible levels that the potion effect can have. Defaults to 1
+* **`duration`**: ([Stackable Object](#stackable-object)) representing the duration (in seconds) of the potion effect. Mostly used for mostly useful for events. Defaults to infinite duration
 * **`ambient`**: (Boolean) If true particles will be like the ones from Beacons, partially transparent. Defaults to false
 * **`hide_particles`**: (Boolean) If true particles will be hidden. Defaults to false
+
+### Stackable Object
+* **`value`**: ([[Range Object|[Version-5]-Range]])
+* **`stack`**: (Boolean) If true the value will be summed to the current one. Defaults to false
+* **`cap`**: ([[Range Object|[Version-5]-Range]]) min and max value that the `value` can reach. If the value exceeds the cap, it will be set to the cap. If omitted, the value can reach any value. Useless if `stack` is false
 
 This examples gives to the target a random level between I and II of speed with hidden particles
 ```json

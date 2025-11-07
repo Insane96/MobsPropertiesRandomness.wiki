@@ -1,30 +1,32 @@
 An extension of [[Modifiable Value|[Version-5]-Modifiable-Value]] that has a min and max value.
 
-* **`min`**: (Number) minimum value. `value` is an alias
-* **`max`**: (Number) maximum value. Can be omitted and will be equal to min
+* **`min`**: ([[Modifiable Value|[Version-5]-Modifiable-Value]]) minimum value. `value` is an alias
+* **`max`**: ([[Modifiable Value|[Version-5]-Modifiable-Value]]) maximum value. Can be omitted and will be equal to min
 * **`bias`** ("min", "max", "middle") if the number generated should be biased to min, max or the middle of the range
 * **`round`**: the decimal places to round "value" to after applying modifiers. Won't round if omitted
 * **`modifiers`**: A list of modifiers
-* **`modifiers_behaviour`**: (String) Defines how modifiers behave:
-    * "both" (default): Modifiers will affect both min and max
-    * "min_only"
-    * "max_only"
 
-So, this:
+For simple numbers, the object can be omitted:
 ```json
-"range": 10
+{
+    "range": 10
+}
 ```
 equals to:
 ```json
-"range": {
-    "value": 10
+{
+    "range": {
+        "value": 10
+    }
 }
 ```
 which equals to:
 ```json
-"range": {
-    "min": 10,
-    "max": 10
+{
+    "range": {
+        "min": 10,
+        "max": 10
+    }
 }
 ```
 

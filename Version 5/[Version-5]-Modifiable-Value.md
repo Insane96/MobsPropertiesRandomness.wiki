@@ -5,22 +5,28 @@ Modifiable values can be either a simple numeric value or an object with the fol
 * **`round`**: the decimal places to round "value" to after applying modifiers. Won't round if omitted
 * **`modifiers`**: A list of modifiers
 
-So, this:
+For simple numbers, the object can be omitted:
 ```json
-"modifiable_value": 10
+{
+    "modifiable_value": 10
+}
 ```
 equals to:
 ```json
-"modifiable_value": {
-    "value": 10
+{
+    "modifiable_value": {
+        "value": 10
+    }
 }
 ```
 
 Simple round example. This will round the value to _8.3_:
 ```json
-"modifiable_value": {
-    "value": 8.25,
-    "round": 1
+{
+    "modifiable_value": {
+        "value": 8.25,
+        "round": 1
+    }
 }
 ```
 
