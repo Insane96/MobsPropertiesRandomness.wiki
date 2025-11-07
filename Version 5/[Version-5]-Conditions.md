@@ -21,6 +21,8 @@ All the keys are required unless default values are specified
 
 * [Advancements](#mpradvancement)
 * [Biomes](#mprbiome)
+* [Block On](#mprblockon)
+* [Block In](#mprblockin)
 * [Chance](#mprchance)
 * [Day Time](#mprday_time)
 * [Deepness](#mprdeepness)
@@ -38,6 +40,7 @@ All the keys are required unless default values are specified
 * [Moon Phase](#mprmoon_phase)
 * [NBT](#mprnbt)
 * [Or](#mpror)
+* [Season](#mprseason)
 * [Spawn type](#mprspawn_type)
 * [Structures](#mprstructure)
 * [Temperature](#mprtemperature)
@@ -83,6 +86,42 @@ This examples gives the target the potion effect with 20% chance
         {
             "condition": "chance",
             "chance": 0.2
+        }
+    ]
+}
+```
+
+## mpr:block_on
+Condition matches if the target is on one of the `blocks` specified.
+* **`blocks`**: (Resource Location list) of block IDs or block tags (prefixed with #)
+
+This examples gives the target the potion effect if on stone
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "block_on",
+            "blocks": [ "minecraft:stone" ]
+        }
+    ]
+}
+```
+
+## mpr:block_in
+Condition matches if the target's bounding box is inside one of the `blocks` specified.
+* **`blocks`**: (Resource Location list) of block IDs or block tags (prefixed with #)
+
+This examples gives the target the potion effect if inside sand
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "block_in",
+            "blocks": [ "minecraft:sand" ]
         }
     ]
 }
@@ -481,6 +520,24 @@ This examples gives the target the potion effect if Atmospheric mod is present
         {
             "condition": "mod_loaded",
             "mod_id": "atmospheric"
+        }
+    ]
+}
+```
+
+## mpr:season
+Condition matches if the target's dimension's season matches one of the specified ones. Requires Serene Seasons mod
+* **`seasons`**: (String list) of sub seasons (e.g. early_spring, mid_winter, late_summer)
+
+This examples gives the target the potion effect if it's summer
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "season",
+            "seasons": ["early_summer", "mid_summer", "late_summer"]
         }
     ]
 }

@@ -4,7 +4,6 @@ Each event has the following keys:
 * **`event`**: (String) the event type
 * **`id`**: (String) custom id for the event, required as it's saved in the target's NBT to use the event
 * **`target`**: (this|other) to whom the event properties will be applied to, "this" always refers to the target mob, "other" to the attacker/attacked mob (if available)
-* **`function`**: (Resource Location) mcfunction executed when the event triggers. The function is executed as the `target` and at the `target` position
 * **`apply_properties`**: ([[Property|[Version-5]-Mobs]] list) to apply on trigger
 * **`conditions`**: ([[Conditions|[Version-5]-Conditions]] list) to check before applying the properties
 

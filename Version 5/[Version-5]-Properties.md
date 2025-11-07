@@ -24,6 +24,8 @@ All the keys are required unless default values are specified
 * [Attribute Modifier](#mprattribute_modifier)
 * [Boss Bar](#mprboss_bar)
 * [Custom Name](#mprcustom_name)
+* [Damage](#mprdamage)
+* [Despawn](#mprdespawn)
 * [Effect Immunity](#mpreffect_immunity)
 * [Equipment](#mprequipment)
   * [Set Count](#mprset_count)
@@ -36,6 +38,7 @@ All the keys are required unless default values are specified
 * [Experience Multiplier](#mprexperience_multiplier)
 * [Fire](#mprfire)
 * [Freeze](#mprfreeze)
+* [Function](#mprfunction)
 * [Heal](#mprheal)
 * [Loot Table](#mprloot_table)
 * [Play Sound](#mprplay_sound)
@@ -46,6 +49,39 @@ All the keys are required unless default values are specified
 * [Set Raw NBT](#mprset_raw_nbt)
 * [Silent](#mprsilent)
 * [Team](#mprteam)
+
+## mpr:despawn
+
+This examples despawns the target
+```json
+{
+    "property": "despawn"
+}
+```
+
+## mpr:function
+* **`function`**: (Resource Location) mcfunction executed when the event triggers. The function is executed as the `target` and at the `target` position
+
+This examples executes the custom spawn_particle.mcfunction
+```json
+{
+    "property": "function",
+    "function": "namespace:spawn_particle"
+}
+```
+
+## mpr:damage
+* **`amount`**: ([[Range Object|[Version-5]-Range]]) the amount of damage to apply
+* **`damage_type`**: (Resource Location) the damage type for the damage. If omitted will be "minecraft:generic"
+
+This examples damages the target for 2 fall damage
+```json
+{
+    "property": "damage",
+    "amount": 2,
+    "damage_type": "minecraft:fall"
+}
+```
 
 ## mpr:potion_effect
 * **`effect`**: (Resource location) id of the potion effect
