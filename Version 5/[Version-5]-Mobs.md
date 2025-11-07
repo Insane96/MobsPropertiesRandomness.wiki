@@ -20,7 +20,10 @@ Or you can use [Entity Type Tags](https://minecraft.wiki/wiki/Tag#Entity_type_ta
 }
 ```
 
-After that you can add [[properties|[Version-5]-Properties]] or [[conditions|[Version-5]-Conditions]].
+After that you can add
+* **`properties`**: List of [[properties|[Version-5]-Properties]]
+* **`conditions`**: List of [[conditions|[Version-5]-Conditions]]
+* **`priority`**: (Integer) the priority of the mob, higher priority mobs will be processed first
 
 ```json
 {
@@ -30,7 +33,8 @@ After that you can add [[properties|[Version-5]-Properties]] or [[conditions|[Ve
     ],
     "conditions": [
         
-    ]
+    ],
+    "priority": 0
 }
 ```
 

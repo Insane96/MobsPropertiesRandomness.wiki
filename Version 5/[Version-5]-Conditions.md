@@ -27,6 +27,7 @@ All the keys are required unless default values are specified
 * [Difficulty](#mprdifficulty)
 * [Dimensions](#mprdimension)
 * [Distance From Spawn](#mprdistance_from_spawn)
+* [Effect](#mpreffect)
 * [Equipment](#mprequipment)
 * [Game Stages](#mprgame_stage)
 * [Hardcore](#mprhardcore)
@@ -287,6 +288,29 @@ This examples gives the target the potion effect if near a player who has defeat
 }
 ```
 
+## mpr:effect
+Condition matches if the target has the specified effect and amplifier
+* **`effect`**: (Resource location) id of the potion effect
+* **`amplifier`**: ([[Range Object|[Version-5]-Range]]) representing the min and max levels that the potion effect must have. Remember that levels start from 0, so amplifier 0 is potion effect level I, amplifier 1 = potion level II, etc. Defaults to any amplifier
+
+This examples gives the target the potion effect if it has the slowness effect at least III
+```json
+{
+	"property": "potion_effect",
+	"effect": "minecraft:speed",
+	"conditions": [
+		{
+			"condition": "effect",
+			"effect": "slowness",
+			"amplifier": {
+				"min": 2,
+				"max": 255
+			}
+		}
+	]
+}
+```
+
 ## mpr:difficulty
 Condition matches if the current difficulty is in the specified difficulties
 * **`difficulties`**: (String list) of difficulties. Valid values are: peaceful, easy, normal, hard
@@ -308,26 +332,45 @@ This examples gives the target the potion effect if the current difficulty is ha
 ## mpr:equipment
 Condition matches if one of the specified items is in the specified slot
 * **`slot`**: (String) the equipment slot. Valid values are "head", "chest", "legs", "feet", "mainhand", "offhand"
-* **`items`**:(List of item ids) that will be checked against the `slot`
+* **`items`**: (Item id, Item tag or list of item ids) that will be checked against the `slot`
 
 This examples gives the target a diamond chestplate if spawns with a crossbow
 ```json
 {
-    "property": "equipment",
-    "slot": "chest",
+	"property": "equipment",
+	"slot": "chest",
+	"items": [
+		{
+			"item": "minecraft:diamond_chestplate"
+		}
+	],
+	"conditions": [
+		{
+			"condition": "equipment",
+			"slot": "mainhand",
+			"items": "minecraft:crossbow"
+		}
+	]
+}
+```
+
+This examples if spawns with any axe
+```json
+{
+    "condition": "equipment",
+    "slot": "mainhand",
+    "items": "#minecraft:axes"
+}
+```
+
+This examples if spawns with an iron sword or shovel. Lists don't support item tags
+```json
+{
+    "condition": "equipment",
+    "slot": "mainhand",
     "items": [
-        {
-            "item": "minecraft:diamond_chestplate"
-        }
-    ],
-    "conditions": [
-        {
-            "condition": "equipment",
-            "slot": "mainhand",
-            "items": [
-                "minecraft:crossbow"
-            ]
-        }
+        "minecraft:iron_sword",
+        "minecraft:iron_shovel"
     ]
 }
 ```
