@@ -27,6 +27,7 @@ All the keys are required unless default values are specified
 * [Damage](#mprdamage)
 * [Despawn](#mprdespawn)
 * [Effect Immunity](#mpreffect_immunity)
+* [Enhanced AI Change Data](#enhancedaichange_data)
 * [Equipment](#mprequipment)
   * [Set Count](#mprset_count)
   * [Set Drop Chance](#mprset_drop_chance)
@@ -491,3 +492,39 @@ Special Property, check [[Events|[Version-5]-Events]]
 
 ## mpr:presets
 Special Property, check [[Presets|[Version-5]-Presets]]
+
+## enhancedai:change_data
+Requires Enhanced AI 3.3.0+
+Change a Data Key of the target.
+* **`data`**: (Resource Location) The data key. Get them on the EAI wiki
+* **`string_value`**: (String) The string value to set the data key to
+* **`value`**: ([[Range Object|[Version-5]-Range]]) The value to set the data key to. 0 and 1 for false and true.
+
+This example makes creepers emit a falling shockwave on fall
+```json
+{
+    "target": "minecraft:creeper",
+    "properties": [
+        {
+            "property": "enhancedai:change_data",
+            "data": "enhancedai:falling_shockwave/damage_per_block",
+            "value": 1
+        },
+        {
+            "property": "enhancedai:change_data",
+            "data": "enhancedai:falling_shockwave/horizontal_range_per_block",
+            "value": 1
+        },
+        {
+            "property": "enhancedai:change_data",
+            "data": "enhancedai:falling_shockwave/vertical_range_per_block",
+            "value": 0.5
+        },
+        {
+            "property": "enhancedai:change_data",
+            "data": "enhancedai:falling_shockwave/knockup_strength_ratio",
+            "value": 0.2
+        }
+    ]
+}
+```
