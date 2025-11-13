@@ -562,3 +562,37 @@ This examples gives the target the potion effect if any player in a 128 blocks r
     ]
 }
 ```
+
+## enhancedai:change_data
+Requires Enhanced AI 3.3.0+
+Check a Data Key of the target.
+* **`data`**: (Resource Location) The data key. Get them on the EAI wiki
+* **`string_value`**: (String) The string value to check the data key value
+* **`value`**: ([[Range Object|[Version-5]-Range]]) The value to check the data key value. 0 and 1 for false and true.
+
+This example makes target get the potion effect if the `falling_shockwave/knockup_strength_ratio` data key value is between 0 and 0.25
+```json
+{
+    "property": "event",
+    "event": "tick",
+    "id": "enhancedai:test_tick_data_condition",
+    "update_interval": 1,
+    "apply_properties": [
+        {
+            "property": "potion_effect",
+            "effect": "minecraft:speed",
+            "duration": 1
+        }
+    ],
+    "conditions": [
+        {
+            "condition": "enhancedai:data",
+            "data": "enhancedai:falling_shockwave/knockup_strength_ratio",
+            "value": {
+                "min": 0,
+                "max": 0.25
+            }
+        }
+    ]
+}
+```

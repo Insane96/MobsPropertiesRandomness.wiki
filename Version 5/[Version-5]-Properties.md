@@ -500,31 +500,28 @@ Change a Data Key of the target.
 * **`string_value`**: (String) The string value to set the data key to
 * **`value`**: ([[Range Object|[Version-5]-Range]]) The value to set the data key to. 0 and 1 for false and true.
 
-This example makes creepers emit a falling shockwave on fall
+This example makes target emit a falling shockwave on fall
 ```json
-{
-    "target": "minecraft:creeper",
-    "properties": [
-        {
-            "property": "enhancedai:change_data",
-            "data": "enhancedai:falling_shockwave/damage_per_block",
-            "value": 1
-        },
-        {
-            "property": "enhancedai:change_data",
-            "data": "enhancedai:falling_shockwave/horizontal_range_per_block",
-            "value": 1
-        },
-        {
-            "property": "enhancedai:change_data",
-            "data": "enhancedai:falling_shockwave/vertical_range_per_block",
-            "value": 0.5
-        },
-        {
-            "property": "enhancedai:change_data",
-            "data": "enhancedai:falling_shockwave/knockup_strength_ratio",
-            "value": 0.2
-        }
-    ]
-}
+[
+    {
+        "property": "enhancedai:change_data",
+        "data": "enhancedai:falling_shockwave/damage_per_block",
+        "value": 1
+    },
+    {
+        "property": "enhancedai:change_data",
+        "data": "enhancedai:falling_shockwave/horizontal_range_per_block",
+        "value": 1
+    },
+    {
+        "property": "enhancedai:change_data",
+        "data": "enhancedai:falling_shockwave/vertical_range_per_block",
+        "value": 0.5
+    },
+    {
+        "property": "enhancedai:change_data",
+        "data": "enhancedai:falling_shockwave/knockup_strength_ratio",
+        "value": 0.2
+    }
+]
 ```
