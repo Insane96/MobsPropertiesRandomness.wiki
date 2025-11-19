@@ -219,7 +219,7 @@ This example makes the target join the team "red"
 ```
 
 ## mpr:set_nbt
-* **`path`**: (String) path to the nbt tag, like you would in the `/data` command.
+* **`path`**: (String) path to the nbt tag, same as [/data command](https://minecraft.wiki/w/NBT_path) (e.g. `ForgeData.mpr.processed` will set `{ForgeData:{mpr:{processed:"value"}}}`).
 * **`type`**: (String) type of the nbt tag. Valid values are "double", "integer", "boolean"
 * **`value`**: ([[Range Object|[Version-5]-Range]]) representing the min and max possible value of the nbt tag for "double" and "integer" types, a chance to be true for "boolean" types
 

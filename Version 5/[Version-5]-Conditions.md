@@ -484,7 +484,7 @@ This examples gives the target the potion effect during a thunderstorm
 
 ## mpr:nbt
 Condition matches if the target has the specified NBT tag(s)
-* **`path`**: (String) path to the nbt tag. Use dots to access nested tags (e.g. `ForgeData.mpr.processed` will check `{ForgeData:{mpr:{processed:1b}}}`)
+* **`path`**: (String) path to the nbt tag, same as [/data command](https://minecraft.wiki/w/NBT_path) (e.g. `ForgeData.mpr.processed` will check `{ForgeData:{mpr:{processed:1b}}}`)
 * **`type`**: (String) type of the nbt tag. Valid values are "double", "integer", "boolean"
 * **`value`**: ([[Range Object|[Version-5]-Range]]) representing the min and max possible value of the nbt tag for "double" and "integer" types, a chance to be true for "boolean" types
 
