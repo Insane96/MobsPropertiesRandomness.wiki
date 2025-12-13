@@ -34,6 +34,7 @@ All the keys are required unless default values are specified
 * [Game Stages](#mprgame_stage)
 * [Hardcore](#mprhardcore)
 * [Has Target](#mprhas_target)
+* [Health](#mprhealth)
 * [Is baby](#mpris_baby)
 * [Light Level](#mprlight_level)
 * [Mod Loaded](#mprmod_loaded)
@@ -438,6 +439,10 @@ This examples gives the target the potion effect if in a biome where doesn't sno
 ## mpr:has_target
 Condition matches if the target has an attack target
 * **`distance`**: ([[Range Object|[Version-5]-Range]]) representing the min and max distance from the target
+
+## mpr:health
+Condition matches if the target's percentage health is between min and max
+* **`health`**: ([[Range Object|[Version-5]-Range]]) representing the min and max percentage health of the target (0~1)
 
 ## mpr:hardcore
 Condition matches if the world is in Hardcore mode
