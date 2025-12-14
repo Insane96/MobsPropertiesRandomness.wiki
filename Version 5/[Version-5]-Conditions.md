@@ -44,6 +44,7 @@ All the keys are required unless default values are specified
 * [Season](#mprseason)
 * [Spawn type](#mprspawn_type)
 * [Structures](#mprstructure)
+* [Tag](#mprtag)
 * [Temperature](#mprtemperature)
 * [Time Played](#mprtime_played)
 * [Weather](#mprweather)
@@ -482,6 +483,24 @@ This examples gives the target the potion effect during a thunderstorm
         {
             "condition": "weather",
             "weather": "thunder"
+        }
+    ]
+}
+```
+
+## mpr:tag
+Condition matches if the target has all the tags listed. (From the `/tag` command)
+* **`tags`**: (String list) of tag. All must match
+
+This examples gives the target the potion effect if the mob has the 'tag1' and 'tag2' tags.
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "tag",
+            "tags": [ "tag1", "tag2" ]
         }
     ]
 }
