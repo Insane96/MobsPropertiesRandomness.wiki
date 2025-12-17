@@ -21,8 +21,8 @@ All the keys are required unless default values are specified
 
 * [Advancements](#mpradvancement)
 * [Biomes](#mprbiome)
-* [Block On](#mprblockon)
-* [Block In](#mprblockin)
+* [Block On](#mprblock_on)
+* [Block In](#mprblock_in)
 * [Chance](#mprchance)
 * [Day Time](#mprday_time)
 * [Deepness](#mprdeepness)
