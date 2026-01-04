@@ -25,6 +25,7 @@ All the keys are required unless default values are specified
 * [Boss Bar](#mprboss_bar)
 * [Custom Name](#mprcustom_name)
 * [Damage](#mprdamage)
+* [Damage Immunity](#mprdamage_immunity)
 * [Despawn](#mprdespawn)
 * [Effect Immunity](#mpreffect_immunity)
 * [Enhanced AI Change Data](#enhancedaichange_data)
@@ -198,12 +199,26 @@ This example makes the target get either the zombie (25% chance) or skeleton (75
 
 ## mpr:effect_immunity
 * **`effects`**: (Resource Location List) of effects that the target should be immune to
+* **`remove`** (Boolean) use true to remove the immunity, useful for events
 
 This example makes the target immune to the poison effect
 ```json
 {
     "property": "effect_immunity",
     "effects": ["minecraft:poison"]
+}
+```
+
+## mpr:damage_immunity
+* **`damage_types`**: (Resource Location List) of damage types that the target will be immune to
+* **`damage_type_tag`** (Resource Location) damage type tag that the target will be immune to
+* **`remove`** (Boolean) use true to remove the immunity, useful for events
+
+This example makes the target immune to explosions
+```json
+{
+    "property": "damage_immunity",
+    "damage_type_tag": "minecraft:is_explosion"
 }
 ```
 
