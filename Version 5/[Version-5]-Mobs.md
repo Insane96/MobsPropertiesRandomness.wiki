@@ -24,6 +24,7 @@ After that you can add
 * **`properties`**: List of [[properties|[Version-5]-Properties]]
 * **`conditions`**: List of [[conditions|[Version-5]-Conditions]]
 * **`priority`**: (Integer) the priority of the mob, higher priority mobs will be processed first
+* **`event_priority`**: (HIGHEST, HIGH, NORMAL, LOW, LOWEST): forge event priority. Setting to "LOWEST" might fix anything related to other mods changing mobs too soon. Defaults to "LOW". You can use higher priorities to let other mods mess with the mob after MPR stuff's been applied.
 
 ```json
 {
@@ -34,7 +35,8 @@ After that you can add
     "conditions": [
         
     ],
-    "priority": 0
+    "priority": 0,
+    "event_priority": "LOWEST"
 }
 ```
 
