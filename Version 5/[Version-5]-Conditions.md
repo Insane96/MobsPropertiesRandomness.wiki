@@ -41,6 +41,7 @@ All the keys are required unless default values are specified
 * [Moon Phase](#mprmoon_phase)
 * [NBT](#mprnbt)
 * [Or](#mpror)
+* [Score](#mprscore)
 * [Season](#mprseason)
 * [Spawn type](#mprspawn_type)
 * [Structures](#mprstructure)
@@ -163,6 +164,30 @@ This examples gives the target the potion effect during a full moon
         {
             "condition": "moon_phase",
             "phases": ["full_moon"]
+        }
+    ]
+}
+```
+
+## mpr:score
+Condition matches if the score on the scoreboard of the target (or `player` if specificed) matches `value`
+* **`objective`**: (String) Objective name
+* **`value`**: ([[Range Object|[Version-5]-Range]]) min and max to match the score
+* **`player`**: (String) player name (if using scoreboard for variables). If omitted the score will be checked on the target
+
+This examples gives the target the potion effect if the "dummy" objective's score for the target is at least 10
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "score",
+            "objective": "dummy",
+            "value": {
+                "min": 10,
+                "max": 99999999
+            }
         }
     ]
 }
