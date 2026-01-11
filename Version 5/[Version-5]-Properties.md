@@ -53,8 +53,8 @@ All the keys are required unless default values are specified
 * [Team](#mprteam)
 
 ## mpr:despawn
+Useful if you want to prevent a mob from spawning or despawn it with an event
 
-This examples despawns the target
 ```json
 {
     "property": "despawn"
@@ -62,7 +62,8 @@ This examples despawns the target
 ```
 
 ## mpr:function
-* **`function`**: (Resource Location) mcfunction executed when the event triggers. The function is executed as the `target` and at the `target` position
+Runs an mcfunction as the `target` and at the `target` position
+* **`function`**: (Resource Location) mcfunction executed 
 
 This examples executes the custom spawn_particle.mcfunction
 ```json
