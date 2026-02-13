@@ -43,12 +43,12 @@ All the keys are required unless default values are specified
 * [Function](#mprfunction)
 * [Heal](#mprheal)
 * [Loot Table](#mprloot_table)
+* [NBT](#mprnbt)
 * [Play Sound](#mprplay_sound)
 * [Potion Effect](#mprpotion_effect) 
 * [Presets](#mprpresets)
+* [Raw NBT](#mprraw_nbt)
 * [Scale](#mprscale)
-* [Set NBT](#mprset_nbt)
-* [Set Raw NBT](#mprset_raw_nbt)
 * [Silent](#mprsilent)
 * [Team](#mprteam)
 
@@ -234,7 +234,7 @@ This example makes the target join the team "red"
 }
 ```
 
-## mpr:set_nbt
+## mpr:nbt
 * **`path`**: (String) path to the nbt tag, same as [/data command](https://minecraft.wiki/w/NBT_path) (e.g. `ForgeData.mpr.processed` will set `{ForgeData:{mpr:{processed:"value"}}}`).
 * **`type`**: (String) type of the nbt tag. Valid values are "double", "integer", "boolean"
 * **`value`**: ([[Range Object|[Version-5]-Range]]) representing the min and max possible value of the nbt tag for "double" and "integer" types, a chance to be true for "boolean" types
@@ -242,7 +242,7 @@ This example makes the target join the team "red"
 This example makes sets the target absorption between 10 and 20
 ```json
 {
-    "property": "set_nbt",
+    "property": "nbt",
     "path": "AbsorptionAmount",
     "type": "double",
     "value": {
@@ -252,10 +252,10 @@ This example makes sets the target absorption between 10 and 20
 }
 ```
 
-To target nested NBT tags, use a dot to separate the tags. for example for the following NBT `{ForgeData:{randommod:{randomnbt:11b}}}`
+To target nested NBT tags, use a dot to separate the tags. E.g., for the following NBT `{ForgeData:{randommod:{randomnbt:11b}}}`
 ```json
 {
-    "property": "set_nbt",
+    "property": "nbt",
     "path": "ForgeData.randommod.randomnbt",
     "type": "double",
     "value": {
@@ -265,13 +265,13 @@ To target nested NBT tags, use a dot to separate the tags. for example for the f
 }
 ```
 
-## mpr:set_raw_nbt
+## mpr:raw_nbt
 * **`nbt`**: (String) representing the raw nbt of the target. Will be applied to the target on spawn
 
 This example makes the target have 20 absorption
 ```json
 {
-    "property": "set_raw_nbt",
+    "property": "raw_nbt",
     "nbt": "{AbsorptionAmount:20}"
 }
 ```
