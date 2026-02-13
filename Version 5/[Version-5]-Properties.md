@@ -32,8 +32,8 @@ All the keys are required unless default values are specified
 * [Equipment](#mprequipment)
   * [Set Count](#mprset_count)
   * [Set Drop Chance](#mprset_drop_chance)
-  * [Set NBT](#mprset_nbt-1)
-  * [Set Raw NBT](#mprset_raw_nbt-1)
+  * [Set NBT](#mprset_nbt)
+  * [Set Raw NBT](#mprset_raw_nbt)
   * [Add Attribute Modifier](#mpradd_attribute_modifier)
   * [Enchant](#mprenchant)
 * [Event](#mprevent)
@@ -367,10 +367,10 @@ This example makes the target always drop ender pearls
 ```
 
 ### mpr:set_nbt
-Check [Set NBT](#mprset_nbt)
+Same as [NBT](#mprnbt)
 
 ### mpr:set_raw_nbt
-Check [Set Raw NBT](#mprset_raw_nbt)
+Same as [Raw NBT](#mprset_raw_nbt)
 
 ### mpr:add_attribute_modifier
 Same fields as [Attribute Modifier](#mprattribute_modifier), plus:
