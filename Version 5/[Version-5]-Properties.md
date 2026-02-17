@@ -236,8 +236,9 @@ This example makes the target join the team "red"
 
 ## mpr:nbt
 * **`path`**: (String) path to the nbt tag, same as [/data command](https://minecraft.wiki/w/NBT_path) (e.g. `ForgeData.mpr.processed` will set `{ForgeData:{mpr:{processed:"value"}}}`).
-* **`type`**: (String) type of the nbt tag. Valid values are "double", "integer", "boolean"
-* **`value`**: ([[Range Object|[Version-5]-Range]]) representing the min and max possible value of the nbt tag for "double" and "integer" types, a chance to be true for "boolean" types
+* **`type`**: (String) type of the nbt tag. Valid values are "double", "integer", "boolean", "string"
+* **`value`**: ([[Range Object|[Version-5]-Range]]) representing the min and max possible value of the nbt tag for "double" and "integer" types, 0 (false) or 1 (true) for "boolean" types
+* **`string_value`**: (String) representing the value of the nbt tag for "string" type
 
 This example makes sets the target absorption between 10 and 20
 ```json

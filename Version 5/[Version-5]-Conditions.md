@@ -532,12 +532,13 @@ This examples gives the target the potion effect if the mob has the 'tag1' and '
 ```
 
 ## mpr:nbt
-Condition matches if the target has the specified NBT tag(s)
+Condition matches if the target has the specified NBT tag
 * **`path`**: (String) path to the nbt tag, same as [/data command](https://minecraft.wiki/w/NBT_path) (e.g. `ForgeData.mpr.processed` will check `{ForgeData:{mpr:{processed:1b}}}`)
-* **`type`**: (String) type of the nbt tag. Valid values are "double", "integer", "boolean"
-* **`value`**: ([[Range Object|[Version-5]-Range]]) representing the min and max possible value of the nbt tag for "double" and "integer" types, a chance to be true for "boolean" types
+* **`type`**: (String) type of the nbt tag. Valid values are "double", "integer", "boolean", "string"
+* **`value`**: ([[Range Object|[Version-5]-Range]]) representing the min and max possible value of the nbt tag for "double" and "integer" types, 0 (false) or 1 (true) for "boolean" types
+* **`string_value`**: (String) representing the value of the nbt tag for "string" type
 
-This examples gives the target the potion effect if has absorption
+This example gives the target the potion effect if has absorption
 ```json
 {
     "property": "potion_effect",
@@ -551,6 +552,22 @@ This examples gives the target the potion effect if has absorption
                 "min": 0,
                 "max": 999999
             }
+        }
+    ]
+}
+```
+
+This example gives the target the potion effect if has the NBT matches `{ForgeData:{custom_string:"weak"}}`
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "nbt",
+            "path": "ForgeData.custom_string",
+            "type": "string",
+            "string_value": "weak"
         }
     ]
 }
