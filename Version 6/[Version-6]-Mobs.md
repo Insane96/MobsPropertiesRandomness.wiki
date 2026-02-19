@@ -43,4 +43,6 @@ After that you can add
 ### **If you want multiple specific properties to apply to a target (e.g. a Boss mob), use [[Presets|[Version-6]-Presets]].**
 
 # Reload JSONs
-Just reload data packs with `/reload`
+Just reload data packs with `/reload`, no need to close and reopen the world or restart the game.
+
+# [Example Data Pack](https://github.com/Insane96/MobsPropertiesRandomness/tree/1.21.1/src/main/resources/example_data_pack)
