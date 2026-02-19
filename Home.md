@@ -3,7 +3,8 @@ Welcome to the Mobs Properties Randomness wiki!
 This mod aims to change mobs properties (equipment, attributes and more) by just using datapacks (in version 4+), or files in the config folder prior to version 4.  
 
 ## Problems? Check [[Troubleshoot]]
-## Example Data Packs? Check [Discord](https://discord.gg/wVjTNryzet)
+
+Start here for version 6: [[Mobs|[Version-6]-Mobs]]. (Minecraft 1.21.1)
 
 Start here for version 5: [[Mobs|[Version-5]-Mobs]]. (Minecraft 1.20.1)
 

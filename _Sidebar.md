@@ -1,6 +1,15 @@
 ### [Home](https://github.com/Insane96/MobsPropertiesRandomness/wiki)
 * [[Troubleshoot]]
 
+## Version 6
+* [[Mobs|[Version-6]-Mobs]]
+* [[Properties|[Version-6]-Properties]]
+* [[Conditions|[Version-6]-Conditions]]
+* [[Presets|[Version-6]-Presets]]
+* [[Events|[Version-6]-Events]]
+* [[Modifiable Value|[Version-6]-Modifiable-Value]]
+* [[Range|[Version-6]-Range]]
+
 ## Version 5
 * [[Mobs|[Version-5]-Mobs]]
 * [[Properties|[Version-5]-Properties]]
