@@ -384,7 +384,7 @@ This example makes the target get a stick with 10 attack damage
                     "function": "add_attribute_modifier",
                     "attribute": "minecraft:generic.attack_damage",
                     "modifier_name": "Beeg Stick",
-                    "operation": "addition",
+                    "operation": "add_value",
                     "amount": 10
                 }
             ]
