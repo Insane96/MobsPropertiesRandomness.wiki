@@ -124,7 +124,7 @@ This example gives to the target between +0% and +100% more health
         "min": 0,
         "max": 1
     },
-    "operation": "multiply_base"
+    "operation": "add_multiplied_base"
 }
 ```
 
