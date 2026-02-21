@@ -361,11 +361,49 @@ This example makes the target always drop ender pearls
 }
 ```
 
-### mpr:set_nbt
-Same as [NBT](#mprnbt)
+### mpr:set_components
+Sets item data components to the item.
+* Values are expressed in JSON using the same format as vanilla minecraft:set_components loot table function [Item Data Components](https://minecraft.wiki/w/Data_component_format#List_of_components)  
+  Numeric values can be replaced with #range to generate random values with ([[Range Object|[Version-6]-Range]]).
 
-### mpr:set_raw_nbt
-Same as [Raw NBT](#mprset_raw_nbt)
+This example makes the target equip an iron ingot that can be eaten and used as a pickaxe.
+```json
+{
+  "property": "equipment",
+  "slot": "offhand",
+  "items": [
+    {
+      "item": "minecraft:iron_ingot",
+      "functions": [
+        {
+          "function": "set_component",
+          "components": {
+            "minecraft:food": {
+              "nutrition": {"#range": {"min": 2, "max": 6}},
+              "saturation": {"#range": 0.5}
+            },
+            "minecraft:tool": {
+              "rules": [
+                {
+                  "blocks": "#mineable/pickaxe",
+                  "speed": 6,
+                  "correct_for_drops": true
+                }
+              ]
+            },
+            "minecraft:max_damage": 453,
+            "minecraft:damage": 0
+          }
+        },
+        {
+          "function": "set_drop_chance",
+          "drop_chance": 2
+        }
+      ]
+    }
+  ]
+}
+```
 
 ### mpr:add_attribute_modifier
 Same fields as [Attribute Modifier](#mprattribute_modifier), plus:
