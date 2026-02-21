@@ -369,7 +369,7 @@ Same as [Raw NBT](#mprset_raw_nbt)
 
 ### mpr:add_attribute_modifier
 Same fields as [Attribute Modifier](#mprattribute_modifier), plus:
-* **`slots`**: (String list) list of slots to apply the modifier to. All the slots in the list will have the same modifier applied to them. If omitted, the modifier will be applied to the slot specified in the `slot` field of the `equipment` property
+* **`slot`**: (String) slot group to apply the modifier to. If omitted, the modifier will be applied to the slot specified in the `slot` field of the `equipment` property. Valid values: "any", "mainhand", "offhand", "hand", "feet", "legs", "chest", "head", "armor", "body"
 
 This example makes the target get a stick with 10 attack damage
 ```json
