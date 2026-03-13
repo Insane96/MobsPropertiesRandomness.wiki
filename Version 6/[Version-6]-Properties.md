@@ -280,6 +280,7 @@ This example makes the target have 20 absorption
     * **`item`** (Resource Location) item id
     * **`weight`**: ([[Modifiable Value Object|[Version-6]-Modifiable-Value]]) weight of the item. Defaults to 1
     * **`functions`**: (Item functions list) to apply to this item if chosen
+    * **`conditions`**: ([[Conditions|[Version-6]-Conditions]] list). Optional
 * **`loot_tables`**: (Resource Location list with weight) to pick an item from if items is empty or no item from `items` can be applied
     * One Weighted Loot Table
         * **`loot_table`**: (Resource Location) of the loot table to apply to the target
