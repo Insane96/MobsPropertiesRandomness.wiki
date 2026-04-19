@@ -49,6 +49,7 @@ All the keys are required unless default values are specified
 * [Raw NBT](#mprraw_nbt)
 * [Silent](#mprsilent)
 * [Team](#mprteam)
+* [Enhanced AI Change Data](#enhancedaichange_data)
 
 ## mpr:despawn
 Useful if you want to prevent a mob from spawning or despawn it with an event
@@ -518,9 +519,42 @@ This example makes the target heal 5 health
 }
 ```
 
-
 ## mpr:event
 Special Property, check [[Events|[Version-6]-Events]]
 
 ## mpr:presets
 Special Property, check [[Presets|[Version-6]-Presets]]
+
+## enhancedai:change_data
+Requires Enhanced AI 3.3.0+
+
+Change a [Data Key](https://github.com/Insane96/EnhancedAI/wiki/%5BVersion-3%5D-Data-Keys) of the target.
+* **`data`**: (Resource Location) The data key. Get them on the EAI wiki
+* **`string_value`**: (String) The string value to set the data key to
+* **`value`**: ([[Range Object|[Version-5]-Range]]) The value to set the data key to. 0 and 1 for false and true.
+
+This example makes target emit a falling shockwave on fall
+```json
+[
+    {
+        "property": "enhancedai:change_data",
+        "data": "enhancedai:falling_shockwave/damage_per_block",
+        "value": 1
+    },
+    {
+        "property": "enhancedai:change_data",
+        "data": "enhancedai:falling_shockwave/horizontal_range_per_block",
+        "value": 1
+    },
+    {
+        "property": "enhancedai:change_data",
+        "data": "enhancedai:falling_shockwave/vertical_range_per_block",
+        "value": 0.5
+    },
+    {
+        "property": "enhancedai:change_data",
+        "data": "enhancedai:falling_shockwave/knockup_strength_ratio",
+        "value": 0.2
+    }
+]
+```
