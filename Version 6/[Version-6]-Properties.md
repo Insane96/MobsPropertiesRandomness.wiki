@@ -31,7 +31,7 @@ All the keys are required unless default values are specified
 * [Equipment](#mprequipment)
   * [Set Count](#mprset_count)
   * [Set Drop Chance](#mprset_drop_chance)
-  * [Set Components](#mprset_components)
+  * [Set Component](#mprset_component)
   * [Add Attribute Modifier](#mpradd_attribute_modifier)
   * [Enchant](#mprenchant)
 * [Event](#mprevent)
@@ -362,7 +362,7 @@ This example makes the target always drop ender pearls
 }
 ```
 
-### mpr:set_components
+### mpr:set_component
 Sets item data components to the item.
 * Values are expressed in JSON using the same format as vanilla minecraft:set_components loot table function [Item Data Components](https://minecraft.wiki/w/Data_component_format#List_of_components)  
   Numeric values can be replaced with #range to generate random values with ([[Range Object|[Version-6]-Range]]).
