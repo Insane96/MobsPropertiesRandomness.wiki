@@ -5,7 +5,7 @@
 * [[Mobs|[Version-6]-Mobs]]
 * [[Properties|[Version-6]-Properties]]
 * [[Conditions|[Version-6]-Conditions]]
-* [[Presets|[Version-6]-Presets]]
+* [[Mobs Presets|[Version-6]-Mobs-Presets]]
 * [[Events|[Version-6]-Events]]
 * [[Modifiable Value|[Version-6]-Modifiable-Value]]
 * [[Range|[Version-6]-Range]]

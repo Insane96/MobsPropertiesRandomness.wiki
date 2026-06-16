@@ -522,7 +522,7 @@ This example makes the target heal 5 health
 Special Property, check [[Events|[Version-6]-Events]]
 
 ## mpr:presets
-Special Property, check [[Presets|[Version-6]-Presets]]
+Special Property, check [[Presets|[Version-6]-Mobs-Presets]]
 
 ## enhancedai:change_data
 Requires Enhanced AI 3.3.0+

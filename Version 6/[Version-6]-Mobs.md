@@ -40,7 +40,7 @@ After that you can add
 }
 ```
 
-### **If you want multiple specific properties to apply to a target (e.g. a Boss mob), use [[Presets|[Version-6]-Presets]].**
+### **If you want multiple specific properties to apply to a target (e.g. a Boss mob), use [[Presets|[Version-6]-Mobs-Presets]].**
 
 # Reload JSONs
 Just reload data packs with `/reload`, no need to close and reopen the world or restart the game.
