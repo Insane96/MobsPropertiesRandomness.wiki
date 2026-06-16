@@ -1,5 +1,7 @@
 Properties can be applied to mobs or with events.
 
+For the sake of this wiki, all the namespaces will use `mprwiki`.
+
 Each property is an object, defining the property type, the relative options and a list of conditions if the property should be applied.
 * **`property`**: (String) the property type
 * **`conditions`**: (([[Conditions|[Version-6]-Conditions]]) list)
@@ -63,11 +65,11 @@ Useful if you want to prevent a mob from spawning or despawn it with an event
 Runs an mcfunction as the `target` and at the `target` position
 * **`function`**: (Resource Location) mcfunction executed 
 
-This examples executes the custom spawn_particle.mcfunction
+This examples executes the data/mprwiki/function/spawn_particle.mcfunction
 ```json
 {
     "property": "function",
-    "function": "namespace:spawn_particle"
+    "function": "mprwiki:spawn_particle"
 }
 ```
 
@@ -119,7 +121,7 @@ This example gives to the target between +0% and +100% more health
 ```json
 {
     "property": "attribute_modifier",
-    "id": "testpack:more_health_to_target",
+    "id": "mprwiki:more_health_to_target",
     "amount": {
         "min": 0,
         "max": 1
@@ -249,11 +251,11 @@ This example makes sets the target absorption between 10 and 20
 }
 ```
 
-To target nested NBT tags, use a dot to separate the tags. E.g., for the following NBT `{ForgeData:{randommod:{randomnbt:11b}}}`
+To target nested NBT tags, use a dot to separate the tags. E.g., for the following NBT `{ForgeData:{anothermod:{somenbt:11b}}}`
 ```json
 {
     "property": "nbt",
-    "path": "ForgeData.randommod.randomnbt",
+    "path": "ForgeData.anothermod.somenbt",
     "type": "double",
     "value": {
         "min": 10,
@@ -422,7 +424,7 @@ This example makes the target get a stick with 10 attack damage
                 {
                     "function": "add_attribute_modifier",
                     "attribute": "minecraft:generic.attack_damage",
-                    "modifier_name": "Beeg Stick",
+                    "id": "mprwiki:bonus_attack_damage",
                     "operation": "add_value",
                     "amount": 10
                 }

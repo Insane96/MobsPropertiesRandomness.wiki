@@ -1,4 +1,6 @@
-Presets are a special property that applies a list of preset properties to the target. Useful for creating e.g. bosses.
+Mobs Presets are a special property that applies a list of preset properties to the target. Useful for creating e.g. bosses.
+
+For the sake of this wiki, all the namespaces will use `mprwiki`.
 
 Presets are placed in the `presets\mobs` folder (check [[Mobs|[Version-6]-Mobs]]). The preset json is simply a list of properties.
 

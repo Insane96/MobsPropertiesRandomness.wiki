@@ -572,7 +572,7 @@ This example gives the target the potion effect if has the NBT matches `{ForgeDa
 ```
 
 ## mpr:mod_loaded
-Condition matches if the the specified mod is present
+Condition matches if the specified mod is present
 * **`mod_id`**: (String) the mod id 
 
 This examples gives the target the potion effect if Atmospheric mod is present
