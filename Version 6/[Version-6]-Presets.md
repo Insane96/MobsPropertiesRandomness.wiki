@@ -23,7 +23,7 @@ These presets are placed in the `presets/modifiers`, `presets/conditions` and `p
 ]
 ```
 
-You can then simply call these presets in the relative objects with "preset" string. As you can see, I didn't have to 
+You can then simply call these presets in the relative objects with "preset" string. As you can see, I didn't have to copy paste the same modifiers for both.
 ```json
 [
     {
