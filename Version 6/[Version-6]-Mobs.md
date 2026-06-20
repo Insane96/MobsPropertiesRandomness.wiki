@@ -4,7 +4,7 @@ After installing the mod you'll be able to create a folder called `mobs_properti
 This folder can contain two folders `presets` and `mobs`.
 So the data pack structure should look something like `data/<namespace>/mobs_properties_randomness/presets` and `data/<namespace>/mobs_properties_randomness/mobs`.  
 
-Create a new .json file in the `mobs` folder with whatever name you want (names starting with an \_underscore and .comma will be ignored), and add the main key: the `target` key, used to determine which mob(s) will be affected by this JSON file.  
+In this page, we'll talk about `mobs`. Create a new .json file in the `mobs` folder with whatever name you want (names starting with an \_underscore and .comma will be ignored), and add the main key: the `target` key, used to determine which mob(s) will be affected by this JSON file.  
 As value you must put a valid resource location (modid:mob_id) value. E.g. `minecraft:creeper` or `#minecraft:raiders`.
 
 This should be the resulting json. This will target all creepers.
@@ -40,7 +40,7 @@ After that you can add
 }
 ```
 
-### **If you want multiple specific properties to apply to a target (e.g. a Boss mob), use [[Presets|[Version-6]-Mobs-Presets]].**
+### **If you want multiple specific properties to apply to a target (e.g. a Boss mob), use [[Mobs Presets|[Version-6]-Mobs-Presets]].**
 
 # Reload JSONs
 Just reload data packs with `/reload`, no need to close and reopen the world or restart the game.
