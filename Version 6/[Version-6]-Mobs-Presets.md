@@ -2,7 +2,7 @@ Mobs Presets are a special property that applies a list of preset properties to 
 
 For the sake of this wiki, all the namespaces will use `mprwiki`.
 
-Presets are placed in the `presets\mobs` folder (check [[Mobs|[Version-6]-Mobs]]). The preset json is simply a list of properties.
+Presets are placed in the `presets\mobs` folder (check [[Mobs|[Version-6]-Mobs]] on how to get started). The preset json is simply a list of properties.
 
 ```json
 {
