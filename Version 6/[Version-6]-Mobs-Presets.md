@@ -17,7 +17,7 @@ You can apply presets to mobs with the presets property.
 * **`presets`**: (Weighted list of presets) List of presets to apply
 
 This example makes 5% of zombies that spawn like ghosts (only if on the surface during night time), or a really resistant zombies
-`data/mprwiki/mobs_properties_randomness/presets/ghost_zombie.json`
+`data/mprwiki/mobs_properties_randomness/presets/mobs/ghost_zombie.json`
 ```json
 {
     "properties": [
