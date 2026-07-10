@@ -91,7 +91,7 @@ This examples damages the target for 2 fall damage
 * **`amplifier`**: ([Stackable Object](#stackable-object)) representing the min and max possible levels that the potion effect can have. Defaults to 1
 * **`duration`**: ([Stackable Object](#stackable-object)) representing the duration (in seconds) of the potion effect. Mostly used for mostly useful for events. Defaults to infinite duration
 * **`ambient`**: (Boolean) If true particles will be like the ones from Beacons, partially transparent. Defaults to false
-* **`hide_particles`**: (Boolean) If true particles will be hidden. Defaults to false
+* **`show_particles`**: (Boolean) If true particles will be hidden. Defaults to true
 
 ### Stackable Object
 * **`value`**: ([[Range Object|[Version-6]-Range]])
