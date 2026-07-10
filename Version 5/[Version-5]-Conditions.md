@@ -49,6 +49,7 @@ All the keys are required unless default values are specified
 * [Temperature](#mprtemperature)
 * [Time Played](#mprtime_played)
 * [Weather](#mprweather)
+* [Enhanced AI Data](#enhancedaidata)
 
 ## mpr:or
 Condition matches if at least one of the conditions is true
@@ -629,7 +630,7 @@ This examples gives the target the potion effect if any player in a 128 blocks r
 }
 ```
 
-## enhancedai:change_data
+## enhancedai:data
 Requires Enhanced AI 3.3.0+
 Check a Data Key of the target.
 * **`data`**: (Resource Location) The data key. Get them on the EAI wiki
