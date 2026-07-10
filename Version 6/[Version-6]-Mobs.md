@@ -23,7 +23,7 @@ Or you can use [Entity Type Tags](https://minecraft.wiki/wiki/Tag#Entity_type_ta
 After that you can add
 * **`properties`**: List of [[properties|[Version-6]-Properties]]
 * **`conditions`**: List of [[conditions|[Version-6]-Conditions]]
-* **`priority`**: (Integer) the priority of the mob, higher priority mobs will be processed first
+* **`priority`**: (Integer) the priority of the mob, lower priority mobs will be processed first, so higher priority mobs are applied later and can override them
 * **`event_priority`**: (HIGHEST, HIGH, NORMAL, LOW, LOWEST): neoforge event priority. Setting to "LOWEST" might fix anything related to other mods changing mobs too soon. Defaults to "LOW". You can use higher priorities to let other mods mess with the mob after MPR stuff's been applied.
 
 ```json
