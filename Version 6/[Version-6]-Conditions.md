@@ -595,7 +595,7 @@ This examples gives the target the potion effect if Atmospheric mod is present
 ```
 
 ## enhancedai:data
-Requires Enhanced AI 3.3.0+
+Requires Enhanced AI 3.3.0+. It's recommended to set mobs' `event_priority` to LOWEST for spawning conditions, as Enhanced AI sets the data with LOW priority and may run after this check.
 Check a Data Key of the target.
 * **`data`**: (Resource Location) The data key. Get them on the EAI wiki
 * **`string_value`**: (String) The string value to check the data key value
