@@ -32,6 +32,7 @@ All the keys are required unless default values are specified
 * [Effect](#mpreffect)
 * [Equipment](#mprequipment)
 * [Hardcore](#mprhardcore)
+* [Has Owner](#mprhas_owner)
 * [Has Target](#mprhas_target)
 * [Health](#mprhealth)
 * [Is baby](#mpris_baby)
@@ -131,6 +132,9 @@ This examples gives the target the potion effect if inside sand
 
 ## mpr:is_baby
 Condition matches if the mob is a baby
+
+## mpr:has_owner
+Condition matches if the mob has a owner
 
 ## mpr:spawn_type
 Condition matches if the mob has been spawned with the specified spawn type(s)
