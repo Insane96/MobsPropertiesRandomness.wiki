@@ -48,6 +48,8 @@ All the keys are required unless default values are specified
 * [Potion Effect](#mprpotion_effect) 
 * [Presets](#mprpresets)
 * [Raw NBT](#mprraw_nbt)
+* [Remove Attribute Modifiers](#mprremove_attribute_modifiers)
+* [Remove Potion Effects](#mprremove_potion_effects)
 * [Silent](#mprsilent)
 * [Team](#mprteam)
 * [Enhanced AI Change Data](#enhancedaichange_data)
@@ -272,6 +274,37 @@ This example makes the target have 20 absorption
 {
     "property": "raw_nbt",
     "nbt": "{AbsorptionAmount:20}"
+}
+```
+
+## mpr:remove_attribute_modifiers
+* **`attribute`**: (Resource location) id of the attribute to remove the modifiers from
+* **`modifier_ids`**: (Resource Location list) ids of the modifiers to remove from the attribute
+
+This example removes the "mprwiki:more_health_to_target" modifier from the max health attribute
+```json
+{
+    "property": "remove_attribute_modifiers",
+    "attribute": "minecraft:generic.max_health",
+    "modifier_ids": ["mprwiki:more_health_to_target"]
+}
+```
+
+## mpr:remove_potion_effects
+* **`effects`**: (Resource Location list) ids of the potion effects to remove. If omitted or empty, all potion effects on the target will be removed
+
+This example removes poison and wither from the target
+```json
+{
+    "property": "remove_potion_effects",
+    "effects": ["minecraft:poison", "minecraft:wither"]
+}
+```
+
+This example removes all potion effects from the target
+```json
+{
+    "property": "remove_potion_effects"
 }
 ```
 
