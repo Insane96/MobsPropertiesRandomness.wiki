@@ -17,8 +17,8 @@ Each property is an object, defining the property type, the relative options and
 }
 ```
 
-Each integrated property is in the `mpr` namespace which can be omitted when writing them  
-`"property": "potion_effect"` is the same as `"property": "mpr:potion_effect"`
+Each integrated property is in the `mobspropertiesrandomness` namespace which can be omitted when writing them  
+`"property": "potion_effect"` is the same as `"property": "mobspropertiesrandomness:potion_effect"`
 
 # Available properties
 All the keys are required unless default values are specified

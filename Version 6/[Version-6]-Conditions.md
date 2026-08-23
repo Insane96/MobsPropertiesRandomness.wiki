@@ -13,8 +13,8 @@ Each condition is an object, defining the condition type, and the relative optio
 }
 ```
 
-Each integrated condition is in the `mpr` namespace which can be omitted when writing them  
-`"condition": "chance"` is the same as `"condition": "mpr:chance"`
+Each integrated condition is in the `mobspropertiesrandomness` namespace which can be omitted when writing them  
+`"condition": "chance"` is the same as `"condition": "mobspropertiesrandomness:chance"`
 
 # Available conditions
 All the keys are required unless default values are specified

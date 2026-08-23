@@ -7,8 +7,8 @@ Each event has the following keys:
 * **`apply_properties`**: ([[Property|[Version-6]-Mobs]] list) to apply on trigger
 * **`conditions`**: ([[Conditions|[Version-6]-Conditions]] list) to check before applying the properties
 
-Each integrated event is in the `mpr` namespace which can be omitted when writing them  
-`"event": "tick"` is the same as `"event": "mpr:tick"`
+Each integrated event is in the `mobspropertiesrandomness` namespace which can be omitted when writing them  
+`"event": "tick"` is the same as `"event": "mobspropertiesrandomness:tick"`
 
 ### Hurt Data
 Many events use the hurt data, some keys that define info about damage:
