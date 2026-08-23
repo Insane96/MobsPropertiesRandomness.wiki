@@ -18,15 +18,15 @@ Many events use the hurt data, some keys that define info about damage:
 # Available events
 All the keys are required unless default values are specified
 
-* [Tick](#mprtick)
-* [Death](#mprdeath)
-* [Damaged](#mprdamaged)
-* [Attack](#mprattack)
-* [Kill](#mprkill)
-* [Change Target](#mprchange_target)
+* [Tick](#tick)
+* [Death](#death)
+* [Damaged](#damaged)
+* [Attack](#attack)
+* [Kill](#kill)
+* [Change Target](#change_target)
 
-## mpr:tick
-Triggers every `update_interval` seconds
+## tick
+Triggers every `update_interval` seconds. Always applies to `"target": "this"`.
 * **`update_interval`**: ([[Modifiable Value Object|[Version-6]-Modifiable-Value]]) the interval in seconds between each trigger
 
 This example makes the target get a speed effect for 2 seconds every 2 to 5 seconds
@@ -49,7 +49,7 @@ This example makes the target get a speed effect for 2 seconds every 2 to 5 seco
 }
 ```
 
-## mpr:death
+## death
 Triggers on death. `"target": "other"` refers to the killer. Uses [Hurt Data](#hurt-data)
 * **`cancel_death`**: (Boolean) if true, the mob will not die and stay at 0.01 health. Defaults to false
 
@@ -70,13 +70,13 @@ This example makes the target give a slowness effect to the killer on death, if 
 }
 ```
 
-## mpr:damaged
+## damaged
 Triggers when the target is damaged. `"target": "other"` refers to the attacker. Uses [Hurt Data](#hurt-data)
 * **`damage_amount`**: ([[Range Object|[Version-6]-Range]]) the damage range at which the event should trigger (defaults to 0~Infinite)
 * **`damage_modifier`**: ([[Range Object|[Version-6]-Range]]) Modifier that applies to the damage dealt. Can be omitted
-* **`damage_modifier_operation`**: (add|multiply) if `damage_modifier` should affect the damage additively or multiplicatively. Can be omitted
+* **`damage_modifier_operation`**: (add|multiply) if `damage_modifier` should affect the damage additively or multiplicatively. Required if `damage_modifier` is set
 * **`health_left`**: ([[Range Object|[Version-6]-Range]]) the health percentage (0~1) range at which the event should trigger (defaults to 0~Infinite)
-* **`flat_final_health`**: (Boolean) if true, the `health_left` check will check for the amount of health left (not percentage)
+* **`flat_health_left`**: (Boolean) if true, the `health_left` check will check for the amount of health left (not percentage)
 
 This example makes the target apply a slowness effect to the attacker but reduces the damage by 50%
 ```json
@@ -97,10 +97,10 @@ This example makes the target apply a slowness effect to the attacker but reduce
 }
 ```
 
-## mpr:attack
-Triggers when the target attacks. `"target": "other"` refers to the attacked entity. Uses same fields as `mpr:damaged`
+## attack
+Triggers when the target attacks. `"target": "other"` refers to the attacked entity. Uses same fields as `damaged`
 
-## mpr:kill
+## kill
 Triggers when the target kills another entity. `"target": "other"` refers to the killed entity. Uses [Hurt Data](#hurt-data)
 
 This example makes the target get a speed effect on kill
@@ -120,9 +120,9 @@ This example makes the target get a speed effect on kill
 }
 ```
 
-## mpr:change_target
+## change_target
 Triggers when the mob gets, changes or looses its target.
-* **`change_type`**: (new_target|switch_target|lost_target) "new_target" if the mob had no target before the change, "switch_target" if the mob had a target before and now has another one, "lost_target" if the mob had a target before and now doesn't have one
+* **`type`**: (new_target|switch_target|lost_target) "new_target" if the mob had no target before the change, "switch_target" if the mob had a target before and now has another one, "lost_target" if the mob had a target before and now doesn't have one
 
 This example makes the target get a speed effect on change of target (in vanilla they rarely change target)
 ```json
@@ -131,7 +131,7 @@ This example makes the target get a speed effect on change of target (in vanilla
     "event": "change_target",
     "id": "mprwiki:speed_boost_on_change_target",
     "target": "this",
-    "change_type": "switch_target",
+    "type": "switch_target",
     "apply_properties": [
         {
             "property": "potion_effect",

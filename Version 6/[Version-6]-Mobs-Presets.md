@@ -41,7 +41,7 @@ This example makes 5% of zombies that spawn like ghosts (only if on the surface 
     ]
 }
 ```
-`data/mprwiki/mobs_properties_randomness/presets/bulky_zombie.json`
+`data/mprwiki/mobs_properties_randomness/presets/mobs/bulky_zombie.json`
 ```json
 {
     "properties": [

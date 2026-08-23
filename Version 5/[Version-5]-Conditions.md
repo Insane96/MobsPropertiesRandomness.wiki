@@ -136,7 +136,7 @@ Condition matches if the mob is a baby
 
 ## mpr:spawn_type
 Condition matches if the mob has been spawned with the specified spawn type(s)
-* **`spawn_types`**: (String list) of spawn types. Valid values are: natural, chunk_generation, spawner, structure, breeding, mob_summoned, jockey, event, conversion, reinforcement, triggered, bucket, spawn_egg, command, dispenser, patrol.
+* **`spawn_types`**: (String list) of spawn types. Valid values are: natural, chunk_generation, spawner, structure, breeding, mob_summoned, jockey, event, conversion, reinforcement, triggered, bucket, spawn_egg, command, dispenser, patrol, trial_spawner.
 
 This examples gives the target the potion effect if was spawned from a spawner or from a structure
 ```json
@@ -240,7 +240,7 @@ This examples gives the target the potion effect near a player who played at lea
 
 ## mpr:dimension
 Condition matches if the target is in the specified dimension(s)
-* **`dimensions`**: (Resource location list) of dimensions. Valid values are: overworld, the_nether, the_end
+* **`dimensions`**: (Resource location list) of dimensions.
 
 This examples gives the target the potion effect if in the overworld
 ```json
@@ -250,7 +250,7 @@ This examples gives the target the potion effect if in the overworld
     "conditions": [
         {
             "condition": "dimension",
-            "dimensions": ["overworld"]
+            "dimensions": ["minecraft:overworld"]
         }
     ]
 }
