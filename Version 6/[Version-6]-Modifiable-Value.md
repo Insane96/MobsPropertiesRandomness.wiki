@@ -127,7 +127,7 @@ This examples gives the target 10% chance to get effect, increased by 1% every 1
 Change the value based on the distance from spawn
 * **`amount_per_blocks`**: ([[Range Object|[Version-6]-Range]]) Each `blocks` blocks from spawn will increase the value to modify by this value.
 * **`blocks`**: ([[Modifiable Value Object|[Version-6]-Modifiable-Value]])
-* **`shift`**: ([[Modifiable Value Object|[Version-6]-Modifiable-Value]]) Shifts the distance from spawn by this value. Can be omitted
+* **`shift`**: ([[Modifiable Value Object|[Version-6]-Modifiable-Value]]) Shifts the distance from spawn by this value. Defaults to 0
 * **`cap`**: ([[Modifiable Value Object|[Version-6]-Modifiable-Value]]) The maximum value this modifier can reach. Can be omitted
 
 This examples gives the target 10% chance to get effect, increased by 1% every 100 blocks from spawn
