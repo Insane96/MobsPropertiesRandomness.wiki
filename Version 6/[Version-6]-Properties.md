@@ -123,6 +123,7 @@ This example gives to the target between +0% and +100% more health
 ```json
 {
     "property": "attribute_modifier",
+    "attribute": "minecraft:generic.max_health",
     "id": "mprwiki:more_health_to_target",
     "amount": {
         "min": 0,
