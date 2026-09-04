@@ -140,7 +140,7 @@ Condition matches if the mob has a owner
 
 ## spawn_type
 Condition matches if the mob has been spawned with the specified spawn type(s)
-* **`spawn_types`**: (String list) of spawn types. Valid values are: natural, chunk_generation, spawner, structure, breeding, mob_summoned, jockey, event, conversion, reinforcement, triggered, bucket, spawn_egg, command, dispenser, patrol.
+* **`spawn_types`**: (String list) of spawn types. Valid values are: natural, chunk_generation, spawner, trial_spawner, structure, breeding, mob_summoned, jockey, event, conversion, reinforcement, triggered, bucket, spawn_egg, command, dispenser, patrol.
 
 This examples gives the target the potion effect if was spawned from a spawner or from a structure
 ```json
@@ -279,10 +279,10 @@ This examples gives the target the potion effect if in a forest
 ```
 
 ## structure
-Condition matches if the target is in the specified structure(s)
+Condition matches if the target is in the specified structure(s). Structure tags aren't supported, only exact structure IDs.
 * **`structures`**: (Resource location list) of structure IDs
 
-This examples gives the target the potion effect if in a village
+This examples gives the target the potion effect if in a plains village. Note that villages don't have a single ID, they're split per biome (`village_plains`, `village_desert`, `village_savanna`, `village_snowy`, `village_taiga`)
 ```json
 {
     "property": "potion_effect",
@@ -290,7 +290,7 @@ This examples gives the target the potion effect if in a village
     "conditions": [
         {
             "condition": "structure",
-            "structures": ["minecraft:village"]
+            "structures": ["minecraft:village_plains"]
         }
     ]
 }

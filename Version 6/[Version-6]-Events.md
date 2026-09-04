@@ -27,7 +27,7 @@ All the keys are required unless default values are specified
 
 ## tick
 Triggers every `update_interval` seconds. Always applies to `"target": "this"`.
-* **`update_interval`**: ([[Modifiable Value Object|[Version-6]-Modifiable-Value]]) the interval in seconds between each trigger
+* **`update_interval`**: ([[Range Object|[Version-6]-Range]]) the interval in seconds between each trigger
 
 This example makes the target get a speed effect for 2 seconds every 2 to 5 seconds
 ```json

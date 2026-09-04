@@ -22,14 +22,14 @@ This example makes 5% of zombies that spawn like ghosts (only if on the surface 
 {
     "properties": [
         {
-            "property": "effect",
+            "property": "potion_effect",
             "effect": "minecraft:invisibility",
-            "hide_particles": true
+            "show_particles": false
         },
         {
-            "property": "effect",
+            "property": "potion_effect",
             "effect": "minecraft:glowing",
-            "hide_particles": true
+            "show_particles": false
         },
         {
             "property": "custom_name",
@@ -46,14 +46,14 @@ This example makes 5% of zombies that spawn like ghosts (only if on the surface 
 {
     "properties": [
         {
-            "property": "effect",
+            "property": "potion_effect",
             "effect": "minecraft:resistance",
-            "hide_particles": true,
+            "show_particles": false,
             "amplifier": 3
         },
         {
             "property": "custom_name",
-            "prefix": [ "Bulky " ]
+            "prefixes": [ "Bulky " ]
         }
     ]
 }

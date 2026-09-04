@@ -94,6 +94,7 @@ This examples damages the target for 2 fall damage
 * **`duration`**: ([Stackable Object](#stackable-object)) representing the duration (in seconds) of the potion effect. Mostly used for mostly useful for events. Defaults to infinite duration
 * **`ambient`**: (Boolean) If true particles will be like the ones from Beacons, partially transparent. Defaults to false
 * **`show_particles`**: (Boolean) If true particles will be hidden. Defaults to true
+* **`show_icon`**: (Boolean) If false the effect icon will be hidden from the HUD. Defaults to true
 
 ### Stackable Object
 * **`value`**: ([[Range Object|[Version-6]-Range]])
@@ -137,6 +138,8 @@ This example gives to the target between +0% and +100% more health
 * **`overrides`**: (String list) of custom names to apply to the mob. Optional
 * **`prefixes`**: (String list) of prefixes to prepend to the mob's name. Works with `override`. Optional
 * **`suffixes`**: (String list) of suffixes to append to the mob's name. Works with `override`. Optional
+
+At least one of `overrides`, `prefixes` or `suffixes` must be specified, otherwise the property will fail to load.
 
 This example gives to the target the name "Creature" with the prefixes "Cool" or "Epic" (so "Cool Creature" or "Epic Creature")
 ```json
@@ -470,6 +473,7 @@ This example makes the target get a stick with 10 attack damage
 
 ### enchant
 * **`type`**: (single|random|with_levels) the type of enchantment.
+* **`allow_incompatible`**: (Boolean) When true, the enchantment(s) will be applied even if incompatible with the ones already on the item. Defaults to false. Works with all types below.
 
 * "single" type
   * **`enchantment`**: (String) the enchantment id
