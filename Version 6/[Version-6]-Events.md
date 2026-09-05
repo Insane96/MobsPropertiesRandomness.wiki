@@ -7,6 +7,8 @@ Each event has the following keys:
 * **`apply_properties`**: ([[Property|[Version-6]-Mobs]] list) to apply on trigger
 * **`conditions`**: ([[Conditions|[Version-6]-Conditions]] list) to check before applying the properties
 
+This `target` only decides where `apply_properties` end up. It's independent from the [[`target` field on a condition|[Version-6]-Conditions#target]] (usable both here and on a property's own `conditions` inside `apply_properties`), which decides which entity that specific condition is checked against. So you can e.g. apply an effect to `"this"` gated on a condition checking `"other"`, or the other way around.
+
 Each integrated event is in the `mobspropertiesrandomness` namespace which can be omitted when writing them  
 `"event": "tick"` is the same as `"event": "mobspropertiesrandomness:tick"`
 

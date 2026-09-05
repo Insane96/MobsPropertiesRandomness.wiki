@@ -5,18 +5,73 @@ For the sake of this wiki, all the examples' namespaces will use `mprwiki`.
 Each condition is an object, defining the condition type, and the relative options and if the check it's inverted.
 * **`condition`**: (String) the condition type
 * **`inverted`**: (Boolean) if true, the check is inverted
+* **`target`**: (this|other) which entity the condition is checked against. Defaults to `"this"`
 * ... any other condition options
 
 ```json
 {
     "condition": "namespace:condition",
     "inverted": true,
+    "target": "this",
     "condition_option": 25
 }
 ```
 
 Each integrated condition is in the `mobspropertiesrandomness` namespace which can be omitted when writing them  
 `"condition": "chance"` is the same as `"condition": "mobspropertiesrandomness:chance"`
+
+### `target`
+Only relevant where an `"other"` entity exists to check against, i.e. inside [[on-hit events|[Version-6]-Events]] (`damaged`/`attack`) and their `kill`/`death`/`change_target` siblings, either in the event's own `conditions` or in the `conditions` of a property inside `apply_properties`. Everywhere else (a mob's own `properties`/`conditions`, a preset, a modifier's `conditions`, ...) there's only one entity available, so `target` has no effect and should be left out.
+
+Importantly, `target` on a condition is independent from the event's own `target` (which only decides where `apply_properties` get applied, see [[Events|[Version-6]-Events]]): `"this"` always means the mob owning the event (the one that has this JSON), and `"other"` always means its counterpart (attacker/attacked/killer/killed), no matter which of the two the event is actually applying its properties to. If `"other"` isn't available (e.g. damage from a non-living source), any condition targeting `"other"` simply fails to match.
+
+This example only applies a weakness effect to the zombie itself (`"target": "this"` on the event) when the entity it hit (`"other"`) is holding a totem of undying, and separately weakens the victim only if the zombie itself is holding a diamond sword
+```json
+[
+    {
+        "property": "event",
+        "event": "attack",
+        "id": "mprwiki:weakness_if_victim_has_totem",
+        "conditions": [
+            {
+                "condition": "equipment",
+                "target": "other",
+                "slot": "offhand",
+                "items": "minecraft:totem_of_undying"
+            }
+        ],
+        "target": "this",
+        "apply_properties": [
+            {
+                "property": "potion_effect",
+                "effect": "minecraft:weakness",
+                "duration": 5
+            }
+        ]
+    },
+    {
+        "property": "event",
+        "event": "attack",
+        "id": "mprwiki:weaken_victim_if_holding_diamond_sword",
+        "target": "other",
+        "apply_properties": [
+            {
+                "property": "potion_effect",
+                "effect": "minecraft:weakness",
+                "duration": 5,
+                "conditions": [
+                    {
+                        "condition": "equipment",
+                        "target": "this",
+                        "slot": "mainhand",
+                        "items": "minecraft:diamond_sword"
+                    }
+                ]
+            }
+        ]
+    }
+]
+```
 
 # Available conditions
 All the keys are required unless default values are specified
