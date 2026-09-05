@@ -27,6 +27,7 @@ All the keys are required unless default values are specified
 * [Block In](#block_in)
 * [Chance](#chance)
 * [Day Time](#day_time)
+* [Days Passed](#days_passed)
 * [Deepness](#deepness)
 * [Difficulty](#difficulty)
 * [Dimensions](#dimension)
@@ -213,6 +214,27 @@ This examples gives the target the potion effect during the day
             "day_time": {
                 "min": 0,
                 "max": 12000
+            }
+        }
+    ]
+}
+```
+
+## days_passed
+Condition matches if the amount of in-game days passed since the world was created is in the specified range
+* **`days`**: ([[Range Object|[Version-6]-Range]]) representing the min and max amount of days passed. A day is 24000 ticks
+
+This examples gives the target the potion effect after at least 7 in-game days have passed
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "days_passed",
+            "days": {
+                "min": 7,
+                "max": 999999
             }
         }
     ]
