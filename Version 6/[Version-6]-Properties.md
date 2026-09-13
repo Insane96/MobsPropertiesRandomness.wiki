@@ -5,6 +5,7 @@ For the sake of this wiki, all the examples' namespaces will use `mprwiki`.
 Each property is an object, defining the property type, the relative options and a list of conditions if the property should be applied.
 * **`property`**: (String) the property type
 * **`conditions`**: (([[Conditions|[Version-6]-Conditions]]) list)
+* **`target`**: (this|other) only meaningful inside an event's `apply_properties` (see [[Events|[Version-6]-Events]]). Overrides which entity (the event owner or its counterpart) this specific property is applied to, instead of the event's own `target`. Defaults to inheriting the event's `target`
 * ... any other property options
 
 ```json

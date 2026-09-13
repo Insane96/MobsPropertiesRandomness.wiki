@@ -9,6 +9,38 @@ Each event has the following keys:
 
 This `target` only decides where `apply_properties` end up. It's independent from the [[`target` field on a condition|[Version-6]-Conditions#target]] (usable both here and on a property's own `conditions` inside `apply_properties`), which decides which entity that specific condition is checked against. So you can e.g. apply an effect to `"this"` gated on a condition checking `"other"`, or the other way around.
 
+Each property inside `apply_properties` also accepts its own [[`target`|[Version-6]-Properties]], overriding this event's `target` just for that property. This lets a single trigger apply different properties to `"this"` and `"other"` at the same time.
+
+This example gives a 50% chance, on attack, to speed the zombie up while weakening whoever it hit, both from the same roll
+```json
+{
+    "property": "event",
+    "event": "attack",
+    "id": "mprwiki:speed_and_weaken",
+    "conditions": [
+        {
+            "condition": "chance",
+            "chance": 0.5
+        }
+    ],
+    "target": "this",
+    "apply_properties": [
+        {
+            "property": "potion_effect",
+            "target": "this",
+            "effect": "minecraft:speed",
+            "duration": 5
+        },
+        {
+            "property": "potion_effect",
+            "target": "other",
+            "effect": "minecraft:weakness",
+            "duration": 5
+        }
+    ]
+}
+```
+
 Each integrated event is in the `mobspropertiesrandomness` namespace which can be omitted when writing them  
 `"event": "tick"` is the same as `"event": "mobspropertiesrandomness:tick"`
 
