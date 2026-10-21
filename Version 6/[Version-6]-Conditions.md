@@ -93,6 +93,7 @@ All the keys are required unless default values are specified
 * [Has Owner](#has_owner)
 * [Has Target](#has_target)
 * [Health](#health)
+* [In Combat](#in_combat)
 * [Is baby](#is_baby)
 * [Light Level](#light_level)
 * [Mod Loaded](#mod_loaded)
@@ -236,6 +237,8 @@ Condition matches if the score on the scoreboard of the target (or `player` if s
 * **`value`**: ([[Range Object|[Version-6]-Range]]) min and max to match the score
 * **`player`**: (String) player name (if using scoreboard for variables). If omitted the score will be checked on the target
 
+If the objective doesn't exist or the target (or `player`) has no score in it, the condition doesn't match.
+
 This examples gives the target the potion effect if the "dummy" objective's score for the target is at least 10
 ```json
 {
@@ -297,11 +300,13 @@ This examples gives the target the potion effect after at least 7 in-game days h
 ```
 
 ## time_played
-Condition matches if the target is near a player has the specified time played
-* **`minutes_played`**: ([[Range Object|[Version-6]-Range]]) representing the min and max time played in minutes
-* **`player`**: ("nearest"|"any") If nearest, the check is done for the nearest player. If any, the check is done for any player in a 128 blocks radius. Defaults to "nearest"
+Condition matches if the target is near a player who has the specified time played
+* **`hours_played`**: ([[Range Object|[Version-6]-Range]]) representing the min and max time played in hours (decimals are allowed, e.g. 0.5 for 30 minutes)
+* **`player`**: ("nearest"|"any") If nearest, the check is done for the nearest player in a 128 blocks radius. If any, the check is done for the nearest player in a 128 blocks bounding box. Defaults to "nearest"
 
-This examples gives the target the potion effect near a player who played at least 2 hours (and less than 20 years)
+Before 6.2.0.0 this condition used minutes (`minutes_played`). E.g. `"minutes_played": {"min": 60}` must now be `"hours_played": {"min": 1}`
+
+This examples gives the target the potion effect near a player who played at least 2 hours
 ```json
 {
     "property": "potion_effect",
@@ -309,8 +314,8 @@ This examples gives the target the potion effect near a player who played at lea
     "conditions": [
         {
             "condition": "time_played",
-            "minutes_played": {
-                "min": 120,
+            "hours_played": {
+                "min": 2,
                 "max": 9999999
             },
             "player": "nearest"
@@ -356,7 +361,7 @@ This examples gives the target the potion effect if in a forest
 ```
 
 ## structure
-Condition matches if the target is in the specified structure(s). Structure tags aren't supported, only exact structure IDs.
+Condition matches if the target is in the specified structure(s). Structure tags aren't supported, only exact structure IDs. Non-existing structures are reported in the log when loading.
 * **`structures`**: (Resource location list) of structure IDs
 
 This examples gives the target the potion effect if in a plains village. Note that villages don't have a single ID, they're split per biome (`village_plains`, `village_desert`, `village_savanna`, `village_snowy`, `village_taiga`)
@@ -552,6 +557,24 @@ Condition matches if the target has an attack target
 Condition matches if the target's percentage health is between min and max
 * **`health`**: ([[Range Object|[Version-6]-Range]]) representing the min and max percentage health of the target (0~1)
 
+## in_combat
+Condition matches if the target has been attacked by or has attacked another entity within the specified seconds
+* **`seconds`**: ([[Modifiable Value Object|[Version-6]-Modifiable-Value]]) the seconds since the last attack received or dealt. Defaults to 5
+
+This examples gives the target the potion effect while it's in combat (attacked or attacked something in the last 10 seconds)
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:speed",
+    "conditions": [
+        {
+            "condition": "in_combat",
+            "seconds": 10
+        }
+    ]
+}
+```
+
 ## hardcore
 Condition matches if the world is in Hardcore mode
 
@@ -579,7 +602,7 @@ This examples gives the target the potion effect if in a dark area
 
 ## weather
 Condition matches if the current weather is in the specified weather type
-* **`weather`**: (String) Valid values are: clear, rain, thunder
+* **`weather`**: (String) Valid values are: clear, rain, thunder. Note that `rain` is also true during thunderstorms
 
 This examples gives the target the potion effect during a thunderstorm
 ```json

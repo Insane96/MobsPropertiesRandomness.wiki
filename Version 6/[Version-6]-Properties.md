@@ -94,12 +94,12 @@ This examples damages the target for 2 fall damage
 * **`amplifier`**: ([Stackable Object](#stackable-object)) representing the min and max possible levels that the potion effect can have. Defaults to 1
 * **`duration`**: ([Stackable Object](#stackable-object)) representing the duration (in seconds) of the potion effect. Mostly used for mostly useful for events. Defaults to infinite duration
 * **`ambient`**: (Boolean) If true particles will be like the ones from Beacons, partially transparent. Defaults to false
-* **`show_particles`**: (Boolean) If true particles will be hidden. Defaults to true
+* **`show_particles`**: (Boolean) If false particles will be hidden. Defaults to true
 * **`show_icon`**: (Boolean) If false the effect icon will be hidden from the HUD. Defaults to true
 
 ### Stackable Object
 * **`value`**: ([[Range Object|[Version-6]-Range]])
-* **`stack`**: (Boolean) If true the value will be summed to the current one. Defaults to false
+* **`stack`**: (Boolean) If true the value will be summed to the current one (e.g. 10 seconds left + 5 seconds = 15 seconds). Stacking on an infinite effect keeps it infinite. Defaults to false
 * **`cap`**: ([[Range Object|[Version-6]-Range]]) min and max value that the `value` can reach. If the value exceeds the cap, it will be set to the cap. If omitted, the value can reach any value. Useless if `stack` is false
 
 This examples gives to the target a random level between I and II of speed with hidden particles
@@ -120,6 +120,8 @@ This examples gives to the target a random level between I and II of speed with 
 * **`id`**: (Resource location) Custom id of the modifier
 * **`amount`**: ([[Range Object|[Version-6]-Range]]) representing the min and max possible modifier value of the attribute
 * **`operation`**: The modifier attribute as vanilla minecraft defines. Valid values are "add_value", "add_multiplied_base", "add_multiplied_total"
+
+When applied to `minecraft:generic.max_health`, the mob keeps its health percentage (e.g. a mob at full health stays at full health, a mob at half health stays at half health). This also applies when the property is applied by events. Mobs whose max health isn't changed keep their health (e.g. the `Health` set by `/summon` or spawners).
 
 This example gives to the target between +0% and +100% more health
 ```json
@@ -272,7 +274,7 @@ To target nested NBT tags, use a dot to separate the tags. E.g., for the followi
 ```
 
 ## raw_nbt
-* **`nbt`**: (String) representing the raw nbt of the target. Will be applied to the target on spawn
+* **`nbt`**: (String) representing the raw nbt of the target. Will be applied to the target on spawn. Required
 
 This example makes the target have 20 absorption
 ```json
@@ -318,7 +320,7 @@ This example removes all potion effects from the target
 * **`items`**: (Items List) that can be applied to the target on spawn
   * One Item
     * **`item`** (Resource Location) item id
-    * **`weight`**: ([[Modifiable Value Object|[Version-6]-Modifiable-Value]]) weight of the item. Defaults to 1
+    * **`weight`**: ([[Modifiable Value Object|[Version-6]-Modifiable-Value]]) weight of the item. Items with a weight of 0 or less are never picked. Defaults to 1
     * **`functions`**: (Item functions list) to apply to this item if chosen
     * **`conditions`**: ([[Conditions|[Version-6]-Conditions]] list). Optional
 * **`loot_tables`**: (Resource Location list with weight) to pick an item from if items is empty or no item from `items` can be applied
@@ -326,6 +328,8 @@ This example removes all potion effects from the target
         * **`loot_table`**: (Resource Location) of the loot table to apply to the target
         * **`weight`**: ([[Modifiable Value Object|[Version-6]-Modifiable-Value]]) weight of the loot table. Defaults to 1
 * **`functions`**: (Item functions list) to apply to the chosen item, or, if there's no item and loot table to pick from, these functions will be applied to the currently equipped item. Optional
+
+Use `minecraft:air` as item to clear the slot. If an item is emptied by its functions (e.g. `set_count` to 0), the currently equipped item is kept instead.
 
 This example makes the target have an iron helmet with a random level I enchantment
 ```json
@@ -355,8 +359,11 @@ Item functions are functions that can be applied to an item, work similar to pro
 Available item functions
 * [Set Count](#set_count)
 * [Set Drop Chance](#set_drop_chance)
+* [Set Component](#set_component)
 * [Add Attribute Modifier](#add_attribute_modifier)
 * [Enchant](#enchant)
+
+Item functions can also reference a function preset with `{"preset": "namespace:path"}`, check [[Presets|[Version-6]-Presets]]
 
 ### set_count
 * **`count`**: ([[Range Object|[Version-6]-Range]]) representing the amount of the item to set
@@ -448,7 +455,7 @@ This example makes the target equip an iron ingot that can be eaten and used as 
 
 ### add_attribute_modifier
 Same fields as [Attribute Modifier](#attribute_modifier), plus:
-* **`slots`**: (String) slot group to apply the modifier to. If omitted, the modifier will be applied to the slot specified in the `slot` field of the `equipment` property. Valid values (case-sensitive, uppercase): "ANY", "MAINHAND", "OFFHAND", "HAND", "FEET", "LEGS", "CHEST", "HEAD", "ARMOR", "BODY"
+* **`slots`**: (String) slot group to apply the modifier to. If omitted, the modifier will be applied to the slot specified in the `slot` field of the `equipment` property. Valid values: "any", "mainhand", "offhand", "hand", "feet", "legs", "chest", "head", "armor", "body" (uppercase values still work)
 
 This example makes the target get a stick with 10 attack damage
 ```json
@@ -474,7 +481,7 @@ This example makes the target get a stick with 10 attack damage
 
 ### enchant
 * **`type`**: (single|random|with_levels) the type of enchantment.
-* **`allow_incompatible`**: (Boolean) When true, the enchantment(s) will be applied even if incompatible with the ones already on the item. Defaults to false. Works with all types below.
+* **`allow_incompatible`**: (Boolean) When true, the enchantment(s) will be applied even if incompatible with the ones already on the item (or stored in an enchanted book). Defaults to false. Works with all types below.
 
 * "single" type
   * **`enchantment`**: (String) the enchantment id
@@ -487,7 +494,8 @@ This example makes the target get a stick with 10 attack damage
 * "with_levels" type
   * **`allow_curses`**: (Boolean) When false, curses will not be chosen. Defaults to true
   * **`allow_treasure`**: (Boolean) When false, treasure enchantments will not be chosen. Defaults to true
-  * **`lvl`**: ([[Range Object|[Version-6]-Range]]) enchants the items with this amount of levels, like an enchanting table
+  * **`lvl`**: ([[Range Object|[Version-6]-Range]]) enchants the items with this amount of levels, like an enchanting table. Required
+  * Curses and treasure enchantments (if disabled) are excluded before picking the enchantments, so they don't reduce the amount of enchantments obtained
 
 ## boss_bar
 * **`color`**: (String) The color of the boss bar.
@@ -496,6 +504,8 @@ This example makes the target get a stick with 10 attack damage
 * **`range`**: (Integer) The range from the mob at which the boss bar will be visible. Defaults to 48
 
 Refer to https://minecraft.wiki/w/Commands/bossbar#Syntax for colors, and styles.
+
+The boss bar persists when the mob is unloaded and loaded again (e.g. chunk unload, server restart, dimension change).
 
 This example makes the target have a yellow boss bar with the notched_10 style
 ```json
@@ -563,7 +573,7 @@ This example makes the target heal 5 health
 Special Property, check [[Events|[Version-6]-Events]]
 
 ## presets
-Special Property, check [[Presets|[Version-6]-Mobs-Presets]]
+Special Property, check [[Mobs Presets|[Version-6]-Mobs-Presets]]. Can also be used inside other properties (e.g. in events' `apply_properties`)
 
 ## enhancedai:change_data
 Requires Enhanced AI 3.3.0+
@@ -571,7 +581,7 @@ Requires Enhanced AI 3.3.0+
 Change a [Data Key](https://github.com/Insane96/EnhancedAI/wiki/%5BVersion-3%5D-Data-Keys) of the target.
 * **`data`**: (Resource Location) The data key. Get them on the EAI wiki
 * **`string_value`**: (String) The string value to set the data key to
-* **`value`**: ([[Range Object|[Version-5]-Range]]) The value to set the data key to. 0 and 1 for false and true.
+* **`value`**: ([[Range Object|[Version-6]-Range]]) The value to set the data key to. 0 and 1 for false and true.
 
 This example makes target emit a falling shockwave on fall
 ```json

@@ -71,7 +71,7 @@ This examples gives the target the level I potion effect in easy and normal, lev
 
 ## deepness
 Change the value based on the y position of the target
-* **`starting_amount`**: ([[Modifiable Value|[Version-6]-Modifiable-Value]]) flat value to add to the modifier. Can be omitted
+* **`starting_amount`**: ([[Modifiable Value|[Version-6]-Modifiable-Value]]) flat value to add to the modifier. Defaults to 0 with `add` and 1 with `multiply` (so the value is unchanged above `starting_y`)
 * **`amount_per_step`**: ([[Range Object|[Version-6]-Range]]) Each `step` blocks below `starting_y` will increase the value to modify by this value.
 * **`step`**: ([[Modifiable Value|[Version-6]-Modifiable-Value]])
 * **`starting_y`**: ([[Modifiable Value|[Version-6]-Modifiable-Value]])
@@ -98,12 +98,16 @@ This examples gives the target 10% chance to get effect, increased by 5% every 1
 
 ## time_played
 Change the value based on the time played
-* **`amount_per_minutes`**: ([[Range Object|[Version-6]-Range]]) Each `minutes` played will increase the value to modify by this value
-* **`minutes`**: ([[Modifiable Value|[Version-6]-Modifiable-Value]])
-* **`cap`**: ([[Modifiable Value|[Version-6]-Modifiable-Value]]) The maximum value this modifier can reach. Can be omitted
-* **`mode`**: (average|sum|nearest) average will make an average of the time played of the nearby players, sum will sum them all, nearest will take into account only the time played of the nearest player
+* **`amount_per_hours`**: ([[Range Object|[Version-6]-Range]]) Each `hours` played will increase the value to modify by this value
+* **`hours`**: ([[Modifiable Value|[Version-6]-Modifiable-Value]]) decimals are allowed (e.g. 0.25 for 15 minutes)
+* **`cap`**: ([[Modifiable Value|[Version-6]-Modifiable-Value]]) The maximum value this modifier can reach. Can be omitted. With `multiply`, it limits only the increase (e.g. `cap: 0.5` = up to +50%)
+* **`mode`**: (average|sum|nearest) average will make an average of the time played of the nearby players (in a 128 blocks radius), sum will sum them all, nearest will take into account only the time played of the nearest player
 
-This examples gives the target 10% chance to get effect, increased by 1% every 15 minutes played of the average of the nearby players
+With `multiply` the value becomes `value * (1 + increase)`.
+
+Before 6.2.0.0 this modifier used minutes (`amount_per_minutes` and `minutes`), now they're `amount_per_hours` and `hours`.
+
+This examples gives the target 10% chance to get effect, increased by 1% every hour played of the average of the nearby players
 ```json
 {
     "property": "potion_effect",
@@ -114,8 +118,8 @@ This examples gives the target 10% chance to get effect, increased by 1% every 1
             {
                 "modifier": "time_played",
                 "operation": "add",
-                "amount_per_minutes": 0.01,
-                "minutes": 15,
+                "amount_per_hours": 0.01,
+                "hours": 1,
                 "mode": "average"
             }
         ]
@@ -129,6 +133,8 @@ Change the value based on the distance from spawn
 * **`blocks`**: ([[Modifiable Value Object|[Version-6]-Modifiable-Value]])
 * **`shift`**: ([[Modifiable Value Object|[Version-6]-Modifiable-Value]]) Shifts the distance from spawn by this value. Defaults to 0
 * **`cap`**: ([[Modifiable Value Object|[Version-6]-Modifiable-Value]]) The maximum value this modifier can reach. Can be omitted
+
+With `multiply` the value becomes `value * (1 + increase)`. E.g. a chance of 0.5 with `amount_per_blocks: 1` and `blocks: 100`, 150 blocks from spawn, becomes `0.5 * (1 + 1.5)` = 1.25. At world spawn the value is unchanged.
 
 This examples gives the target 10% chance to get effect, increased by 1% every 100 blocks from spawn
 ```json

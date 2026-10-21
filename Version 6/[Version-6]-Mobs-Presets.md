@@ -15,6 +15,12 @@ Presets are placed in the `presets\mobs` folder (check [[Mobs|[Version-6]-Mobs]]
 You can apply presets to mobs with the presets property.
 * **`apply_all`**: (Boolean) If true, all the presets are applied, not just a random one chosen via weight. Defaults to false
 * **`presets`**: (Weighted list of presets) List of presets to apply
+* **`mode`**: (exclusive|before|after) How the presets are applied relative to the other properties of the mob/preset. Defaults to "exclusive"
+  * `exclusive`: presets are applied first, and the other properties of the mob/preset are applied only if no preset was applied
+  * `before`: presets are applied before the other properties
+  * `after`: presets are applied after the other properties
+
+`presets` properties can also be used inside presets and other properties (e.g. in events' `apply_properties`).
 
 This example makes 5% of zombies that spawn like ghosts (only if on the surface during night time), or a really resistant zombies
 `data/mprwiki/mobs_properties_randomness/presets/mobs/ghost_zombie.json`
@@ -102,3 +108,6 @@ This example makes 5% of zombies that spawn like ghosts (only if on the surface 
     ]
 }
 ```
+
+# Summon command
+`/mpr summon <preset> <entity> [pos] [nbt]` summons a mob with all the properties of the specified preset applied, ignoring their conditions. Fails if the preset doesn't exist. Uses the local difficulty of the summon position.

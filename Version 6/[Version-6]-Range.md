@@ -3,7 +3,7 @@ An extension of [[Modifiable Value|[Version-6]-Modifiable-Value]] that has a min
 * **`min`**: ([[Modifiable Value|[Version-6]-Modifiable-Value]]) minimum value. `value` is an alias
 * **`max`**: ([[Modifiable Value|[Version-6]-Modifiable-Value]]) maximum value. Can be omitted and will be equal to min
 * **`bias`** ("min", "max", "middle") if the number generated should be biased to min, max or the middle of the range
-* **`round`**: the decimal places to round "value" to after applying modifiers. Won't round if omitted
+* **`round`**: the decimal places to round the final random value to (after applying modifiers). Every possible rounded value has the same chance. Won't round if omitted
 * **`modifiers`**: A list of modifiers
 
 For simple numbers, the object can be omitted:
@@ -29,6 +29,19 @@ which equals to:
     }
 }
 ```
+
+This example gives a random integer between 1 and 5 (1, 2, 3, 4 or 5)
+```json
+{
+    "range": {
+        "min": 1,
+        "max": 5,
+        "round": 0
+    }
+}
+```
+
+Integer values (e.g. `potion_effect` `amplifier`, `set_count`, `nbt` with `integer`/`boolean` type) can roll any integer between `min` and `max`, both included.
 
 Refer to [[Modifiable Value|[Version-6]-Modifiable-Value]] for modifiers
 
