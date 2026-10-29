@@ -37,6 +37,7 @@ All the keys are required unless default values are specified
   * [Set Component](#set_component)
   * [Add Attribute Modifier](#add_attribute_modifier)
   * [Enchant](#enchant)
+  * [Armor Trim](#armor_trim)
 * [Event](#event)
 * [Experience Multiplier](#experience_multiplier)
 * [Fire](#fire)
@@ -362,6 +363,7 @@ Available item functions
 * [Set Component](#set_component)
 * [Add Attribute Modifier](#add_attribute_modifier)
 * [Enchant](#enchant)
+* [Armor Trim](#armor_trim)
 
 Item functions can also reference a function preset with `{"preset": "namespace:path"}`, check [[Presets|[Version-6]-Presets]]
 
@@ -496,6 +498,31 @@ This example makes the target get a stick with 10 attack damage
   * **`allow_treasure`**: (Boolean) When false, treasure enchantments will not be chosen. Defaults to true
   * **`lvl`**: ([[Range Object|[Version-6]-Range]]) enchants the items with this amount of levels, like an enchanting table. Required
   * Curses and treasure enchantments (if disabled) are excluded before picking the enchantments, so they don't reduce the amount of enchantments obtained
+
+### armor_trim
+Added in 6.2.1.0. Applies an armor trim to the item. Only works on trimmable armor (items in the `minecraft:trimmable_armor` tag), on any other item it does nothing.
+* **`materials`**: (String list) trim materials to choose from. If omitted or empty, a random one out of all the registered trim materials (including data pack and mod ones) will be chosen. Optional
+* **`patterns`**: (String list) trim patterns to choose from. If omitted or empty, a random one out of all the registered trim patterns (including data pack and mod ones) will be chosen. Optional
+* **`show_in_tooltip`**: (Boolean) When false, the trim is hidden from the item tooltip. Defaults to true
+
+This example makes the target get an iron chestplate with a diamond or emerald trim and a random pattern
+```json
+{
+    "property": "equipment",
+    "slot": "chest",
+    "items": [
+        {
+            "item": "minecraft:iron_chestplate",
+            "functions": [
+                {
+                    "function": "armor_trim",
+                    "materials": ["minecraft:diamond", "minecraft:emerald"]
+                }
+            ]
+        }
+    ]
+}
+```
 
 ## boss_bar
 * **`color`**: (String) The color of the boss bar.
