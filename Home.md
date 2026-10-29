@@ -17,4 +17,4 @@ Start here for version 3: [[Mobs|[1.16+]-Mobs]] (Minecraft 1.16.x)
 
 Here for the 1.12 version: [[1.12] Getting Started](https://github.com/Insane96/MobsPropertiesRandomness/wiki/[1.12]-Getting-Started)
 
-You can use the sidebar menu to navigate through the pages. Only the pages that apply to the latest version will be listed there; older versions have their own index: [[Version 4.0.1 Index|[Version-4.0]-Index]], [[1.16-1.18 Index|[1.16+]-Index]], [[1.12 Index|[1.12]-Index]].
+You can use the sidebar menu to navigate through the pages. Only the pages that apply to the latest version will be listed there; older versions have their own index: [[Version 4.11 Index|[Version-4.11]-Index]], [[Version 4.0.1 Index|[Version-4.0]-Index]], [[1.16-1.18 Index|[1.16+]-Index]], [[1.12 Index|[1.12]-Index]].
