@@ -2,6 +2,7 @@
 * [[Troubleshoot]]
 
 ## Version 6
+* [JSON Generator](https://insane96.github.io/MobsPropertiesRandomness/)
 * [[Mobs|[Version-6]-Mobs]]
 * [[Properties|[Version-6]-Properties]]
 * [[Conditions|[Version-6]-Conditions]]

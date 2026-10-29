@@ -4,7 +4,8 @@ This mod aims to change mobs properties (equipment, attributes and more) by just
 
 ## Problems? Check [[Troubleshoot]]
 
-Start here for version 6: [[Mobs|[Version-6]-Mobs]]. (Minecraft 1.21.1)
+Start here for version 6: [[Mobs|[Version-6]-Mobs]]. (Minecraft 1.21.1)  
+For version 6 you can also build the JSON files with the [JSON Generator](https://insane96.github.io/MobsPropertiesRandomness/)
 
 Start here for version 5: [[Mobs|[Version-5]-Mobs]]. (Minecraft 1.20.1)
 
