@@ -54,6 +54,7 @@ All the keys are required unless default values are specified
 * [Remove Potion Effects](#remove_potion_effects)
 * [Silent](#silent)
 * [Team](#team)
+* [Wetness](#wetness)
 * [Enhanced AI Change Data](#enhancedaichange_data)
 
 ## despawn
@@ -582,6 +583,19 @@ This example makes the target frozen for 5 seconds (actually less due to how fre
 {
     "property": "freeze",
     "seconds_frozen": 5
+}
+```
+
+## wetness
+Added in 6.2.2.0. Makes the target wet, see the [`wet` condition](https://github.com/Insane96/MobsPropertiesRandomness/wiki/%5BVersion-6%5D-Conditions#wet). Being wet does nothing on its own, but other mods and data packs can use it (e.g. in Insane's Survival Overhaul it puts out fire)
+* **`seconds_wet`**: ([[Range Object|[Version-6]-Range]]) seconds the target should be wet for. 0 dries the target. Defaults to the duration in InsaneLib's config
+* **`additive`**: (Boolean) if true, `seconds_wet` will accumulate each property apply. Defaults to false
+
+This example makes the target wet for 10 seconds
+```json
+{
+    "property": "wetness",
+    "seconds_wet": 10
 }
 ```
 

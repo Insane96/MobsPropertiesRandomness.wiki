@@ -107,6 +107,7 @@ All the keys are required unless default values are specified
 * [Temperature](#temperature)
 * [Time Played](#time_played)
 * [Weather](#weather)
+* [Wet](#wet)
 * [Enhanced AI Data](#enhancedaidata)
 
 ## or
@@ -613,6 +614,22 @@ This examples gives the target the potion effect during a thunderstorm
         {
             "condition": "weather",
             "weather": "thunder"
+        }
+    ]
+}
+```
+
+## wet
+Added in 6.2.2.0. Condition matches if the mob is wet. Entities stay wet for a while (5 seconds by default, can be changed in InsaneLib's config) after touching water, rain, or being hit by a Splash or Lingering Water Bottle
+
+This examples gives the target the potion effect if it's wet
+```json
+{
+    "property": "potion_effect",
+    "effect": "minecraft:slowness",
+    "conditions": [
+        {
+            "condition": "wet"
         }
     ]
 }
